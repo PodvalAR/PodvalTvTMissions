@@ -1,0 +1,152 @@
+Vehicle M1167_armed_TOW1 : "{08DC83258B558A9E}Prefabs/Vehicles/Wheeled/M998/M1167_armed_TOW.et" {
+ coords 1323.396 113.969 4390.724
+ angles 0 90 0
+}
+$grp Vehicle : "{36CFD2EC7644EFF2}Prefabs/Vehicles/Wheeled/M998/M1151_armed_Green.et" {
+ M1151_armed_Green2 {
+  coords 5975.227 11.5 4369.535
+  angles 0.387 12.498 -1.747
+  m_sAttachmentGroupName "US3"
+  m_bEnableMoveOnFreeze 1
+ }
+ M1151_armed_Green4 {
+  coords 5938.588 11.5 4464.89
+  angles 0 108.582 0
+  m_sAttachmentGroupName "US5"
+  m_bEnableMoveOnFreeze 1
+ }
+}
+SCR_AIGroup US_HQ : "{A07AB5BE4D51B4F1}Prefabs/Groups/BLUFOR/RHS_USAF/Regular/MTVT/Group_RHS_USAF_ATAK_Regular_PL_1.et" {
+ coords 5941.077 25.654 4375.559
+ angles 0 52.876 0
+ m_aUnitPrefabSlots {
+  "{FA35D3CE9ADC2B11}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/dim_Regular_PL_Opt.et"
+ }
+ m_bSnapToTerrain 0
+ m_sCustomNameSet "#PDVL_Squad_PLHQ"
+}
+Vehicle M1151_armed_MK1 : "{A35A4AE2AD56643E}Prefabs/Vehicles/Wheeled/M998/M1151_armed_MK19.et" {
+ coords 1315.371 114.031 4390.276
+ angles 0 75 0
+}
+$grp SCR_AIGroup : "{AEF66CED87917497}Prefabs/Groups/BLUFOR/RHS_USAF/Regular/dim_RHS_USAF_Regular_Squad_Modern.et" {
+ {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 2
+   }
+  }
+  coords 6145.163 11.5 4547.357
+  angles 0 142.493 0
+  m_aUnitPrefabSlots {
+   "{3EF6F2469D998909}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/dim_Regular_SL.et"
+   "{39310817FB1F33CA}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/dim_Regular_TL.et"
+   "{537E0359AF1D2B1A}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/dim_Regular_AR.et"
+   "{5EAB7D7858AA4230}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/dim_Regular_GL.et"
+   "{CD322A88B39E56A1}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/dim_Regular_AT_SMAW.et"
+   "{39310817FB1F33CA}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/dim_Regular_TL.et"
+   "{537E0359AF1D2B1A}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/dim_Regular_AR.et"
+   "{537E0359AF1D2B1A}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/dim_Regular_AR.et"
+   "{3DF012C4FA18813B}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/dim_Regular_Rifle.et"
+  }
+  m_sCustomNameSet "Airborne Infantry Squad (SMAW)"
+ }
+ {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 2
+    m_iSquadCallsign 1
+   }
+  }
+  coords 6184.888 11.5 4538.733
+  angles 0 -124.777 0
+  m_aUnitPrefabSlots {
+   "{3EF6F2469D998909}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/dim_Regular_SL.et"
+   "{39310817FB1F33CA}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/dim_Regular_TL.et"
+   "{537E0359AF1D2B1A}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/dim_Regular_AR.et"
+   "{5EAB7D7858AA4230}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/dim_Regular_GL.et"
+   "{CD322A88B39E56A1}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/dim_Regular_AT_SMAW.et"
+   "{39310817FB1F33CA}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/dim_Regular_TL.et"
+   "{537E0359AF1D2B1A}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/dim_Regular_AR.et"
+   "{537E0359AF1D2B1A}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/dim_Regular_AR.et"
+   "{3DF012C4FA18813B}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/dim_Regular_Rifle.et"
+  }
+  m_sCustomNameSet "Airborne Infantry Squad (SMAW)"
+ }
+ US3 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 1
+    m_iPlatoonCallsign 1
+   }
+  }
+  coords 5972.781 11.5 4353.89
+  angles 0 -76.635 0
+  m_aUnitPrefabSlots {
+   "{3EF6F2469D998909}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/dim_Regular_SL.et"
+   "{EDE2DCD13797C1C9}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/dim_Regular_TL_Opt.et"
+   "{537E0359AF1D2B1A}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/dim_Regular_AR.et"
+   "{5EAB7D7858AA4230}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/dim_Regular_GL.et"
+   "{D316DF27B81A8DA3}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/dim_Regular_LAT.et"
+   "{39310817FB1F33CA}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/dim_Regular_TL.et"
+   "{537E0359AF1D2B1A}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/dim_Regular_AR.et"
+   "{D316DF27B81A8DA3}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/dim_Regular_LAT.et"
+   "{1AF158938E2B815C}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/dim_Regular_Marksman_M110.et"
+  }
+  m_sCustomNameSet "Airborne Infantry Squad (M1151 + BGM71 TOW)"
+ }
+ US4 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 1
+   }
+  }
+  coords 5940.705 11.5 4359.79
+  angles 0 140.573 0
+  m_sCustomNameSet "Airborne Infantry Squad"
+ }
+ US5 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 1
+    m_iPlatoonCallsign 1
+    m_iSquadCallsign 1
+   }
+  }
+  coords 5947.914 11.5 4467.153
+  angles 0 -163.931 0
+  m_aUnitPrefabSlots {
+   "{3EF6F2469D998909}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/dim_Regular_SL.et"
+   "{39310817FB1F33CA}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/dim_Regular_TL.et"
+   "{537E0359AF1D2B1A}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/dim_Regular_AR.et"
+   "{5EAB7D7858AA4230}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/dim_Regular_GL.et"
+   "{D316DF27B81A8DA3}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/dim_Regular_LAT.et"
+   "{39310817FB1F33CA}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/dim_Regular_TL.et"
+   "{537E0359AF1D2B1A}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/dim_Regular_AR.et"
+   "{3DF012C4FA18813B}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/dim_Regular_Rifle.et"
+   "{5894B5381F372A84}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/dim_Regular_Medic.et"
+  }
+  m_sCustomNameSet "Airborne Infantry Squad (M1151 + BGM71 TOW)"
+ }
+ US6 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 3
+   }
+  }
+  coords 1323.608 114.011 4395.612
+  angles 0 177.068 0
+  m_aUnitPrefabSlots {
+   "{3EF6F2469D998909}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/dim_Regular_SL.et"
+   "{EDE2DCD13797C1C9}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/dim_Regular_TL_Opt.et"
+   "{537E0359AF1D2B1A}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/dim_Regular_AR.et"
+   "{5EAB7D7858AA4230}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/dim_Regular_GL.et"
+   "{D316DF27B81A8DA3}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/dim_Regular_LAT.et"
+   "{39310817FB1F33CA}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/dim_Regular_TL.et"
+   "{537E0359AF1D2B1A}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/dim_Regular_AR.et"
+   "{3DF012C4FA18813B}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/dim_Regular_Rifle.et"
+   "{5894B5381F372A84}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/dim_Regular_Medic.et"
+  }
+  m_sCustomNameSet "Airborne Support Squad (M1151)"
+ }
+}

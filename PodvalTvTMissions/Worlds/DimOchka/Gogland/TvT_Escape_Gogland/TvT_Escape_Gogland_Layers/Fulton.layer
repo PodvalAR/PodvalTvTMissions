@@ -201,10 +201,6 @@ $grp GenericEntity : "{C1305A1E7A11E734}Prefabs/Cargo/C130_FultonKit.et" {
   angles 0 -63.465 0
  }
  {
-  coords 6819.68 116.874 2930.918
-  angles 0 108.742 0
- }
- {
   coords 6316.761 38.912 5155.165
   angles 0 92.226 0
  }
@@ -220,27 +216,13 @@ $grp PS_ManualMarker : "{CD85ADE9E0F54679}PrefabsEditable/Markers/EditableMarker
   m_bUseWorldScale 0
   m_aVisibleForFactions {
    "US"
+   "USSR"
+   ""
   }
+  m_bVisibleForEmptyFaction 1
   m_aHideOnGameModeStates {
-   PREGAME
-   SLOTSELECTION
   }
- }
- {
-  coords 6819.641 117.075 2930.861
-  angles 0 90 0
-  m_MarkerColor 0.502 0 0 1
-  m_sQuadName "help"
-  m_fWorldSize 75
-  m_sDescription "Снаряжение для эвакуации"
-  m_bUseWorldScale 0
-  m_aVisibleForFactions {
-   "US"
-  }
-  m_aHideOnGameModeStates {
-   PREGAME
-   SLOTSELECTION
-  }
+  m_bShowForAnyFaction 1
  }
  {
   coords 5841.507 111.14 4306.004
@@ -252,10 +234,12 @@ $grp PS_ManualMarker : "{CD85ADE9E0F54679}PrefabsEditable/Markers/EditableMarker
   m_bUseWorldScale 0
   m_aVisibleForFactions {
    "US"
+   "USSR"
+   ""
   }
+  m_bVisibleForEmptyFaction 1
   m_aHideOnGameModeStates {
-   PREGAME
-   SLOTSELECTION
   }
+  m_bShowForAnyFaction 1
  }
 }

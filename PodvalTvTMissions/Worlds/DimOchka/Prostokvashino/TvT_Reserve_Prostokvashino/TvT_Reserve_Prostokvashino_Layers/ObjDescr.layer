@@ -1,0 +1,143 @@
+$grp PS_MissionDescription : "{3136BE42592F3B1B}PrefabsEditable/MissionDescription/EditableMissionDescription.et" {
+ {
+  coords 6876.31 5.565 6301.583
+  m_sTitle "Правила и задачи"
+  m_sTextData "ПРАВИЛА:"\
+  "1. Поездом могут управлять только Дикие, остальным взаимодействовать с ним запрещено;"\
+  "2. БТРы можно использовать только Диким;"\
+  "3. ВС РФ запрещено покидать территорию базы до первого контакта (началась стрельба в сторону базы);"\
+  "4. ВП должны следить за дисциплиной и порядком на базе;"\
+  "5. Караул должен делать патруль вдоль базы до первого контакта (3 чел мин.);"\
+  "6. Бойцам на КПП запрещено покидать посты до первого контакта;"\
+  "7. Миномету запрещено стрелять по железной дороге."\
+  ""\
+  "ЗАДАЧИ:"\
+  "• РФ: "\
+  " 1. Не дать угнать поезд."\
+  ""\
+  "• Дикие:"\
+  " 1. Найти и угнать поезд (не полная победа);"\
+  " 2. Доп. - найти БТРы и увезти на поезде (полная победа)."\
+  ""\
+  "Дополнительно:"\
+  "1. Гарнизону надо найти себе оружие и снаряжение. Ищите в казармах в юге. Хватит всем. Главное найти;"\
+  "2. Таблица для минометов в УАЗиках;"\
+  "3. БТРы надо найти на базе."
+  m_aVisibleForFactions {
+   "RHS_AFRF"
+   "Ses_NAPA"
+   "CCA"
+   ""
+  }
+  m_bEmptyFactionVisibility 1
+ }
+ {
+  coords 6876.31 5.565 6301.583
+  m_sTitle "Обстановка"
+  m_sDescriptionLayout "{B6DE04F7CF7A95DA}UI/MissionDescription/DescriptionEditableScrollable.layout"
+  m_sTextData "2021 г., Западная особая зона на территории РФ."\
+  "После начала масштабного кризиса в регионе, центральные власти практически утратили контроль над отдалёнными территориями. Военные подразделения ВС РФ закрепились на территории бывшего комплекса Росрезерва, превратив его в крупную базу снабжения. Под охраной контингента находятся склады с вооружением, топливом, продовольствием и несколько единиц военной техники."\
+  ""\
+  "Местная группировка, они же \"Дикие\", долгое время промышлявшая мародёрством и нападениями на небольшие поселения, узнала о существовании данного комплекса. Получив информацию о наличии на территории исправного железнодорожного состава, вооружения и бронетехники, главари группировки решили организовать масштабный налёт."\
+  ""\
+  "План \"Диких\" - захватить железнодорожный состав, вывести со складов максимально возможное количество техники и вооружения и покинуть территорию до прибытия подкреплений. Для ВС РФ потеря объекта станет серьёзным ударом по снабжению оставшихся военных подразделений региона."\
+  ""
+  m_aVisibleForFactions {
+   "RHS_AFRF"
+   "Ses_NAPA"
+   "CCA"
+   ""
+  }
+  m_bEmptyFactionVisibility 1
+ }
+}
+$grp PS_Objective : "{A4F0B4846EF850C4}Prefabs/Objective/Objective.et" {
+ AFRF_WIN {
+  coords 6927.594 8.248 6204.361
+  m_sTitle "Поезд под контролем РФ"
+  m_sFactionKey "RHS_AFRF"
+ }
+ USAF_WIN {
+  coords 6927.594 8.248 6204.361
+  m_sTitle "Поезд угнан"
+  m_iScore 70
+  m_sFactionKey "Ses_NAPA"
+ }
+ USAF_WIN2 {
+  coords 6927.594 8.248 6204.361
+  m_sTitle "БТР-70 Угнан"
+  m_iScore 15
+  m_sFactionKey "Ses_NAPA"
+ }
+ USAF_WIN3 {
+  coords 6927.594 8.248 6204.361
+  m_sTitle "БТР-70 Угнан"
+  m_iScore 15
+  m_sFactionKey "Ses_NAPA"
+ }
+}
+PolylineShapeEntity : "{BD11B8FAA469D169}Prefabs/PolyZone/PolyZone.et" {
+ components {
+  PS_PolyZone "{60E90266F25533F6}" {
+   m_cPolygonColor 0.812 0.506 0.506 1
+   m_fPolygonUVScale 0.44
+   m_cPolygonBorderColor 0.624 0.157 0.157 1
+   m_aVisibleForFactions {
+    "Ses_NAPA"
+    "RHS_AFRF"
+    ""
+    ""
+   }
+  }
+ }
+ coords 4034.555 34.906 6313.584
+ Points {
+  ShapePoint "{6AF8D1ABF1443D27}" {
+   Position -28.807 0.004 -8.326
+  }
+  ShapePoint "{6AF8D1ABF0492862}" {
+   Position -24.794 0 -23.827
+  }
+  ShapePoint "{6AF8D1ABFFAA92CB}" {
+   Position 21.544 0 -189.001
+  }
+  ShapePoint "{6AF8D1ABF9CFFA7A}" {
+   Position -156.849 5.43 -239.208
+  }
+  ShapePoint "{6AF8D1AA038B902E}" {
+   Position -262.809 0.647 -170.817
+  }
+  ShapePoint "{6AF8D1AA0D89E707}" {
+   Position -288.619 0 -77.761
+  }
+  ShapePoint "{6AF8D1AA0C6A38CA}" {
+   Position -293.836 0 -79.403
+  }
+  ShapePoint "{6AF8D1AA0E51DFAF}" {
+   Position -328.315 0 25.094
+  }
+  ShapePoint "{6AF8D1AA08CCFFFB}" {
+   Position -310.667 0 31.793
+  }
+  ShapePoint "{6AF8D1AA0A4A628B}" {
+   Position -374.937 3.06 255.622
+  }
+  ShapePoint "{6AF8D1AA17FFD6BA}" {
+   Position -72.605 0.031 340.467
+  }
+  ShapePoint "{6AF8D1AA10AC9FB2}" {
+   Position -12.079 0.25 124.007
+  }
+  ShapePoint "{6AF8D1AA13CCE58A}" {
+   Position -33.197 0.25 118.666
+  }
+ }
+}
+GenericEntity : "{E6FC6DD69FA3479F}Prefabs/System/DRG_MissionEndTimerPrefab.et" {
+ components {
+  DRG_MissionEndTimerComponent "{651B0839B21B3BBF}" {
+   m_iMissionTime 3000
+  }
+ }
+ coords 5547.709 15.194 4020.56
+}
