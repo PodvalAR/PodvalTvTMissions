@@ -340,7 +340,7 @@ $grp DecalEntity : "{1DC3A792132D86CB}Prefabs/Decals/Blood/BloodStain_Large_02.e
   scale 1.5
  }
  {
-  coords 4379.146 -0 7317.754
+  coords 4379.146 0 7317.754
   angles -90 -180 -180
   scale 2.865
  }
@@ -360,7 +360,7 @@ DecalEntity : "{23547DEEEC8AB053}Prefabs/Decals/Blood/Decal_Blood_2.et" {
  angles -90 -180 -180
 }
 DecalEntity : "{2566A36AF43E9F9E}Prefabs/Decals/Dirt/Decal_Dirt_Patch_06.et" {
- coords 4391.668 -0 7297.783
+ coords 4391.668 0 7297.783
  angles -90 -180 -180
  scale 2
 }
@@ -500,13 +500,13 @@ $grp DecalEntity : "{4AD6EB80A8B1FA3A}Prefabs/Decals/Dirt/Decal_Dirt_Patch_03.et
   FarPlane 2.6
  }
  {
-  coords 4398.946 -0 7253.812
+  coords 4398.946 0 7253.812
   angles -90 -180 -180
   scale 10
   FarPlane 2.3
  }
  {
-  coords 4405.97 -0 7267.563
+  coords 4405.97 0 7267.563
   angles -90 -180 -180
   scale 10
   FarPlane 1.56
@@ -554,7 +554,7 @@ $grp DecalEntity : "{4AD6EB80A8B1FA3A}Prefabs/Decals/Dirt/Decal_Dirt_Patch_03.et
   FarPlane 2.63
  }
  {
-  coords 4378.393 -0 7290.661
+  coords 4378.393 0 7290.661
   angles -90 -180 -180
   scale 10
   FarPlane 2.17
@@ -578,13 +578,13 @@ $grp DecalEntity : "{4AD6EB80A8B1FA3A}Prefabs/Decals/Dirt/Decal_Dirt_Patch_03.et
   FarPlane 2.05
  }
  {
-  coords 4384.105 -0 7282.655
+  coords 4384.105 0 7282.655
   angles -90 -180 -180
   scale 10
   FarPlane 2.47
  }
  {
-  coords 4387.618 -0 7280.031
+  coords 4387.618 0 7280.031
   angles -90 -180 -180
   scale 10
   FarPlane 2.31
@@ -617,7 +617,7 @@ DecalEntity : "{626BC09329441A79}Prefabs/Decals/Blood/Decal_Blood_1.et" {
 }
 $grp DecalEntity : "{71979372AFE909E5}Prefabs/Decals/Blood/BloodStain_Large_01.et" {
  {
-  coords 4405.018 -0 7265.811
+  coords 4405.018 0 7265.811
   angles -90 -180 -180
   scale 1.5
  }
@@ -837,6 +837,11 @@ $grp GenericEntity : "{AE300E34EA8FF40C}Prefabs/Props/Wrecks/Ural4320_wreck/Ural
     }
    }
    GenericEntity : "{3C8EE2D3AB64E1E5}Prefabs/Vehicles/Wheeled/Ural4320/VehParts/dim_Ural4320_cargo_canvas_closed_White.et" {
+    components {
+     SCR_BaseCompartmentManagerComponent "{2CD4A765A7D52986}" {
+      Enabled 0
+     }
+    }
     coords 0 0 0
    }
    $grp GenericEntity : "{69FDF3B29064F40F}Prefabs/Vehicles/Wheeled/Ural4320/VehParts/Wheels/Ural4320_wheel_left_01.et" {
@@ -884,6 +889,19 @@ $grp GenericEntity : "{AE300E34EA8FF40C}Prefabs/Props/Wrecks/Ural4320_wreck/Ural
     }
    }
    GenericEntity : "{3C8EE2D3AB64E1E5}Prefabs/Vehicles/Wheeled/Ural4320/VehParts/dim_Ural4320_cargo_canvas_closed_White.et" {
+    components {
+     SCR_BaseCompartmentManagerComponent "{2CD4A765A7D52986}" {
+      Enabled 0
+      DoorInfoList {
+       CompartmentDoorInfo "{60CCC705E7BDD2C3}" {
+        ContextName ""
+       }
+       CompartmentDoorInfo "{61D4848C135C081D}" {
+        ContextName ""
+       }
+      }
+     }
+    }
     coords 0 0 0
    }
    $grp GenericEntity : "{69FDF3B29064F40F}Prefabs/Vehicles/Wheeled/Ural4320/VehParts/Wheels/Ural4320_wheel_left_01.et" {
@@ -931,6 +949,11 @@ $grp GenericEntity : "{AE300E34EA8FF40C}Prefabs/Props/Wrecks/Ural4320_wreck/Ural
     }
    }
    GenericEntity : "{3C8EE2D3AB64E1E5}Prefabs/Vehicles/Wheeled/Ural4320/VehParts/dim_Ural4320_cargo_canvas_closed_White.et" {
+    components {
+     SCR_BaseCompartmentManagerComponent "{2CD4A765A7D52986}" {
+      Enabled 0
+     }
+    }
     coords 0 0 0
    }
    $grp GenericEntity : "{69FDF3B29064F40F}Prefabs/Vehicles/Wheeled/Ural4320/VehParts/Wheels/Ural4320_wheel_left_01.et" {
@@ -978,6 +1001,11 @@ $grp GenericEntity : "{AE300E34EA8FF40C}Prefabs/Props/Wrecks/Ural4320_wreck/Ural
     }
    }
    GenericEntity : "{3C8EE2D3AB64E1E5}Prefabs/Vehicles/Wheeled/Ural4320/VehParts/dim_Ural4320_cargo_canvas_closed_White.et" {
+    components {
+     SCR_BaseCompartmentManagerComponent "{2CD4A765A7D52986}" {
+      Enabled 0
+     }
+    }
     coords 0 0 0
    }
    $grp GenericEntity : "{69FDF3B29064F40F}Prefabs/Vehicles/Wheeled/Ural4320/VehParts/Wheels/Ural4320_wheel_left_01.et" {
@@ -1025,6 +1053,11 @@ $grp GenericEntity : "{AE300E34EA8FF40C}Prefabs/Props/Wrecks/Ural4320_wreck/Ural
     }
    }
    GenericEntity : "{3C8EE2D3AB64E1E5}Prefabs/Vehicles/Wheeled/Ural4320/VehParts/dim_Ural4320_cargo_canvas_closed_White.et" {
+    components {
+     SCR_BaseCompartmentManagerComponent "{2CD4A765A7D52986}" {
+      Enabled 0
+     }
+    }
     coords 0 0 0
    }
    $grp GenericEntity : "{69FDF3B29064F40F}Prefabs/Vehicles/Wheeled/Ural4320/VehParts/Wheels/Ural4320_wheel_left_01.et" {
@@ -1072,6 +1105,11 @@ $grp GenericEntity : "{AE300E34EA8FF40C}Prefabs/Props/Wrecks/Ural4320_wreck/Ural
     }
    }
    GenericEntity : "{3C8EE2D3AB64E1E5}Prefabs/Vehicles/Wheeled/Ural4320/VehParts/dim_Ural4320_cargo_canvas_closed_White.et" {
+    components {
+     SCR_BaseCompartmentManagerComponent "{2CD4A765A7D52986}" {
+      Enabled 0
+     }
+    }
     coords 0 0 0
    }
    $grp GenericEntity : "{69FDF3B29064F40F}Prefabs/Vehicles/Wheeled/Ural4320/VehParts/Wheels/Ural4320_wheel_left_01.et" {
@@ -1097,13 +1135,13 @@ DecalEntity : "{BAA55688399B3545}Prefabs/Decals/Dirt/Decal_Dirt_Patch_01.et" {
  scale 2.5
 }
 DecalEntity : "{BCF98BBA87A30CEE}Prefabs/Decals/Dirt/Decal_Dirt_Crossroad_02.et" {
- coords 4391.458 -0 7301.055
+ coords 4391.458 0 7301.055
  angles -90 -180 -180
  scale 4.2
 }
 $grp DecalEntity : "{BD0A399833C93492}Prefabs/Decals/Dirt/Decal_Dirt_Crossroad_02_V2.et" {
  {
-  coords 4400.762 -0 7301.5
+  coords 4400.762 0 7301.5
   angles -90 -180 -180
   scale 5
  }
@@ -1114,12 +1152,12 @@ $grp DecalEntity : "{BD0A399833C93492}Prefabs/Decals/Dirt/Decal_Dirt_Crossroad_0
  }
 }
 DecalEntity : "{C0FAEF93F8DB08F5}Prefabs/Decals/Dirt/Decal_Dirt_Patch_07.et" {
- coords 4391.526 -0 7299.781
+ coords 4391.526 0 7299.781
  angles -90 -180 -180
  scale 2
 }
 DecalEntity : "{C6C83117E06F2738}Prefabs/Decals/Blood/Decal_Blood_3.et" {
- coords 4399.876 -0 7257.684
+ coords 4399.876 0 7257.684
  angles -90 -180 -180
  scale 4.8
 }
@@ -1142,7 +1180,7 @@ SCR_ChimeraCharacter A4 : "{C9FC67A1DFA49821}Worlds/DimOchka/Bystrany/TvT_Peacek
  angles -7.368 164.698 7.766
 }
 DecalEntity : "{CCE57C4C9C0E5009}Prefabs/Decals/Blood/BloodStain_Small_01.et" {
- coords 4403.887 -0 7258.846
+ coords 4403.887 0 7258.846
  angles -90 -180 -180
  scale 0.8
 }
@@ -1158,7 +1196,7 @@ DecalEntity : "{D1D104EBCB9C5E2D}Prefabs/Decals/Miscellaneous/Decal_Damage_Burnt
  FarPlane 2.63
 }
 DecalEntity : "{DB80F6B92D6411B6}Prefabs/Decals/Logistics/Explosion/Decal_Logistics_Explosion_01_small.et" {
- coords 4397.492 -0 7295.236
+ coords 4397.492 0 7295.236
  angles -90 -180 -180
 }
 DecalEntity : "{EDC06ABFC31E334F}Prefabs/Decals/Blood/Decal_Blood_9.et" {

@@ -17,7 +17,8 @@ $grp PS_MissionDescription : "{3136BE42592F3B1B}PrefabsEditable/MissionDescripti
   ""\
   "ДОПОЛНИТЕЛЬНО:"\
   "1. Для захвата надо поменять флаг в двух точках;"\
-  "2. По желанию КС Банды (Жорик Толстый) может сдаться в плен."
+  "2. По желанию КС Банды (Жорик Толстый) может сдаться в плен;"\
+  "3. Смена флага 15 секунд."
   m_aVisibleForFactions {
    "RHS_AFRF"
    "Ses_NAPA"
@@ -53,6 +54,14 @@ $grp GenericEntity : "{41CA4A143FE5433E}PrefabsEditable/Auto/Structures/Military
     m_sFactionKey "Ses_NAPA"
     m_sNotificationText ""
    }
+   BaseActionsManagerComponent "{6202D4E6F133BF4A}" {
+    additionalActions {
+     PS_FlagChangeAction "{6202D4E6A53D4B3C}" {
+      Duration 15
+      m_bUseAnimation 1
+     }
+    }
+   }
   }
   coords 7973.599 16.1 1993.085
   angles 0 45 -45
@@ -65,6 +74,14 @@ $grp GenericEntity : "{41CA4A143FE5433E}PrefabsEditable/Auto/Structures/Military
     }
     m_sFactionKey "Ses_NAPA"
     m_sNotificationText ""
+   }
+   BaseActionsManagerComponent "{6202D4E6F133BF4A}" {
+    additionalActions {
+     PS_FlagChangeAction "{6202D4E6A53D4B3C}" {
+      Duration 15
+      m_bUseAnimation 1
+     }
+    }
    }
   }
   coords 7929.292 22.461 1648.847

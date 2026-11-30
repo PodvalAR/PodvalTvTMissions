@@ -1,0 +1,279 @@
+$grp SCR_AIGroup : "{09DA1D27010398FE}Prefabs/Groups/BLUFOR/RHS_USAF/Regular/dim_USAF_Squad_Motorized_Modern.et" {
+ US1 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 1
+    m_iSquadCallsign 1
+   }
+  }
+  coords 67.572 17.75 953.183
+  angles 0 154.558 0
+  m_aUnitPrefabSlots {
+   "{887E68500F44C887}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/din_Regular_W_SL.et"
+   "{89173EAE4E3886D2}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/din_Regular_W_TL_Opt.et"
+   "{363DD0A74B39F686}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/dim_Regular_W_AR.et"
+   "{3BE8AE86BC8E9FAC}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/dim_Regular_W_GL.et"
+   "{8D795587F0C0E11E}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/dim_Regular_W_LAT.et"
+   "{8FB9920169C27244}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/din_Regular_W_TL.et"
+   "{30460301A8869734}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/dim_Regular_W_AR_OPT.et"
+   "{3AC5EBC721D391FA}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/dim_Regular_W_CC.et"
+   "{AD36D88DC80D6CFC}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/dim_Regular_W_Crew.et"
+  }
+ }
+ US2 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 1
+   }
+  }
+  coords 52.25 17.75 946.36
+  angles 0 154.016 0
+  m_aUnitPrefabSlots {
+   "{887E68500F44C887}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/din_Regular_W_SL.et"
+   "{89173EAE4E3886D2}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/din_Regular_W_TL_Opt.et"
+   "{363DD0A74B39F686}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/dim_Regular_W_AR.et"
+   "{3BE8AE86BC8E9FAC}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/dim_Regular_W_GL.et"
+   "{8D795587F0C0E11E}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/dim_Regular_W_LAT.et"
+   "{8FB9920169C27244}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/din_Regular_W_TL.et"
+   "{30460301A8869734}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/dim_Regular_W_AR_OPT.et"
+   "{3AC5EBC721D391FA}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/dim_Regular_W_CC.et"
+   "{AD36D88DC80D6CFC}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/dim_Regular_W_Crew.et"
+  }
+ }
+ US9 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 2
+    m_iPlatoonCallsign 2
+   }
+  }
+  coords 3899.163 24.055 501.888
+  angles 0.322 -83.923 5.42
+  m_aUnitPrefabSlots {
+   "{CDF39FE81E3024E3}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/dim_Regular_W_CC_2.et"
+   "{AD36D88DC80D6CFC}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/dim_Regular_W_Crew.et"
+  }
+  m_sCustomNameSet "Экипаж LAV25"
+ }
+}
+$grp Vehicle : "{3312ADBF53A16DD9}Prefabs/Vehicles/Wheeled/LAV25/LAV25_RHS.et" {
+ LAV25_RHS1 {
+  coords 3895.02 23.752 505.831
+  angles -6.52 7.032 1.885
+ }
+ LAV25_RHS2 {
+  coords 67.499 17.792 945.465
+  angles 0 65.511 0
+  m_sAttachmentGroupName "US1"
+ }
+ LAV25_RHS3 {
+  coords 53.299 17.792 938.997
+  angles 0 65.511 0
+  m_sAttachmentGroupName "US2"
+ }
+}
+$grp Vehicle : "{36CFD2EC7644EFF2}Prefabs/Vehicles/Wheeled/M998/M1151_armed_Green.et" {
+ M1151_armed_Green5 {
+  coords 81.135 17.75 951.675
+  angles 0 64.495 0
+  m_sAttachmentGroupName "US3"
+ }
+ M1151_armed_Green6 {
+  coords 98.678 17.76 960.044
+  angles 0 64.495 0
+  m_sAttachmentGroupName "US4"
+ }
+ M1151_armed_Green7 {
+  coords 3897.958 18.784 550.573
+  angles -4.831 -15.502 5.946
+  m_sAttachmentGroupName "US6"
+ }
+ M1151_armed_Green2 {
+  coords 3892.534 25.532 485.987
+  angles -4.43 7.403 -0.575
+  m_sAttachmentGroupName "US6"
+ }
+}
+SCR_AIGroup US_HQ : "{A07AB5BE4D51B4F1}Prefabs/Groups/BLUFOR/RHS_USAF/Regular/MTVT/Group_RHS_USAF_ATAK_Regular_PL_1.et" {
+ coords 37.063 17.723 939.605
+ angles 0 153.448 0
+ m_aUnitPrefabSlots {
+  "{9EC031B1E3736C0A}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/din_Regular_W_PL_Opt.et"
+ }
+ m_bSnapToTerrain 0
+ m_sCustomNameSet "#PDVL_Squad_PLHQ"
+}
+$grp SCR_AIGroup : "{AEF66CED87917497}Prefabs/Groups/BLUFOR/RHS_USAF/Regular/dim_RHS_USAF_Regular_Squad_Modern.et" {
+ US3 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 1
+    m_iPlatoonCallsign 1
+   }
+  }
+  coords 84.894 17.719 961.719
+  angles 0 153.473 0
+  m_aUnitPrefabSlots {
+   "{887E68500F44C887}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/din_Regular_W_SL.et"
+   "{8FB9920169C27244}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/din_Regular_W_TL.et"
+   "{363DD0A74B39F686}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/dim_Regular_W_AR.et"
+   "{3BE8AE86BC8E9FAC}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/dim_Regular_W_GL.et"
+   "{8D795587F0C0E11E}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/dim_Regular_W_LAT.et"
+   "{8FB9920169C27244}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/din_Regular_W_TL.et"
+   "{363DD0A74B39F686}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/dim_Regular_W_AR.et"
+   "{FB74CA64C2ABE6A8}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/din_Regular_W_Rifle.et"
+   "{B38975E7667E270F}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/dim_Regular_W_Marksman_M110.et"
+  }
+  m_sCustomNameSet "Airborne Infantry Squad (M1151)"
+ }
+ US4 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 1
+    m_iPlatoonCallsign 1
+    m_iSquadCallsign 1
+   }
+  }
+  coords 102.069 17.781 970.342
+  angles 0 154.198 0
+  m_aUnitPrefabSlots {
+   "{887E68500F44C887}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/din_Regular_W_SL.et"
+   "{8FB9920169C27244}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/din_Regular_W_TL.et"
+   "{363DD0A74B39F686}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/dim_Regular_W_AR.et"
+   "{3BE8AE86BC8E9FAC}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/dim_Regular_W_GL.et"
+   "{8D795587F0C0E11E}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/dim_Regular_W_LAT.et"
+   "{8FB9920169C27244}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/din_Regular_W_TL.et"
+   "{363DD0A74B39F686}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/dim_Regular_W_AR.et"
+   "{FB74CA64C2ABE6A8}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/din_Regular_W_Rifle.et"
+   "{B38975E7667E270F}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/dim_Regular_W_Marksman_M110.et"
+  }
+  m_sCustomNameSet "Airborne Infantry Squad (M1151)"
+ }
+ US5 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 2
+    m_iPlatoonCallsign 3
+   }
+  }
+  coords 3896.642 25.524 487.631
+  angles 0 -81.076 0
+  m_aUnitPrefabSlots {
+   "{887E68500F44C887}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/din_Regular_W_SL.et"
+   "{8FB9920169C27244}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/din_Regular_W_TL.et"
+   "{363DD0A74B39F686}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/dim_Regular_W_AR.et"
+   "{3BE8AE86BC8E9FAC}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/dim_Regular_W_GL.et"
+   "{8D795587F0C0E11E}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/dim_Regular_W_LAT.et"
+   "{8FB9920169C27244}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/din_Regular_W_TL.et"
+   "{363DD0A74B39F686}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/dim_Regular_W_AR.et"
+   "{FB74CA64C2ABE6A8}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/din_Regular_W_Rifle.et"
+   "{B38975E7667E270F}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/dim_Regular_W_Marksman_M110.et"
+  }
+  m_sCustomNameSet "Airborne Infantry Squad (M1151+M1083)"
+ }
+ US6 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 2
+   }
+  }
+  coords 3893.385 18.399 556.988
+  angles 0 74.782 0
+  m_aUnitPrefabSlots {
+   "{887E68500F44C887}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/din_Regular_W_SL.et"
+   "{8FB9920169C27244}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/din_Regular_W_TL.et"
+   "{363DD0A74B39F686}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/dim_Regular_W_AR.et"
+   "{3BE8AE86BC8E9FAC}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/dim_Regular_W_GL.et"
+   "{8D795587F0C0E11E}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/dim_Regular_W_LAT.et"
+   "{8FB9920169C27244}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/din_Regular_W_TL.et"
+   "{363DD0A74B39F686}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/dim_Regular_W_AR.et"
+   "{FB74CA64C2ABE6A8}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/din_Regular_W_Rifle.et"
+   "{B38975E7667E270F}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/dim_Regular_W_Marksman_M110.et"
+  }
+  m_sCustomNameSet "Airborne Infantry Squad (M1151)"
+ }
+ US7 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 2
+    m_iPlatoonCallsign 1
+   }
+  }
+  coords 3903.037 20.369 534.042
+  angles 0 -85.626 0
+  m_aUnitPrefabSlots {
+   "{887E68500F44C887}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/din_Regular_W_SL.et"
+   "{8FB9920169C27244}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/din_Regular_W_TL.et"
+   "{363DD0A74B39F686}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/dim_Regular_W_AR.et"
+   "{3BE8AE86BC8E9FAC}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/dim_Regular_W_GL.et"
+   "{8D795587F0C0E11E}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/dim_Regular_W_LAT.et"
+   "{8FB9920169C27244}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/din_Regular_W_TL.et"
+   "{363DD0A74B39F686}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/dim_Regular_W_AR.et"
+   "{FB74CA64C2ABE6A8}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/din_Regular_W_Rifle.et"
+   "{B38975E7667E270F}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/dim_Regular_W_Marksman_M110.et"
+  }
+  m_sCustomNameSet "Airborne Infantry Squad (M1083 + Mortar)"
+ }
+ US8 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 2
+    m_iPlatoonCallsign 1
+    m_iSquadCallsign 1
+   }
+  }
+  coords 3900.664 22.507 515.648
+  angles 1.857 -82.612 6.528
+  m_aUnitPrefabSlots {
+   "{887E68500F44C887}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/din_Regular_W_SL.et"
+   "{8FB9920169C27244}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/din_Regular_W_TL.et"
+   "{363DD0A74B39F686}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/dim_Regular_W_AR.et"
+   "{3BE8AE86BC8E9FAC}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/dim_Regular_W_GL.et"
+   "{8D795587F0C0E11E}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/dim_Regular_W_LAT.et"
+   "{8FB9920169C27244}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/din_Regular_W_TL.et"
+   "{363DD0A74B39F686}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/dim_Regular_W_AR.et"
+   "{FB74CA64C2ABE6A8}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/din_Regular_W_Rifle.et"
+   "{B38975E7667E270F}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/dim_Regular_Modern/Winter/dim_Regular_W_Marksman_M110.et"
+  }
+  m_sCustomNameSet "Airborne Infantry Squad (M1083 + Mortar)"
+ }
+}
+Vehicle dim_M1025_armed_M2HB1 : "{B995CA2A76E7924A}Prefabs/Vehicles/Wheeled/M998/dim_M1025_armed_M2HB1.et" {
+ coords 88.307 17.75 955.016
+ angles 0 63.452 0
+ m_sAttachmentGroupName "US3"
+}
+$grp Vehicle : "{D574C943C9F8C9DF}Prefabs/Vehicles/Wheeled/M998/M1151_armed_M2HB_AP.et" {
+ M1151_armed_M2HB_AP3 {
+  coords 107.454 17.812 964.127
+  angles 0 65.948 0
+  m_sAttachmentGroupName "US4"
+ }
+ M1151_armed_M2HB_AP4 {
+  coords 3895.727 18.093 558.287
+  angles -6.641 -15.316 2.735
+  m_sAttachmentGroupName "US6"
+ }
+}
+$grp Vehicle : "{D63E8CFB4CAA9B32}Prefabs/Vehicles/Wheeled/M1083/M1083_Transport_Covered.et" {
+ M1083_Transport_Covered2 {
+  coords 3898.917 19.894 540.155
+  angles -6.44 3.385 3.181
+  m_sAttachmentGroupName "US7"
+ }
+ M1083_Transport_Covered3 {
+  coords 3897.138 22.145 521.167
+  angles -6.812 11.232 2.274
+  m_sAttachmentGroupName "US8"
+ }
+ M1083_Transport_Covered4 {
+  coords 3894.074 24.56 496.354
+  angles -5.317 6.901 -0.643
+  m_sAttachmentGroupName "US8"
+ }
+}
+Vehicle M1083_Command1 : "{D9E287595E3AF7C5}Prefabs/Vehicles/Wheeled/M1083/M1083_Command.et" {
+ coords 39.84 17.779 933.263
+ angles 0 65.593 0
+ m_sAttachmentGroupName "US_HQ"
+}
