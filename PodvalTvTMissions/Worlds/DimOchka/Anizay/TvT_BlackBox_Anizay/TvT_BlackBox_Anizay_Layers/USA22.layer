@@ -1,0 +1,117 @@
+Vehicle MH6M1 {
+ coords 5203.618 207.307 1777.236
+ angles 0 -78.844 0
+ m_sAttachmentGroupName "PILOT2"
+}
+$grp Vehicle : "{123595894023C474}Prefabs/Vehicles/Wheeled/LAV25/LAV25_RHS_D.et" {
+ LAV25_RHS_D1 {
+  coords 3072.332 144.375 8493.637
+  angles 0 -52.419 0
+  m_sAttachmentGroupName "AMER6"
+ }
+ LAV25_RHS_D2 {
+  coords 3061.61 144.098 8502.67
+  angles -1.895 -45.305 0.643
+  m_sAttachmentGroupName "AMER7"
+ }
+}
+Vehicle M998_covered_USAF_D1 : "{3F5936DB9D87969C}Prefabs/Vehicles/Wheeled/M998/M998_covered_USAF_D.et" {
+ coords 3055.317 143.813 8511.012
+ angles 0 -30.666 0
+ m_sAttachmentGroupName "AMER8"
+}
+$grp Vehicle : "{533820E8979A44A9}Prefabs/Vehicles/Wheeled/M998/M1151_armed_M2HB_Tan.et" {
+ M1151_armed_M2HB_Tan1 {
+  coords 4529.973 134.875 5821.218
+  angles 0 -167.037 0
+  m_sAttachmentGroupName "AMER3"
+ }
+ M1151_armed_M2HB_Tan2 {
+  coords 4531.219 134.875 5828.457
+  angles 0 -170.759 0
+  m_sAttachmentGroupName "AMER3"
+ }
+ M1151_armed_M2HB_Tan3 {
+  coords 4531.708 134.875 5840.049
+  angles 0 -179.132 0
+  m_sAttachmentGroupName "AMER4"
+ }
+ M1151_armed_M2HB_Tan4 {
+  coords 4531.644 134.875 5848.446
+  angles 0 -179.132 0
+  m_sAttachmentGroupName "AMER4"
+ }
+ M1151_armed_M2HB_Tan5 {
+  coords 3080.357 144.444 8487.637
+  angles 0 -54.843 0
+  m_sAttachmentGroupName "AMER5"
+ }
+}
+$grp SCR_AIGroup : "{6981CA4A67B1A730}Prefabs/Groups/BLUFOR/RHS_USAF/Regular/Group_RHS_USAF_Regular_Heli.et" {
+ PILOT2 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 4
+    m_iSquadCallsign 1
+   }
+  }
+  coords 5201.403 207.319 1767.053
+  angles 0 15 0
+  m_aUnitPrefabSlots {
+   "{E6ED31C1595C8E3A}Worlds/DimOchka/Kunar/TvT_30Seconds_Kunar/dim_Pilot_30Second_USAF_M.et"
+   "{B0114810A7D17BBE}Worlds/DimOchka/Kunar/TvT_30Seconds_Kunar/dim_Pilot_30Seconds_USAF.et"
+  }
+ }
+ PILOT {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 4
+   }
+  }
+  coords 5199.135 207.319 1752.105
+  angles 0 -165 0
+  m_aUnitPrefabSlots {
+   "{E6ED31C1595C8E3A}Worlds/DimOchka/Kunar/TvT_30Seconds_Kunar/dim_Pilot_30Second_USAF_M.et"
+   "{B0114810A7D17BBE}Worlds/DimOchka/Kunar/TvT_30Seconds_Kunar/dim_Pilot_30Seconds_USAF.et"
+  }
+ }
+}
+Vehicle UH1H_armed_gunship_HE_sharkNose_APKWS1 : "{B358C5261525C945}Prefabs/Vehicles/Helicopters/UH1H/UH1H_armed_gunship_HE_sharkNose_APKWS.et" {
+ coords 5197.509 207.318 1743.825
+ angles 0 -78.461 0
+ m_sAttachmentGroupName "PILOT"
+}
+$grp Vehicle : "{BC58478FE724BCEF}Prefabs/Vehicles/Wheeled/M998/M1025_USAF_D.et" {
+ M1025_USAF_D1 {
+  coords 3087.688 144.531 8482.261
+  angles 0 -55.205 0
+  m_sAttachmentGroupName "AMER5"
+ }
+ M1025_USAF_D2 {
+  coords 4532.01 134.875 5861.9
+  angles 0 180 0
+  m_sAttachmentGroupName "AMER2"
+ }
+ M1025_USAF_D3 {
+  coords 4531.919 134.875 5870.645
+  angles 0 -180 0
+  m_sAttachmentGroupName "AMER2"
+ }
+}
+Vehicle UAZ469_Camo1 : "{E1A99B5F2DC9B38A}Prefabs/Vehicles/Wheeled/UAZ469/UAZ469_Camo.et" {
+ components {
+  SCR_UniversalInventoryStorageComponent "{5AD4F813E67ECB5D}" {
+   MultiSlots {
+    MultiSlotConfiguration "{684C5ECBD8039936}" {
+     SlotTemplate InventoryStorageSlot Mines {
+      Prefab "{B05A816C0BF50802}Prefabs/Weapons/Explosives/Mine_PMN4/Mine_PMN4.et"
+     }
+     NumSlots 10
+    }
+   }
+  }
+ }
+ coords 8287.224 218.062 8799.841
+ angles 0 -52.128 0
+ m_sAttachmentGroupName "AMER9"
+}

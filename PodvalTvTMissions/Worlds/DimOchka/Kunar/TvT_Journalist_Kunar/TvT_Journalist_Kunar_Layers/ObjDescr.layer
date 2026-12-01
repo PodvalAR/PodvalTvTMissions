@@ -1,0 +1,144 @@
+$grp PS_MissionDescription : "{3136BE42592F3B1B}PrefabsEditable/MissionDescription/EditableMissionDescription.et" {
+ {
+  coords 6876.31 5.565 6301.583
+  m_sTitle "Правила и задачи"
+  m_sTextData "ПРАВИЛА:"\
+  "1. Правила проекта."\
+  ""\
+  "ЗАДАЧИ:"\
+  "• ВС РФ: "\
+  " 1. Найти журналиста (синяя зона)."\
+  ""\
+  "• ИОН:"\
+  " 1. Не дать найти журналиста."\
+  ""\
+  "Дополнительно:"\
+  "1. У ИОН есть СМАВ и ЗУ-23."
+  m_aVisibleForFactions {
+   "RHS_AFRF"
+   "RHS_ION"
+   "Ses_TKR"
+   ""
+  }
+  m_bEmptyFactionVisibility 1
+ }
+ {
+  coords 6876.31 5.565 6301.583
+  m_sTitle "Обстановка"
+  m_sDescriptionLayout "{B6DE04F7CF7A95DA}UI/MissionDescription/DescriptionEditableScrollable.layout"
+  m_sTextData "Провинция Кунар, Афганистан. "\
+  "ЧВК \"ИОН\", действуя в интересах неизвестного заказчика, проводит массовую зачистку свидетелей собственных преступлений в поселении Зара-Кот. Однако происходящее попадает на видеозапись журналиста из CNN. Одному из выживших гражданских удаётся добраться до российской военной базы и сообщить о случившемся. По его словам, последним местом, где видели журналиста, стал железный ангар, куда его увели бойцы ИОН."\
+  ""\
+  "Получив информацию, ВС РФ начинают операцию по поиску журналиста, освобождению возможных заложников и зачистке поселения от сил ЧВК. Для ИОН утечка информации грозит серьёзными последствиями, поэтому они готовы уничтожить любые улики и не оставить свидетелей."
+  m_aVisibleForFactions {
+   "RHS_AFRF"
+   "RHS_ION"
+   "Ses_TKR"
+   ""
+  }
+  m_bEmptyFactionVisibility 1
+ }
+}
+$grp PS_Objective : "{A4F0B4846EF850C4}Prefabs/Objective/Objective.et" {
+ AFRF_WIN {
+  coords 3829.863 28 3425.816
+  m_sTitle "Журналист найден"
+  m_sFactionKey "RHS_AFRF"
+ }
+ ION_WIN {
+  coords 3834.272 28 3404.242
+  m_sTitle "Журналист не найден"
+  m_sFactionKey "RHS_ION"
+ }
+}
+PolylineShapeEntity : "{BD11B8FAA469D169}Prefabs/PolyZone/PolyZone.et" {
+ components {
+  PS_PolyZone "{60E90266F25533F6}" {
+   m_cPolygonColor 0.506 0.584 0.812 1
+   m_fPolygonUVScale 0.44
+   m_cPolygonBorderColor 0 0.125 0.502 1
+   m_aVisibleForFactions {
+    "RHS_ION"
+    "RHS_AFRF"
+    ""
+   }
+  }
+ }
+ coords 1421.408 299.95 2063.537
+ Points {
+  ShapePoint "{6B02FE721E992666}" {
+   Position -16.29 -0.679 0.931
+  }
+  ShapePoint "{6B02FE721EDA68D9}" {
+   Position -22.206 -2.147 11.446
+  }
+  ShapePoint "{6B02FE7219B7FB2C}" {
+   Position -24.403 -2.098 49.927
+  }
+  ShapePoint "{6B02FE7219F6C5AE}" {
+   Position -24.025 -1.715 73.306
+  }
+  ShapePoint "{6B02FE721928E095}" {
+   Position -33.096 -0.662 97.923
+  }
+  ShapePoint "{6B02FE7218C31E0C}" {
+   Position -38.742 1.639 132.999
+  }
+  ShapePoint "{6B02FE721866C4CD}" {
+   Position -42.072 -0.748 166.003
+  }
+  ShapePoint "{6B02FE721BA7CD52}" {
+   Position -47.75 -0.508 191.631
+  }
+  ShapePoint "{6B02FE721B420D7B}" {
+   Position -55.123 -0.072 253.356
+  }
+  ShapePoint "{6B02FE721AD10EA3}" {
+   Position -41.188 2.05 264.7
+  }
+  ShapePoint "{6B02FE721A1CDECF}" {
+   Position -3.48 0.326 267.621
+  }
+  ShapePoint "{6B02FE722562056A}" {
+   Position 33.58 -0.224 272.646
+  }
+  ShapePoint "{6B02FE7224CADC94}" {
+   Position 87.002 -9.698 271.195
+  }
+  ShapePoint "{6B02FE7224050072}" {
+   Position 108.713 -10.784 254.209
+  }
+  ShapePoint "{6B02FE72272F39B3}" {
+   Position 116.673 -14.642 211.868
+  }
+  ShapePoint "{6B02FE7226DFD3C4}" {
+   Position 138.036 -7.601 162.759
+  }
+  ShapePoint "{6B02FE722611DF51}" {
+   Position 157.73 3.778 107.976
+  }
+  ShapePoint "{6B02FE7221C60F42}" {
+   Position 161.177 5.717 65.431
+  }
+  ShapePoint "{6B02FE72216C8DF1}" {
+   Position 156.646 2.673 32.101
+  }
+  ShapePoint "{6B02FE722072A77A}" {
+   Position 92.862 -2.711 -1.342
+  }
+  ShapePoint "{6B02FE7223B721AB}" {
+   Position 71.256 -0.044 -10.75
+  }
+  ShapePoint "{6B02FE722354B0C3}" {
+   Position 35.16 0.093 -26.445
+  }
+ }
+}
+GenericEntity : "{E6FC6DD69FA3479F}Prefabs/System/DRG_MissionEndTimerPrefab.et" {
+ components {
+  DRG_MissionEndTimerComponent "{651B0839B21B3BBF}" {
+   m_iMissionTime 2700
+  }
+ }
+ coords 5547.709 75.207 4020.56
+}
