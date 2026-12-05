@@ -1,4 +1,20 @@
 Vehicle BTR70_AFRF1 : "{447CFE8D73F95C3E}Prefabs/Vehicles/Wheeled/BTR70/BTR70_AFRF.et" {
+ components {
+  SCR_UniversalInventoryStorageComponent "{59168B38F20DFF74}" {
+   MultiSlots {
+    MultiSlotConfiguration "{663B62A053FFD007}" {
+     SlotTemplate InventoryStorageSlot pkmt {
+      Prefab ""
+     }
+    }
+    MultiSlotConfiguration "{64D4DE0BB6902C5F}" {
+     SlotTemplate InventoryStorageSlot RPG22 {
+      Prefab ""
+     }
+    }
+   }
+  }
+ }
  coords 3654.297 20 3828.761
  angles 0 -103.422 0
  m_sAttachmentGroupName "afrf7"

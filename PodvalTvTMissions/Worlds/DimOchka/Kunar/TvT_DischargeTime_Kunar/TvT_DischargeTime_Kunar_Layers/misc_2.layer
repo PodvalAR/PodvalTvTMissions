@@ -1,6 +1,6 @@
 $grp StaticModelEntity : "{07F043DD6AACCD0B}Prefabs/Structures/Infrastructure/Barriers/BarGate_01/BarGate_01.et" {
  {
-  coords 2947.168 -0 2856.383
+  coords 2947.168 0 2856.383
   angles 1.063 102.08 -0.688
  }
  {
@@ -31,12 +31,20 @@ $grp DecalEntity : "{3BD66CDD309673DB}Prefabs/Decals/Blood/BloodStain_Drops_01.e
  }
 }
 Vehicle UAZ452_ambulance1 : "{43C4AF1EEBD001CE}Prefabs/Vehicles/Wheeled/UAZ452/UAZ452_ambulance.et" {
+ components {
+  SCR_FuelManagerComponent "{5622A70CD78A9E2C}" {
+   FuelNodes {
+    SCR_FuelNode "{5622A70CD4036C5A}" {
+     m_fInitialFuelTankState 0
+    }
+    SCR_FuelNode "{5628CA8A557A363F}" {
+     m_fInitialFuelTankState 0
+    }
+   }
+  }
+ }
  coords 3098.78 17 2862.142
  angles 0 15 0
-}
-Vehicle SP_Ikarus1 : "{5F8E1CA6E130809D}Prefabs/Vehicles/Wheeled/Ikarus250/SP_Ikarus250.et" {
- coords 3083.457 17 2862.35
- angles 0 11.792 0
 }
 $grp GenericEntity : "{64C9C1D1C2C1B38D}Prefabs/Props/Infrastructure/Roadblocks/RoadBlock_01.et" {
  {
@@ -164,7 +172,7 @@ $grp GenericEntity : "{ABB02215262D81F5}PrefabsEditable/Auto/ConflictRHS/E_Check
 }
 $grp DecalEntity : "{CCE57C4C9C0E5009}Prefabs/Decals/Blood/BloodStain_Small_01.et" {
  {
-  coords 3099.503 -0 2855.636
+  coords 3099.503 0 2855.636
   angles -90 -180 -180
   scale 0.8
  }
