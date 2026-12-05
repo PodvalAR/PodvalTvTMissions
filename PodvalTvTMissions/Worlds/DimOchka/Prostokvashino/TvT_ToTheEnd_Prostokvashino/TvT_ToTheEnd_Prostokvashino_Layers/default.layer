@@ -1,0 +1,32 @@
+SCR_AIWorld : "{E0A05C76552E7F58}Prefabs/AI/SCR_AIWorld.et" {
+ coords 4586.723 48.451 10157.875
+}
+PerceptionManager PerceptionManager1 : "{028DAEAD63E056BE}Prefabs/World/Game/PerceptionManager.et" {
+ coords 4591.123 48.682 10155.129
+}
+PS_GameModeCoop PS_GameMode_Lobby1 : "{9C2001FE7A2F2281}Prefabs/MP/Modes/PS_GameMode_Lobby.et" {
+ components {
+  SCR_TimeAndWeatherHandlerComponent "{5EE3229927D4D2F5}" {
+   m_bUsePredefineStartingTimeAndWeather 1
+   m_aStartingWeatherAndTime {
+    SCR_TimeAndWeatherState "{6AF9299E1C6DA699}" {
+     m_sWeatherPresetName "Cloudy"
+    }
+   }
+  }
+ }
+ coords 4589.849 48.617 10155.616
+ {
+  SCR_FactionManager "6AF9177A30844D5B" {
+   ID "5ED9088735FF2D8B"
+   Factions {
+    SCR_Faction "{604D1A678B852591}" {
+     UIInfo SCR_FactionUIInfo "{604D1A6037B69643}" {
+      Name "Дикие"
+      m_sNameUpper "Дикие"
+     }
+    }
+   }
+  }
+ }
+}

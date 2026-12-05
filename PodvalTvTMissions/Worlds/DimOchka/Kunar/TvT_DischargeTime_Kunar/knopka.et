@@ -1,0 +1,36 @@
+GenericEntity : "{D4B2EE47859D39BD}Worlds/DimOchka/Prostokvashino/TvT_ToTheEnd_Prostokvashino/radio_dim.et" {
+ ID "50C6D20663830070"
+ components {
+  SoundComponent "{6AD114110BCB9A4B}" {
+   Enabled 0
+  }
+  MeshObject "{5472A771D2979ECD}" {
+   Object "{0755E1856DE90154}Assets/Items/Medicine/MorphineInjection_01/MorphineInjection_01_empty.xob"
+  }
+  SCR_FlagComponent "{5E3C95A1E1EE9681}" {
+   m_aObjectiveNames {
+    "TKR_WIN"
+   }
+   m_sFactionKey "RHS_AFRF"
+   m_sNotificationText "Цель ликвидирована"
+  }
+  BaseActionsManagerComponent "{6202D4E6F133BF4A}" {
+   ActionContexts {
+    UserActionContext "{6202D793E4B0C277}" {
+     Position PointInfo "{6202D793E70D1EFB}" {
+      Offset 0.0048 -0.1175 0.1166
+     }
+    }
+   }
+   additionalActions {
+    PS_FlagChangeAction "{6202D4E6A53D4B3C}" {
+     UIInfo UIInfo "{6202D793D0C82106}" {
+      Name "Ввести яд"
+     }
+    }
+   }
+  }
+ }
+ coords 3111.948 17.774 2860.21
+ angles 0 -168.028 0
+}

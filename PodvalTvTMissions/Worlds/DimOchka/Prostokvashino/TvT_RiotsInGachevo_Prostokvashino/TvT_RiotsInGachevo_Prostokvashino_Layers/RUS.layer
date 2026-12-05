@@ -1,0 +1,284 @@
+$grp Vehicle : "{0A6469CD4B52063A}Worlds/DimOchka/Prostokvashino/TvT_RiotsInGachevo_Prostokvashino/K4386_FSB_Beacon.et" {
+ K4386_FSB_Beacon1 {
+  coords 4841.827 61.305 2359.503
+  angles 0 84.585 0
+  m_sAttachmentGroupName "FSB6"
+ }
+ K4386_FSB_Beacon2 {
+  coords 4830.244 61.185 2357.836
+  angles 0 84.585 0
+  m_sAttachmentGroupName "FSB5"
+ }
+ K4386_FSB_Beacon3 {
+  coords 4817.211 61.042 2356.349
+  angles 0 84.585 0
+  m_sAttachmentGroupName "FSB4"
+ }
+ K4386_FSB_Beacon4 {
+  coords 8930.905 59.315 3461.14
+  angles -3.824 -175.864 3.302
+  m_sAttachmentGroupName "FSB7"
+ }
+ K4386_FSB_Beacon5 {
+  coords 8930.538 60.223 3473.412
+  angles -2.636 169.145 0.505
+  m_sAttachmentGroupName "FSB8"
+ }
+ K4386_FSB_Beacon6 {
+  coords 5979.824 11.252 4199.595
+  angles 0 167.633 0
+  m_sAttachmentGroupName "FSB9"
+ }
+}
+$grp SCR_AIGroup : "{1128EBD3DDFF1D07}Prefabs/Groups/OPFOR/RHS_AFRF/Regular/Group_RHS_AFRF_Regular_Motorized.et" {
+ CREW1 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 1
+    m_iSquadCallsign 2
+   }
+  }
+  coords 5958.901 11.456 4241.64
+  angles 0 50.29 0
+  m_aUnitPrefabSlots {
+   "{F8F5DF9F36B961A6}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/Char_RHS_AFRF_Regular_CC.et"
+   "{C71B7D7DEAD5B6F3}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/Char_RHS_AFRF_Regular_Crew.et"
+  }
+  m_sCustomNameSet "Экипаж БТР-70"
+ }
+ CREW2 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 1
+    m_iSquadCallsign 1
+   }
+  }
+  coords 5957.311 11.456 4225.598
+  angles 0 64.391 0
+  m_aUnitPrefabSlots {
+   "{F8F5DF9F36B961A6}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/Char_RHS_AFRF_Regular_CC.et"
+   "{C71B7D7DEAD5B6F3}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/Char_RHS_AFRF_Regular_Crew.et"
+  }
+  m_sCustomNameSet "Экипаж БТР-70"
+ }
+ CREW3 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 1
+   }
+  }
+  coords 5971.11 11.311 4202.698
+  angles 0 44.294 0
+  m_aUnitPrefabSlots {
+   "{F8F5DF9F36B961A6}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/Char_RHS_AFRF_Regular_CC.et"
+   "{C71B7D7DEAD5B6F3}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/Char_RHS_AFRF_Regular_Crew.et"
+  }
+  m_sCustomNameSet "Экипаж БТР-70"
+ }
+}
+$grp Vehicle : "{447CFE8D73F95C3F}Prefabs/Vehicles/Wheeled/BTR70/BTR70_AFRF_camo.et" {
+ BTR70_AFRF_camo1 {
+  coords 5973.111 11.438 4211.749
+  angles 0 159.499 0
+  m_sAttachmentGroupName "CREW3"
+ }
+ BTR70_AFRF_camo2 {
+  coords 5965.093 11.438 4230.628
+  angles 0 173.854 0
+  m_sAttachmentGroupName "CREW2"
+ }
+ BTR70_AFRF_camo3 {
+  coords 5957.519 11.438 4248.28
+  angles 0 143.854 0
+  m_sAttachmentGroupName "CREW1"
+ }
+}
+$grp SCR_AIGroup : "{8A24F086E661B2E7}Prefabs/Groups/OPFOR/RHS_AFRF/SOBR/dim_SOBR_Squad.et" {
+ FSB {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 1
+    m_iPlatoonCallsign 1
+   }
+  }
+  coords 5965.587 11.419 4211.355
+  angles 0 58.75 0
+  m_aUnitPrefabSlots {
+   "{A00A4093FDC54CEC}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_SL.et"
+   "{A7CDBAC29B43F62F}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_TL.et"
+   "{9F956F96A10EFA1C}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_MG.et"
+   "{675FA401C10F8781}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_Shield.et"
+   "{8CD05A45E2205880}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_Rfl.et"
+   "{4A801C53C9AE4635}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_RFL2.et"
+   "{C057CFAD38F687D5}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_GL.et"
+   "{E1D7FE60481FC1C6}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_LAT.et"
+  }
+  m_bSnapToTerrain 0
+  m_sCustomNameSet "ФСБ \"Альфа\""
+ }
+ FSB2 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 1
+    m_iPlatoonCallsign 2
+   }
+  }
+  coords 5958.94 11.419 4234.936
+  angles 0 101.287 0
+  m_aUnitPrefabSlots {
+   "{A00A4093FDC54CEC}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_SL.et"
+   "{A7CDBAC29B43F62F}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_TL.et"
+   "{9F956F96A10EFA1C}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_MG.et"
+   "{675FA401C10F8781}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_Shield.et"
+   "{AF1C50AAC54BD15E}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_RFL3.et"
+   "{92287592B0275869}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_RFL4.et"
+   "{C057CFAD38F687D5}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_GL.et"
+   "{E1D7FE60481FC1C6}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_LAT.et"
+  }
+  m_bSnapToTerrain 0
+  m_sCustomNameSet "ФСБ \"Альфа\""
+ }
+ FSB3 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 1
+    m_iPlatoonCallsign 3
+   }
+  }
+  coords 5951.932 11.419 4247.692
+  angles 0 51.653 0
+  m_aUnitPrefabSlots {
+   "{A00A4093FDC54CEC}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_SL.et"
+   "{A7CDBAC29B43F62F}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_TL.et"
+   "{9F956F96A10EFA1C}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_MG.et"
+   "{675FA401C10F8781}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_Shield.et"
+   "{4A801C53C9AE4635}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_RFL2.et"
+   "{AF1C50AAC54BD15E}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_RFL3.et"
+   "{C057CFAD38F687D5}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_GL.et"
+   "{E1D7FE60481FC1C6}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_LAT.et"
+  }
+  m_bSnapToTerrain 0
+  m_sCustomNameSet "ФСБ \"Альфа\""
+ }
+ FSB4 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 2
+    m_iSquadCallsign 2
+   }
+  }
+  coords 4818.976 61.15 2359.734
+  angles 0 173.181 0
+  m_aUnitPrefabSlots {
+   "{A00A4093FDC54CEC}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_SL.et"
+   "{A7CDBAC29B43F62F}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_TL.et"
+   "{9F956F96A10EFA1C}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_MG.et"
+   "{675FA401C10F8781}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_Shield.et"
+   "{8CD05A45E2205880}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_Rfl.et"
+   "{4A801C53C9AE4635}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_RFL2.et"
+   "{C057CFAD38F687D5}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_GL.et"
+   "{28698B317F505249}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_Sniper.et"
+  }
+  m_bSnapToTerrain 0
+  m_sCustomNameSet "ФСБ \"Альфа\""
+ }
+ FSB5 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 2
+    m_iSquadCallsign 1
+   }
+  }
+  coords 4832.192 61.15 2361.314
+  angles 0 173.181 0
+  m_aUnitPrefabSlots {
+   "{A00A4093FDC54CEC}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_SL.et"
+   "{A7CDBAC29B43F62F}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_TL.et"
+   "{9F956F96A10EFA1C}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_MG.et"
+   "{675FA401C10F8781}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_Shield.et"
+   "{AF1C50AAC54BD15E}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_RFL3.et"
+   "{4A801C53C9AE4635}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_RFL2.et"
+   "{C057CFAD38F687D5}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_GL.et"
+   "{28698B317F505249}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_Sniper.et"
+  }
+  m_bSnapToTerrain 0
+  m_sCustomNameSet "ФСБ \"Альфа\""
+ }
+ FSB6 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 2
+   }
+  }
+  coords 4844.389 61.15 2362.772
+  angles 0 173.181 0
+  m_aUnitPrefabSlots {
+   "{A00A4093FDC54CEC}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_SL.et"
+   "{A7CDBAC29B43F62F}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_TL.et"
+   "{9F956F96A10EFA1C}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_MG.et"
+   "{675FA401C10F8781}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_Shield.et"
+   "{92287592B0275869}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_RFL4.et"
+   "{AF1C50AAC54BD15E}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_RFL3.et"
+   "{C057CFAD38F687D5}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_GL.et"
+   "{28698B317F505249}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_Sniper.et"
+  }
+  m_bSnapToTerrain 0
+  m_sCustomNameSet "ФСБ \"Альфа\""
+ }
+ FSB7 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 3
+   }
+  }
+  coords 8933.567 59.563 3457.664
+  angles 0 -81.819 0
+  m_aUnitPrefabSlots {
+   "{A00A4093FDC54CEC}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_SL.et"
+   "{A7CDBAC29B43F62F}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_TL.et"
+   "{9F956F96A10EFA1C}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_MG.et"
+   "{675FA401C10F8781}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_Shield.et"
+   "{8CD05A45E2205880}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_Rfl.et"
+   "{4A801C53C9AE4635}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_RFL2.et"
+   "{C057CFAD38F687D5}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_GL.et"
+   "{28698B317F505249}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_Sniper.et"
+  }
+  m_bSnapToTerrain 0
+  m_sCustomNameSet "ФСБ \"Альфа\""
+ }
+ FSB8 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 3
+    m_iSquadCallsign 1
+   }
+  }
+  coords 8935.001 60.168 3471.191
+  angles 0 -104.517 0
+  m_aUnitPrefabSlots {
+   "{A00A4093FDC54CEC}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_SL.et"
+   "{A7CDBAC29B43F62F}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_TL.et"
+   "{9F956F96A10EFA1C}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_MG.et"
+   "{675FA401C10F8781}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_Shield.et"
+   "{AF1C50AAC54BD15E}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_RFL3.et"
+   "{4A801C53C9AE4635}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_RFL2.et"
+   "{C057CFAD38F687D5}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_GL.et"
+   "{28698B317F505249}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_Sniper.et"
+  }
+  m_bSnapToTerrain 0
+  m_sCustomNameSet "ФСБ \"Альфа\""
+ }
+ FSB9 {
+  coords 5974.091 11.419 4201.637
+  angles 0 79.749 0
+  m_aUnitPrefabSlots {
+   "{A99E8B9FD80EAE94}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_HQ.et"
+   "{A7CDBAC29B43F62F}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_TL.et"
+   "{C057CFAD38F687D5}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_GL.et"
+   "{675FA401C10F8781}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_Shield.et"
+   "{8CD05A45E2205880}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/FSB/Alpha/dim_FSB_A_Rfl.et"
+  }
+  m_bSnapToTerrain 0
+  m_sCustomNameSet "Командир операции"
+ }
+}

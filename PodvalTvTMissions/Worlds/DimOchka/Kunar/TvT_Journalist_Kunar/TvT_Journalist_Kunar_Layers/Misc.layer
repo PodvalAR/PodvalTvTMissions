@@ -1,0 +1,406 @@
+CinematicEntity Scene {
+ coords 0 0 0
+ Scene CinematicScene "{6AD6CDB896B539AE}" {
+  Tracks {
+   AnimationCinematicTrack "{6AD6CDB891C8CB8D}" {
+    TrackName "A"
+    Play BooleanCinematicTrack "{6AD6CDB891C8CA64}" {
+     TrackName "Play"
+    }
+   }
+  }
+ }
+}
+GenericEntity {
+ components {
+  MeshObject "{6AD6CDB83FEFE951}" {
+   Object "{CE9299E99CA39361}Assets/Items/Medicine/Scissors_01/Scissors.xob"
+  }
+ }
+ coords 1475.094 300.762 2183.44
+ angles 90 0 66.22
+}
+GenericEntity : "{09AAA51D935DAF1E}Prefabs/Props/Furniture/CupboardOld_01/CupboardOld_01_large.et" {
+ coords 1478.023 300.242 2187.367
+ angles 0 -95.498 0
+}
+DecalEntity : "{1D29A6E8766D3A4C}Prefabs/Decals/Blood/Decal_Blood_11.et" {
+ coords 1473.573 0.271 2187.503
+ angles -90 -180 -180
+ scale 4.8
+}
+$grp DecalEntity : "{1DC3A792132D86CB}Prefabs/Decals/Blood/BloodStain_Large_02.et" {
+ {
+  coords 1475.237 -163.8 2183.514
+  angles -90 180 168.69
+  scale 0.39
+ }
+ {
+  coords 1475.586 -164.296 2181.169
+  angles -90 180 168.69
+  scale 1.5
+ }
+ {
+  coords 1475.55 0.294 2186.83
+  angles -90 0 0
+  scale 1.5
+  FarPlane 2.03
+ }
+ {
+  coords 1476.04 0.294 2186.101
+  angles -90 0 0
+  scale 1.5
+  FarPlane 2.03
+ }
+ {
+  coords 1474.675 0.294 2185.062
+  angles -90 0 0
+  scale 1.5
+  FarPlane 2.03
+ }
+ {
+  coords 1474.078 0.294 2185.978
+  angles -90 0 0
+  scale 1.5
+  FarPlane 2.03
+ }
+ {
+  coords 1473.957 0.294 2186.555
+  angles -90 0 0
+  scale 1.5
+  FarPlane 2.03
+ }
+ {
+  coords 1471.592 0.273 2186.433
+  angles -90 -180 -180
+  scale 1.5
+ }
+ {
+  coords 1471.563 0.271 2190.621
+  angles -90 -180 -180
+  scale 1.5
+ }
+}
+DecalEntity : "{32D707B931FD52FE}Prefabs/Decals/Blood/BloodStain_Wall_01.et" {
+ coords 1475.767 -163.668 2180.668
+ angles 0 78.69 -90
+ scale 1.632
+}
+$grp DecalEntity : "{3BD66CDD309673DB}Prefabs/Decals/Blood/BloodStain_Drops_01.et" {
+ {
+  coords 1474.908 -164.296 2183.085
+  angles -90 180 168.69
+  scale 2
+ }
+ {
+  coords 1475.023 -164.296 2181.357
+  angles -90 -28.173 31.628
+  scale 2
+ }
+ {
+  coords 1474.399 -164.296 2185.59
+  angles -90 180 168.69
+  scale 2
+ }
+ {
+  coords 1474.453 0.273 2183.453
+  angles -90 -180 -180
+  scale 4.6
+ }
+ {
+  coords 1474.582 0.177 2180.767
+  angles -90 0 0
+  scale 4.6
+ }
+ {
+  coords 1471.725 0.277 2187.459
+  angles -90 -180 -180
+  scale 6.54
+ }
+ {
+  coords 1472.128 0.277 2189.994
+  angles -90 -180 -180
+  scale 6.54
+ }
+ {
+  coords 1474.637 0.271 2191.013
+  angles -90 -180 -180
+  scale 2
+ }
+ {
+  coords 1474.592 0.274 2181.98
+  angles -90 -180 -180
+  scale 3.6
+ }
+ {
+  coords 1475.001 0.274 2179.402
+  angles -90 0 -13.046
+  scale 3.6
+ }
+ {
+  coords 1475.904 0.274 2179.022
+  angles -90 180 134.391
+  scale 3.6
+ }
+}
+$grp GameEntity : "{4CEE4FDF71E80099}Prefabs/Props/Medical/LampSurgical_01_on.et" {
+ {
+  coords 1476.967 300.242 2187.64
+  angles 0 -126.131 0
+  {
+   LightEntity {
+    ID "6644E4BDA4DB49E5"
+    coords -0.01 2.016 0.973
+    angles -50.356 7.385 -7.861
+    LV 12.47
+   }
+  }
+ }
+ {
+  coords 1476.797 300.242 2184.267
+  angles 0 -36.131 0
+  {
+   LightEntity {
+    ID "6644E4BDA4DB49E5"
+    coords -0.01 2.016 0.973
+    angles -50.356 7.385 -7.861
+    LV 10.23
+   }
+  }
+ }
+}
+$grp DecalEntity : "{71979372AFE909E5}Prefabs/Decals/Blood/BloodStain_Large_01.et" {
+ {
+  coords 1474.922 -164.296 2181.013
+  angles -90 180 168.69
+  scale 1.5
+ }
+ {
+  coords 1474.016 -164.296 2184.216
+  angles -90 180 168.69
+  scale 1.755
+ }
+ {
+  coords 1474.626 0.593 2180.543
+  angles -90 -180 -180
+  scale 1.5
+  FarPlane 2.1
+ }
+ {
+  coords 1473.78 0.273 2191.388
+  angles -90 -180 -180
+  scale 1.5
+ }
+}
+GenericEntity : "{BB2868026755FF03}Worlds/DimOchka/EveronWinter/TvT_SpyGame_Eden/SPYGAME_TRIGGER.et" {
+ coords 1475.149 300.287 2186.271
+ angles 0 180 0
+ {
+  GenericEntity pivot {
+   ID "6AD6CDB635E63D23"
+  }
+  GenericEntity tapeInteractionPoint {
+   ID "6AD6CDB635E63D20"
+   components {
+    TvT_InterrogationRescueComponent "{660CD132B158CFC6}" {
+     m_sWinObjectiveName "AFRF_WIN"
+     m_sLoseObjectiveName "ION_WIN"
+     m_sEndMessage "Журналист найден"
+    }
+   }
+  }
+  GenericEntity tapeRecorder {
+   ID "6AD6CDB635E63D21"
+  }
+  SCR_ChimeraCharacter victim : "{13DB84E97627A536}Worlds/DimOchka/Kunar/TvT_Journalist_Kunar/journalist.et" {
+  }
+ }
+}
+$grp GenericEntity : "{CC66836BF4E211F9}Prefabs/Props/Military/Camps/Duckboard_01.et" {
+ {
+  coords 1476.108 300.177 2184.782
+  angles 0 82.73 0
+ }
+ {
+  coords 1472.47 300.177 2184.289
+  angles 0 82.73 0
+ }
+ {
+  coords 1472.284 300.177 2185.487
+  angles 0 82.73 0
+ }
+ {
+  coords 1475.922 300.177 2185.98
+  angles 0 82.73 0
+ }
+ {
+  coords 1472.137 300.177 2186.636
+  angles 0 82.73 0
+ }
+ {
+  coords 1475.775 300.177 2187.129
+  angles 0 82.73 0
+ }
+ {
+  coords 1471.981 300.177 2187.858
+  angles 0 82.73 0
+ }
+ {
+  coords 1475.62 300.177 2188.351
+  angles 0 82.73 0
+ }
+ {
+  coords 1476.255 300.177 2183.631
+  angles 0 82.73 0
+ }
+ {
+  coords 1472.617 300.177 2183.138
+  angles 0 82.73 0
+ }
+ {
+  coords 1476.405 300.177 2182.454
+  angles 0 82.73 0
+ }
+ {
+  coords 1472.767 300.177 2181.961
+  angles 0 82.73 0
+ }
+ {
+  coords 1476.561 300.177 2181.232
+  angles 0 82.73 0
+ }
+ {
+  coords 1472.923 300.177 2180.739
+  angles 0 82.73 0
+ }
+ {
+  coords 1476.711 300.177 2180.057
+  angles 0 82.73 0
+ }
+ {
+  coords 1473.073 300.177 2179.564
+  angles 0 82.73 0
+ }
+ {
+  coords 1476.862 300.177 2178.873
+  angles 0 82.73 0
+ }
+ {
+  coords 1473.224 300.177 2178.38
+  angles 0 82.73 0
+ }
+ {
+  coords 1477.017 300.177 2177.661
+  angles 0 82.73 0
+ }
+ {
+  coords 1473.379 300.177 2177.168
+  angles 0 82.73 0
+ }
+ {
+  coords 1477.165 300.177 2176.499
+  angles 0 82.73 0
+ }
+ {
+  coords 1473.527 300.177 2176.006
+  angles 0 82.73 0
+ }
+ {
+  coords 1471.826 300.177 2189.072
+  angles 0 82.73 0
+ }
+ {
+  coords 1475.465 300.177 2189.565
+  angles 0 82.73 0
+ }
+ {
+  coords 1471.674 300.177 2190.267
+  angles 0 82.73 0
+ }
+ {
+  coords 1475.313 300.177 2190.76
+  angles 0 82.73 0
+ }
+ {
+  coords 1471.521 300.177 2191.47
+  angles 0 82.73 0
+ }
+ {
+  coords 1475.16 300.177 2191.963
+  angles 0 82.73 0
+ }
+ {
+  coords 1471.439 300.177 2192.115
+  angles 0 82.73 0
+ }
+ {
+  coords 1475.078 300.177 2192.607
+  angles 0 82.73 0
+ }
+}
+$grp GenericEntity : "{DACF7DE206313E97}Prefabs/Props/Garbage/Cardboard/Cardboard_Pile_01.et" {
+ {
+  coords 1475.031 300.273 2185.772
+ }
+ {
+  coords 1474.131 300.27 2186.133
+  angles 0 -46.675 0
+ }
+ {
+  coords 1475.471 300.271 2185.228
+  angles 0 -46.675 0
+ }
+}
+GenericEntity : "{E546356D4797342F}Prefabs/Props/Garbage/Medical/GarbageMedicalUS_01.et" {
+ coords 1473.344 301.189 2182.617
+ angles 0 -11.31 0
+}
+$grp GenericEntity : "{F06EAC6F2F97767F}Prefabs/Props/Medical/MedicalScreen_01.et" {
+ {
+  coords 1472.857 300.242 2187.316
+  angles 0 83.919 0
+ }
+ {
+  coords 1471.301 300.242 2185.344
+  angles 0 -130.787 0
+ }
+ {
+  coords 1470.984 300.242 2186.271
+  angles 0 -91.502 0
+ }
+ {
+  coords 1470.956 300.242 2187.313
+  angles 0 -91.502 0
+ }
+ {
+  coords 1473.237 300.242 2183.589
+  angles 0 -6.947 0
+ }
+ {
+  coords 1472.776 300.242 2186.299
+  angles 0 107.45 0
+ }
+ {
+  coords 1475.733 300.242 2183.855
+  angles 0 -6.947 0
+ }
+ {
+  coords 1476.815 300.242 2184.005
+  angles 0 -6.947 0
+ }
+ {
+  coords 1472.168 300.242 2183.493
+  angles 0 -6.947 0
+ }
+ {
+  coords 1471.447 300.242 2183.441
+  angles 0 -6.947 0
+ }
+ {
+  coords 1477.745 300.242 2184.118
+  angles 0 -6.947 0
+ }
+}
+GenericEntity : "{F3421D70839BA998}Prefabs/Props/Crates/CardboardBox/CardboardBox_04.et" {
+ coords 1473.208 300.242 2187.347
+}

@@ -1,0 +1,49 @@
+$grp PS_MissionDescription : "{3136BE42592F3B1B}PrefabsEditable/MissionDescription/EditableMissionDescription.et" {
+ {
+  coords 6080.821 226.742 1655.403
+  m_sTitle "Правила и задачи"
+  m_sDescriptionLayout "{41DAF7B7061DC0BC}UI/MissionDescription/DescriptionEditable.layout"
+  m_sTextData "ПРАВИЛА:"\
+  "1. Вертолетам запрещено заводить двигатели до конца фриз-тайма."\
+  ""\
+  "ЗАДАЧИ:"\
+  "• НОАК: "\
+  " 1. Захватить Оазис."\
+  ""\
+  "• Франции:"\
+  " 1. Не дать захватить Оазис"\
+  ""\
+  "ДОПОЛНИТЕЛЬНО:"\
+  " 1. У ВС Франции в распоряжении имеется ПТУР."
+  m_aVisibleForFactions {
+   "FR"
+   "DIM_PLA"
+   ""
+  }
+  m_bEmptyFactionVisibility 1
+ }
+ {
+  coords 5995.153 226.742 1730.083
+  m_sTitle "Обстановка"
+  m_sTextData "Анизай, Ближний Восток. "\
+  "В условиях затяжного конфликта между Францией и Китаем регион охватил экстремальный зной. Из-за засухи и разрушения инфраструктуры обе стороны испытывают острую нехватку питьевой воды. Разведка обнаруживает крупный источник пресной воды в районе Наудеха, который уже заняли и укрепили французские подразделения. Не желая терять стратегически важный ресурс, НОАК начинает переброску бронетехники, подкреплений и вертолётов для проведения наступления и захвата оазиса."
+  m_aVisibleForFactions {
+   "FR"
+   "DIM_PLA"
+   ""
+  }
+  m_bEmptyFactionVisibility 1
+ }
+}
+$grp PS_Objective : "{A4F0B4846EF850C4}Prefabs/Objective/Objective.et" {
+ NOAK_WIN {
+  coords 6398.382 118.558 7096.784
+  m_sTitle "Оазис захвачен"
+  m_sFactionKey "DIM_PLA"
+ }
+ FR_WIN {
+  coords 6418.085 118.558 7142.966
+  m_sTitle "Оазис удержан"
+  m_sFactionKey "FR"
+ }
+}

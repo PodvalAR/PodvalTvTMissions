@@ -1,0 +1,108 @@
+TimeAndWeatherManagerEntity : "{81F1F45CD3EB7AEA}Worlds/DimOchka/ChernarusMinus/TvT_LostCountry_ChernarusMinus/dim_weather_test.et" {
+ coords 4527.223 248.532 11003.165
+ WeatherStateMachine "{3EDE571ADFFE2443}Terrains/Common/WeatherPresets/StateMachine/WeatherStates.conf"
+ "Initial Day Time" 14.903
+ "Internal variant transition" 0
+ "Internal subvariant 0" 0
+ "Internal subvariant 1" 0
+}
+GenericEntity : "{0D2E1F82AAA44832}Prefabs/Props/SuitCase_Info.et" {
+ coords 4405.763 239.337 7266.856
+ angles -4.997 60.601 -4.006
+ {
+  PS_ManualMarker : "{CD85ADE9E0F54679}PrefabsEditable/Markers/EditableMarker.et" {
+   coords 0.005 -0.001 -0.021
+   angles 2.373 29.697 5.947
+   m_sImageSet "{FDD5423E69D007F8}UI/Textures/Icons/icons_wrapperUI-128.imageset"
+   m_sImageSetGlow "{6980E83C053C9B5D}UI/Textures/Icons/icons_wrapperUI-128-glow.imageset"
+   m_MarkerColor 0.871 0.109 0.109 1
+   m_sQuadName "field-manual"
+   m_fWorldSize 35
+   m_sDescription "Secret documents!"
+   m_bUseWorldScale 0
+   m_aVisibleForFactions {
+    "RHS_AFRF"
+    "RHS_USAF"
+    "RHS_ION"
+    "Ses_CDF"
+    "Ses_ChDKZ"
+    "Ses_TKR"
+    "Ses_TKA"
+    "Drg_IGF"
+    "Drg_PIR"
+    "UK"
+    "USSR"
+    "US"
+    "FIA"
+    "Drg_VCA"
+    ""
+    ""
+   }
+   m_bVisibleForEmptyFaction 1
+   m_bShowForAnyFaction 1
+  }
+ }
+}
+$grp PS_MissionDescription : "{3136BE42592F3B1B}PrefabsEditable/MissionDescription/EditableMissionDescription.et" {
+ {
+  coords 4090.121 203.415 8157.201
+  m_sTitle "Правила и задачи"
+  m_sDescriptionLayout "{41DAF7B7061DC0BC}UI/MissionDescription/DescriptionEditable.layout"
+  m_sTextData "ПРАВИЛА:"\
+  "1. ООН Запрещено трогать кейс, пока не приедет подкрепление;"\
+  "2. Запрещено класть кейс в инвентарь. Игрок должен бежать с кейсом в руках. Если он упал в инвентарь - выкидываете и берете в руки."\
+  ""\
+  "ЗАДАЧИ:"\
+  "• ИОН: "\
+  " 1. Захватить кейс и вывезти в безопасную зону (зеленые зоны)."\
+  ""\
+  "• ООН:"\
+  " 1. Не дать украсть кейс. Вывезти в безопасную зону (синяя зона)."\
+  ""\
+  ""
+  m_aVisibleForFactions {
+   "RHS_USAF"
+   "RHS_ION"
+   ""
+  }
+  m_bEmptyFactionVisibility 1
+ }
+ {
+  coords 4031.498 203.415 8125.053
+  m_sTitle "Обстановка"
+  m_sDescriptionLayout "{41DAF7B7061DC0BC}UI/MissionDescription/DescriptionEditable.layout"
+  m_sTextData "Колонна ООН, перевозившая секретные документы и материалы комиссии, подверглась нападению ЧВК \"ИОН\". В результате засады практически весь персонал ООН был уничтожен, однако одному члену комиссии удалось выжить вместе с кейсом, содержащим секретные данные. Оставшиеся в живых укрылись среди подбитой техники и ожидают прибытия подкрепления. Тем временем \"ИОН\" направляет новую штурмовую группу, чтобы завершить начатое и завладеть документами."
+  m_aVisibleForFactions {
+   "RHS_ION"
+   "RHS_USAF"
+   ""
+  }
+  m_bEmptyFactionVisibility 1
+ }
+}
+GenericEntity : "{735EAFFAE52C2BD7}Prefabs/Props/Fabric/Flags/Flag_2_3_Blue_01.et" {
+ components {
+  MeshObject "{52AE82368499B365}" {
+   Materials {
+    MaterialAssignClass "{589EBB80BF4054C4}" {
+     SourceMaterial "Flag_1_2"
+     AssignedMaterial "{5DB0C2B8BE5D4DA8}Assets/Props/Fabric/Flags/Data/dim_Flag_1_2_UN.emat"
+    }
+   }
+  }
+ }
+ coords 4392.518 238.948 7305.908
+ angles 0 126.02 0
+}
+$grp PS_Objective : "{A4F0B4846EF850C4}Prefabs/Objective/Objective.et" {
+ FR_WIN {
+  coords 4143.459 201.222 8066.925
+  m_sTitle "Данные захвачены"
+  m_sFactionKey "RHS_ION"
+ }
+ AFRF_WIN {
+  coords 4143.459 201.222 8066.925
+  m_sTitle "Данные уцелели"
+  m_sFactionKey "RHS_USAF"
+ }
+}

@@ -1,0 +1,184 @@
+$grp StaticModelEntity : "{07F043DD6AACCD0B}Prefabs/Structures/Infrastructure/Barriers/BarGate_01/BarGate_01.et" {
+ {
+  coords 2947.168 0 2856.383
+  angles 1.063 102.08 -0.688
+ }
+ {
+  coords 2967.056 -0.001 2848.845
+  angles -3.178 113.985 -0.516
+ }
+}
+DecalEntity : "{1DC3A792132D86CB}Prefabs/Decals/Blood/BloodStain_Large_02.et" {
+ coords 3098.287 0 2859.859
+ angles -90 -180 -180
+ scale 3.165
+}
+$grp DecalEntity : "{3BD66CDD309673DB}Prefabs/Decals/Blood/BloodStain_Drops_01.et" {
+ {
+  coords 3098.322 0 2858.324
+  angles -90 -180 -180
+  scale 5.68
+ }
+ {
+  coords 3100.829 0 2855.25
+  angles -89.98 0 -75
+  scale 5.68
+ }
+ {
+  coords 3104.513 0 2854.58
+  angles -90 0 -85.576
+  scale 5.68
+ }
+}
+Vehicle UAZ452_ambulance1 : "{43C4AF1EEBD001CE}Prefabs/Vehicles/Wheeled/UAZ452/UAZ452_ambulance.et" {
+ components {
+  SCR_FuelManagerComponent "{5622A70CD78A9E2C}" {
+   FuelNodes {
+    SCR_FuelNode "{5622A70CD4036C5A}" {
+     m_fInitialFuelTankState 0
+    }
+    SCR_FuelNode "{5628CA8A557A363F}" {
+     m_fInitialFuelTankState 0
+    }
+   }
+  }
+ }
+ coords 3098.78 17 2862.142
+ angles 0 15 0
+}
+$grp GenericEntity : "{64C9C1D1C2C1B38D}Prefabs/Props/Infrastructure/Roadblocks/RoadBlock_01.et" {
+ {
+  coords 3109.965 15.698 2830.513
+  angles -2.809 101.67 0.333
+ }
+ {
+  coords 3110.399 15.71 2832.612
+  angles -2.809 101.67 0.333
+ }
+ {
+  coords 3110.844 15.723 2834.765
+  angles -2.809 101.67 0.333
+ }
+ {
+  coords 3062.234 16.816 2838.11
+  angles 0.491 146.747 0.749
+ }
+ {
+  coords 3063.316 16.833 2839.669
+  angles 0.876 101.746 0.182
+ }
+ {
+  coords 3063.784 16.837 2841.745
+  angles 1.752 101.751 0.364
+ }
+ {
+  coords 3064.655 16.823 2845.937
+  angles 0.876 101.748 0.182
+ }
+ {
+  coords 3064.187 16.818 2843.86
+  angles 1.059 101.743 -0.694
+ }
+ {
+  coords 3065.346 16.854 2847.969
+  angles 1.237 115.272 1.573
+ }
+ {
+  coords 3318.273 7.187 2688.163
+  angles 0 77.164 0
+ }
+ {
+  coords 3317.8 7.19 2690.252
+  angles -0.873 77.17 0.199
+ }
+ {
+  coords 3317.313 7.198 2692.391
+  angles -0.873 77.17 0.199
+ }
+ {
+  coords 2949.122 12.54 2871.138
+  angles 5.167 60.553 7.286
+ }
+ {
+  coords 2948.041 12.75 2872.999
+  angles 3.416 60.557 4.222
+ }
+ {
+  coords 2950.16 12.38 2869.27
+  angles 1.557 60.452 -0.883
+ }
+}
+$grp Vehicle : "{A53F4D3BB9DC85D4}Prefabs/Vehicles/Wheeled/K4386/K4386_RG.et" {
+ K4386_RG1 {
+  components {
+   SCR_FuelManagerComponent "{5622A70CD78A9E2C}" {
+    FuelNodes {
+     SCR_FuelNode "{5622A70CD4036C5A}" {
+      m_fInitialFuelTankState 0
+     }
+     SCR_FuelNode "{62593DAA0629B156}" {
+      m_fInitialFuelTankState 0
+     }
+    }
+   }
+   SCR_UniversalInventoryStorageComponent "{62593DAA0629B085}" {
+    MultiSlots {
+     MultiSlotConfiguration "{5E86A8C9FA613274}" {
+      SlotTemplate InventoryStorageSlot Jerrycan {
+       Prefab ""
+      }
+     }
+    }
+   }
+  }
+  coords 3087.713 16.973 2845.556
+  angles -1.785 119.903 3.1
+ }
+ K4386_RG2 {
+  components {
+   SCR_FuelManagerComponent "{5622A70CD78A9E2C}" {
+    FuelNodes {
+     SCR_FuelNode "{5622A70CD4036C5A}" {
+      m_fInitialFuelTankState 0
+     }
+     SCR_FuelNode "{62593DAA0629B156}" {
+      m_fInitialFuelTankState 0
+     }
+    }
+   }
+   SCR_UniversalInventoryStorageComponent "{62593DAA0629B085}" {
+    MultiSlots {
+     MultiSlotConfiguration "{5E86A8C9FA613274}" {
+      SlotTemplate InventoryStorageSlot Jerrycan {
+       Prefab ""
+      }
+     }
+    }
+   }
+  }
+  coords 3087.828 17 2856.804
+  angles 0 -150 0
+ }
+}
+$grp GenericEntity : "{ABB02215262D81F5}PrefabsEditable/Auto/ConflictRHS/E_Checkpoint_S_AFRF_01.et" {
+ {
+  coords 2946.79 12.609 2863.823
+  angles -0.197 -126.036 1.25
+ }
+ {
+  coords 2964.084 12.755 2850.623
+  angles -2.182 68.876 1.801
+ }
+}
+$grp DecalEntity : "{CCE57C4C9C0E5009}Prefabs/Decals/Blood/BloodStain_Small_01.et" {
+ {
+  coords 3099.503 0 2855.636
+  angles -90 -180 -180
+  scale 0.8
+ }
+ {
+  coords 3103.02 0 2854.656
+  angles -90 -180 -180
+  scale 0.8
+ }
+}

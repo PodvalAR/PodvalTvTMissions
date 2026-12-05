@@ -1,0 +1,284 @@
+$grp SCR_AIGroup : "{016CBF12B0D08A59}Prefabs/Groups/OPFOR/PLA/NAVY/PLA_NAVY_HELI.et" {
+ pil2 {
+  components {
+   PS_GroupCallsignAssigner "{6AC6C5F64661C87D}" {
+    m_iCompanyCallsign 3
+    m_iSquadCallsign 1
+   }
+  }
+  coords 216.907 148.252 9912.18
+  m_aUnitPrefabSlots {
+   "{17E7A44320950CAE}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_HeliPilot.et"
+   "{37797C6FB359AF1B}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_HeliCopilot.et"
+  }
+  m_sCustomNameSet "Экипаж вертолета НОАК"
+ }
+ pil1 {
+  components {
+   PS_GroupCallsignAssigner "{6AC6C5F64661C87D}" {
+    m_iCompanyCallsign 3
+   }
+  }
+  coords 256.708 148.252 9912.18
+  m_aUnitPrefabSlots {
+   "{17E7A44320950CAE}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_HeliPilot.et"
+   "{37797C6FB359AF1B}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_HeliCopilot.et"
+  }
+  m_sCustomNameSet "Экипаж вертолета НОАК"
+ }
+}
+$grp Vehicle : "{1AC48B63A81B72B1}Prefabs/Vehicles/PLA Vehicle/PLA_STAR266_Transport_Open.et" {
+ PLA_STAR266_Transport_Open1 {
+  coords 6423.526 214.628 2362.261
+  angles -1.223 60.007 -0.328
+  m_sAttachmentGroupName "KNR4"
+ }
+ PLA_STAR266_Transport_Open2 {
+  coords 6410.877 214.958 2354.96
+  angles -1.997 60.005 0.12
+  m_sAttachmentGroupName "KNR5"
+ }
+}
+$grp SCR_AIGroup : "{232B882BF156A8C7}Prefabs/Groups/OPFOR/PLA/NAVY/PLA_NAVY_Inf_Squad_2.et" {
+ KNR3 {
+  components {
+   PS_GroupCallsignAssigner "{6AC6C5F64661C87D}" {
+    m_iCompanyCallsign 1
+   }
+  }
+  coords 6438.565 214.375 2377.713
+  angles 0 150 0
+  m_aUnitPrefabSlots {
+   "{BEE8E7D972E37926}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_SL.et"
+   "{B92F1D881465C3E5}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_TL.et"
+   "{0BC87F0739EEC569}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_AT.et"
+   "{F6A1A675E5D9B0B5}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_AAT.et"
+   "{D36016C64067DB35}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_AR.et"
+   "{B92F1D881465C3E5}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_TL.et"
+   "{B34EE2C2E7E2158C}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_Rifleman.et"
+   "{C803C44B0A835A54}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_Medic.et"
+   "{695614372AAF6977}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_Sniper.et"
+  }
+  m_sCustomNameSet "Отделение НОАК"
+ }
+ KNR4 {
+  components {
+   PS_GroupCallsignAssigner "{6AC6C5F64661C87D}" {
+    m_iCompanyCallsign 1
+    m_iPlatoonCallsign 1
+   }
+  }
+  coords 6422.99 214.484 2368.637
+  angles 0 148.899 0
+  m_aUnitPrefabSlots {
+   "{BEE8E7D972E37926}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_SL.et"
+   "{B92F1D881465C3E5}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_TL.et"
+   "{0BC87F0739EEC569}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_AT.et"
+   "{F6A1A675E5D9B0B5}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_AAT.et"
+   "{D36016C64067DB35}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_AR.et"
+   "{B92F1D881465C3E5}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_TL.et"
+   "{B34EE2C2E7E2158C}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_Rifleman.et"
+   "{C803C44B0A835A54}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_Medic.et"
+   "{695614372AAF6977}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_Sniper.et"
+  }
+  m_sCustomNameSet "Отделение НОАК"
+ }
+}
+SCR_AIGroup SPN : "{276E414F13A7E2E4}Prefabs/Groups/OPFOR/PLA/PLA_SPN_1.et" {
+ components {
+  PS_GroupCallsignAssigner "{6AC6C5F629AF1207}" {
+   m_iCompanyCallsign 2
+  }
+ }
+ coords 9404.58 94.883 2827.94
+ angles 0 135 0
+ m_aUnitPrefabSlots {
+  "{7B623460AA55F52F}Prefabs/Characters/Factions/OPFOR/PLA/Desert/SPN/dim_PLA_SPN_D_SL.et"
+  "{7CA5CE31CCD34FEC}Prefabs/Characters/Factions/OPFOR/PLA/Desert/SPN/dim_PLA_SPN_D_TL.et"
+  "{96167CAB39A250C0}Prefabs/Characters/Factions/OPFOR/PLA/Desert/SPN/dim_PLA_SPN_D_LAT.et"
+  "{FB11D88E939DC986}Prefabs/Characters/Factions/OPFOR/PLA/Desert/SPN/dim_PLA_SPN_D_RFL.et"
+  "{B4F3EE05F924B0BC}Prefabs/Characters/Factions/OPFOR/PLA/Desert/SPN/dim_PLA_SPN_D_Sapper.et"
+  "{DA7E7664CE0BFF56}Prefabs/Characters/Factions/OPFOR/PLA/Desert/SPN/dim_PLA_SPN_D_SNIPER.et"
+ }
+ m_sCustomNameSet "Спецназ НОАК"
+}
+Vehicle PLA_ROSOMAK_KORD1 : "{4410272426BBBF52}Prefabs/Vehicles/PLA Vehicle/PLA_ROSOMAK_KORD.et" {
+ coords 4700.956 137.547 6087.344
+ angles -0.865 74.996 0.232
+ m_sAttachmentGroupName "KNR6"
+}
+Vehicle PLA_Vamtac_25mm1 : "{487786D901F66008}Prefabs/Vehicles/PLA Vehicle/PLA_Vamtac_25mm.et" {
+ coords 6441.871 214.375 2372.684
+ angles 0 60 0
+ m_sAttachmentGroupName "KNR3"
+}
+$grp SCR_AIGroup : "{4F7FBCCB4D9227E9}Prefabs/Groups/OPFOR/PLA/NAVY/PLA_NAVY_Inf_Squad_1.et" {
+ KNR2 {
+  components {
+   PS_GroupCallsignAssigner "{6AC6C5F64661C87D}" {
+    m_iCompanyCallsign 4
+    m_iPlatoonCallsign 2
+   }
+  }
+  coords 4687.82 137.647 6087.583
+  angles 0 150.568 0
+  m_aUnitPrefabSlots {
+   "{BEE8E7D972E37926}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_SL.et"
+   "{B92F1D881465C3E5}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_TL.et"
+   "{8177C8DC2E28CFD6}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_MG.et"
+   "{7C1E11AEF21FBA0A}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_AMG.et"
+   "{B92F1D881465C3E5}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_TL.et"
+   "{3BF9A508BFD8D66E}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_LAT.et"
+   "{B34EE2C2E7E2158C}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_Rifleman.et"
+   "{C803C44B0A835A54}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_Medic.et"
+   "{695614372AAF6977}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_Sniper.et"
+  }
+  m_sCustomNameSet "Отделение НОАК"
+ }
+ KNR6 {
+  components {
+   PS_GroupCallsignAssigner "{6AC6C5F64661C87D}" {
+    m_iCompanyCallsign 4
+    m_iPlatoonCallsign 1
+   }
+  }
+  coords 4702.172 137.53 6092.587
+  angles 0 163.219 0
+  m_aUnitPrefabSlots {
+   "{BEE8E7D972E37926}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_SL.et"
+   "{B92F1D881465C3E5}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_TL.et"
+   "{D36016C64067DB35}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_AR.et"
+   "{B92F1D881465C3E5}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_TL.et"
+   "{3BF9A508BFD8D66E}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_LAT.et"
+   "{B34EE2C2E7E2158C}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_Rifleman.et"
+   "{C803C44B0A835A54}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_Medic.et"
+   "{BDA99E9041BC67F9}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_Crew.et"
+  }
+  m_sCustomNameSet "Отделение НОАК"
+ }
+ KNR5 {
+  components {
+   PS_GroupCallsignAssigner "{6AC6C5F64661C87D}" {
+    m_iCompanyCallsign 1
+    m_iPlatoonCallsign 1
+    m_iSquadCallsign 1
+   }
+  }
+  coords 6408.741 214.676 2360.369
+  angles 0 150.257 0
+  m_aUnitPrefabSlots {
+   "{BEE8E7D972E37926}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_SL.et"
+   "{B92F1D881465C3E5}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_TL.et"
+   "{8177C8DC2E28CFD6}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_MG.et"
+   "{7C1E11AEF21FBA0A}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_AMG.et"
+   "{D36016C64067DB35}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_AR.et"
+   "{B92F1D881465C3E5}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_TL.et"
+   "{3BF9A508BFD8D66E}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_LAT.et"
+   "{B34EE2C2E7E2158C}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_Rifleman.et"
+   "{C803C44B0A835A54}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_Medic.et"
+  }
+  m_sCustomNameSet "Отделение НОАК"
+ }
+}
+Vehicle PLA_Vamtac_KORD3 : "{5DA462303D790044}Prefabs/Vehicles/PLA Vehicle/PLA_Vamtac_KORD.et" {
+ coords 6434.608 214.421 2368.467
+ angles -1.223 59.923 -0.326
+ m_sAttachmentGroupName "KNR3"
+}
+$grp Vehicle : "{9B4BEDBA3AA8614B}Prefabs/Vehicles/PLA Vehicle/PLA_ROSOMAK.et" {
+ PLA_ROSOMAK2 {
+  coords 4712.988 137.422 6091.295
+  angles -0.865 74.996 0.232
+  m_sAttachmentGroupName "KNR7"
+ }
+ PLA_ROSOMAK1 {
+  coords 4724.878 137.236 6094.481
+  angles -0.865 74.996 0.232
+  m_sAttachmentGroupName "KNR1"
+ }
+}
+$grp Vehicle : "{9BB52C146A190963}Prefabs/Vehicles/PLA Vehicle/PLA_Vamtac_Transport.et" {
+ PLA_Vamtac_Transport4 {
+  coords 6451.107 214.375 2378.124
+  angles 0 60 0
+  m_sAttachmentGroupName "HQ"
+ }
+ PLA_Vamtac_Transport1 {
+  coords 9406.747 94.874 2825.202
+  angles 1.262 49.5 0.099
+  m_sAttachmentGroupName "SPN"
+ }
+ PLA_Vamtac_Transport2 {
+  coords 9399.655 94.637 2819.145
+  angles 1.262 49.5 0.099
+  m_sAttachmentGroupName "SPN"
+ }
+}
+Vehicle dim_SA342_GAZELLE_Strike_PLA1 : "{ADC11C26E39C42C4}Prefabs/Vehicles/Helicopters/SA342/dim_SA342_GAZELLE_Strike_PLA.et" {
+ coords 217.604 147.484 9926.242
+ angles 0 180 0
+ m_sAttachmentGroupName "pil2"
+}
+$grp SCR_AIGroup : "{AFF9B96F03361D91}Prefabs/Groups/OPFOR/PLA/NAVY/PLA_NAVY_Motorized_Inf.et" {
+ KNR1 {
+  components {
+   PS_GroupCallsignAssigner "{6AC6C5F64661C87D}" {
+    m_iCompanyCallsign 4
+   }
+  }
+  coords 4728.169 137.328 6099.284
+  angles 0.194 167.48 0.874
+  m_aUnitPrefabSlots {
+   "{BEE8E7D972E37926}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_SL.et"
+   "{B92F1D881465C3E5}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_TL.et"
+   "{8177C8DC2E28CFD6}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_MG.et"
+   "{7C1E11AEF21FBA0A}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_AMG.et"
+   "{3BF9A508BFD8D66E}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_LAT.et"
+   "{B92F1D881465C3E5}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_TL.et"
+   "{B34EE2C2E7E2158C}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_Rifleman.et"
+   "{DF982DA62A8DBC49}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_CC.et"
+   "{BDA99E9041BC67F9}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_Crew.et"
+  }
+  m_sCustomNameSet "Мото-отделение НОАК"
+ }
+ KNR7 {
+  components {
+   PS_GroupCallsignAssigner "{6AC6C5F64661C87D}" {
+    m_iCompanyCallsign 4
+    m_iSquadCallsign 1
+   }
+  }
+  coords 4715.251 137.126 6096.415
+  angles 0.194 167.48 0.874
+  m_aUnitPrefabSlots {
+   "{BEE8E7D972E37926}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_SL.et"
+   "{B92F1D881465C3E5}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_TL.et"
+   "{8177C8DC2E28CFD6}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_MG.et"
+   "{7C1E11AEF21FBA0A}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_AMG.et"
+   "{3BF9A508BFD8D66E}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_LAT.et"
+   "{B92F1D881465C3E5}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_TL.et"
+   "{B34EE2C2E7E2158C}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_Rifleman.et"
+   "{DF982DA62A8DBC49}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_CC.et"
+   "{BDA99E9041BC67F9}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_Crew.et"
+  }
+  m_sCustomNameSet "Мото-отделение НОАК"
+ }
+}
+SCR_AIGroup HQ : "{C3DD7B07001D5FE2}Prefabs/Groups/OPFOR/PLA/NAVY/PLA_NAVY_HQ.et" {
+ coords 6448.286 214.375 2383.004
+ angles 0 148.406 0
+ m_aUnitPrefabSlots {
+  "{8C6B238372263A01}Prefabs/Characters/Factions/OPFOR/PLA/Desert/dim_PLA_Desert_Officer.et"
+ }
+ m_sCustomNameSet "Офицер НОАК"
+}
+Vehicle PLA_SA342_GAZELLE_M1 : "{CE7A8E98466292E0}Prefabs/Vehicles/PLA Vehicle/PLA_SA342_GAZELLE_M134.et" {
+ coords 258.629 147.541 9925.979
+ angles 0 -180 0
+ m_sAttachmentGroupName "pil1"
+}
+Vehicle PLA_ROSOMAK_Transport1 : "{E4566168392645BF}Prefabs/Vehicles/PLA Vehicle/PLA_ROSOMAK_Transport.et" {
+ coords 4686.125 137.564 6080.652
+ angles 0.697 51.087 -0.562
+ m_sAttachmentGroupName "KNR2"
+}

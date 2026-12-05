@@ -1,0 +1,261 @@
+$grp Vehicle : "{09F9A83F8268866B}Prefabs/Vehicles/Wheeled/YoyotaDJ78/Variants/Tan/YoyotaDJ78_PKM_Tan.et" {
+ YoyotaDJ78_PKM_Tan1 {
+  coords 1504.04 297.725 2280.584
+  angles 8.811 -44.106 -1.114
+  m_sAttachmentGroupName "car4"
+ }
+ YoyotaDJ78_PKM_Tan2 {
+  coords 482.715 324.1 3880.391
+  angles -0.296 109.317 0.845
+  m_sAttachmentGroupName "car1"
+  m_bEnableMoveOnFreeze 1
+ }
+}
+$grp SCR_AIGroup : "{13DBB5C9728E6DE1}Prefabs/Groups/INDFOR/TKR/Group_Ses_TKR_Random_motor.et" {
+ tka {
+  components {
+   PS_GroupCallsignAssigner "{68A8820D36201ED9}" {
+    m_iCompanyCallsign 3
+   }
+  }
+  coords 1762.839 245.469 2828.388
+  angles 0 180 0
+  m_sCustomNameSet "Отряд боевиков"
+ }
+ car1 {
+  components {
+   PS_GroupCallsignAssigner "{68A8820D36201ED9}" {
+    m_iCompanyCallsign 1
+   }
+  }
+  coords 483.368 324.155 3876.461
+  angles 0 20.706 0
+  m_aUnitPrefabSlots {
+   "{88886FC274202013}Prefabs/Characters/Factions/INDFOR/TKR/Random/dim_Ses_TKR_SL_Random.et"
+   "{C00096717E140FE4}Prefabs/Characters/Factions/INDFOR/TKR/Random/dim_Ses_TKR_GL_Random.et"
+   "{C472228F83886D43}Prefabs/Characters/Factions/INDFOR/TKR/Random/dim_Ses_TKR_Sapper_Random.et"
+   "{8E68A198939D2E8D}Prefabs/Characters/Factions/INDFOR/TKR/Random/dim_Ses_TKR_Rifleman_Random.et"
+   "{3ADD5E802552D24E}Prefabs/Characters/Factions/INDFOR/TKR/Random/dim_Ses_TKR_AR_Random.et"
+   "{3ADD5E802552D24E}Prefabs/Characters/Factions/INDFOR/TKR/Random/dim_Ses_TKR_AR_Random.et"
+   "{8E68A198939D2E8D}Prefabs/Characters/Factions/INDFOR/TKR/Random/dim_Ses_TKR_Rifleman_Random.et"
+   "{AA86E2D22A717D0C}Prefabs/Characters/Factions/INDFOR/TKR/Random/dim_Ses_TKR_Sniper_Random.et"
+  }
+  m_sCustomNameSet "Отряд боевиков"
+ }
+ car5 {
+  coords 497.917 324.155 3870.627
+  angles 0 59.572 0
+  m_aUnitPrefabSlots {
+   "{77523296F4D4B055}Prefabs/Characters/Factions/INDFOR/TKR/Random/dim_Ses_TKR_PL_Random.et"
+  }
+  m_sCustomNameSet "Залим Вайдай"
+ }
+}
+Vehicle V2101_green1 : "{1B416443AC87C8C1}Prefabs/Vehicles/Wheeled/V2101/V2101_green.et" {
+ coords 3131.161 9.563 2725.369
+ angles 0 44.275 0
+ m_bEnableMoveOnFreeze 1
+}
+$grp Vehicle : "{52D23EA9EC364F13}Prefabs/Vehicles/Wheeled/YoyotaDJ78/YoyotaDJ78_PKM.et" {
+ YoyotaDJ78_PKM1 {
+  coords 1495.017 299.059 2292.782
+  angles 1.18 -23.81 0.458
+  m_sAttachmentGroupName "car3"
+ }
+ YoyotaDJ78_PKM2 {
+  coords 490.799 323.874 3877.535
+  angles -1.997 120.004 -0.12
+  m_sAttachmentGroupName "car1"
+  m_bEnableMoveOnFreeze 1
+ }
+}
+Vehicle V2101_beige1 : "{5E696DD4888CE406}Prefabs/Vehicles/Wheeled/V2101/V2101_beige.et" {
+ coords 3136.561 9.558 2727.714
+ angles -1.096 14.988 0.633
+ m_bEnableMoveOnFreeze 1
+}
+Vehicle SP_Ikarus2 : "{5F8E1CA6E130809D}Prefabs/Vehicles/Wheeled/Ikarus250/SP_Ikarus250.et" {
+ coords 3128.391 9.783 2734.737
+ angles 2.651 -128.897 -0.988
+ m_bEnableMoveOnFreeze 1
+}
+Vehicle YoyotaDJ1 : "{607FD4A25F5BB871}Prefabs/Vehicles/Wheeled/YoyotaDJ78/YoyotaDJ78.et" {
+ coords 500.27 323.357 3871.123
+ angles -3.218 150.012 -0.208
+ m_sAttachmentGroupName "car5"
+ m_bEnableMoveOnFreeze 1
+}
+Vehicle Ural4320_transport_covered_CIV_orange1 : "{66241E0CEDFCEDFF}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_transport_covered_CIV_orange.et" {
+ coords 461.421 324.063 3888.805
+ angles 1.986 109.519 -0.245
+ m_sAttachmentGroupName "car2"
+ m_bEnableMoveOnFreeze 1
+}
+$grp Vehicle : "{8348192B26F6C590}Prefabs/Vehicles/Wheeled/YoyotaDJ78/YoyotaDJ78_transport.et" {
+ YoyotaDJ78_transport1 {
+  coords 1504.749 296.786 2273.438
+  angles 9.428 -42.425 -0.203
+  m_sAttachmentGroupName "car4"
+ }
+ YoyotaDJ78_transport2 {
+  coords 1752.655 245.325 2822.17
+  angles 0 -180 0
+  m_sAttachmentGroupName "tka"
+ }
+ YoyotaDJ78_transport3 {
+  coords 1758.943 245.325 2822.56
+  angles 0 -180 0
+  m_sAttachmentGroupName "tka"
+ }
+}
+$grp SCR_AIGroup : "{A33B404F66AC1ED8}Prefabs/Groups/INDFOR/TKR/Group_Ses_TKR_Rifle.et" {
+ {
+  components {
+   PS_GroupCallsignAssigner "{68A8820D36201ED9}" {
+    m_iCompanyCallsign 4
+   }
+  }
+  coords 3138.987 9.562 2718.016
+  angles 0 31.639 0
+  m_aUnitPrefabSlots {
+   "{FCB0FD7F2A3B8952}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/TKA/TKR_UNARMED_SL.et"
+   "{9CED7241EF08426B}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/TKA/TKR_UNARMED_GL.et"
+   "{119560A1715528DA}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/TKA/TKR_UNARMED_GL2.et"
+   "{499065A16136351D}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/TKA/TKR_UNARMED_AT.et"
+   "{91380C6018BF2B41}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/TKA/TKR_UNARMED_AR.et"
+   "{B2904DC7EC4AAF71}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/TKA/TKR_UNARMED_1.et"
+   "{DEC47927508E205F}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/TKA/TKR_UNARMED_2.et"
+   "{3B5835DE5C6BB734}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/TKA/TKR_UNARMED_3.et"
+   "{066C10E629073E03}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/TKA/TKR_UNARMED_4.et"
+   "{E3F05C1F25E2A968}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/TKA/TKR_UNARMED_5.et"
+  }
+  m_sCustomNameSet "Боевики\гражданские"
+ }
+ {
+  components {
+   PS_GroupCallsignAssigner "{68A8820D36201ED9}" {
+    m_iCompanyCallsign 4
+    m_iSquadCallsign 1
+   }
+  }
+  coords 3150.417 9.562 2710.974
+  angles 0 31.639 0
+  m_aUnitPrefabSlots {
+   "{FCB0FD7F2A3B8952}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/TKA/TKR_UNARMED_SL.et"
+   "{ADF1934F09CCD4E7}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/TKA/TKR_UNARMED_LAT1.et"
+   "{C1A5A7AFB5085BC9}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/TKA/TKR_UNARMED_LAT2.et"
+   "{C32FD27A76F03FA2}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/TKA/TKR_UNARMED_MG.et"
+   "{B2904DC7EC4AAF71}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/TKA/TKR_UNARMED_1.et"
+   "{DEC47927508E205F}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/TKA/TKR_UNARMED_2.et"
+   "{3B5835DE5C6BB734}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/TKA/TKR_UNARMED_3.et"
+   "{066C10E629073E03}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/TKA/TKR_UNARMED_4.et"
+   "{E3F05C1F25E2A968}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/TKA/TKR_UNARMED_5.et"
+   "{5441B386CCE0230A}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/TKA/TKR_UNARMED_SNIPER.et"
+  }
+  m_sCustomNameSet "Боевики\гражданские"
+ }
+ {
+  components {
+   PS_GroupCallsignAssigner "{68A8820D36201ED9}" {
+    m_iCompanyCallsign 4
+    m_iSquadCallsign 2
+   }
+  }
+  coords 3160.448 9.562 2704.794
+  angles 0 31.639 0
+  m_aUnitPrefabSlots {
+   "{FCB0FD7F2A3B8952}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/TKA/TKR_UNARMED_SL.et"
+   "{499065A16136351D}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/TKA/TKR_UNARMED_AT.et"
+   "{2D8398ABEF35549B}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/TKA/TKR_UNARMED_AT2.et"
+   "{9CED7241EF08426B}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/TKA/TKR_UNARMED_GL.et"
+   "{119560A1715528DA}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/TKA/TKR_UNARMED_GL2.et"
+   "{DEC47927508E205F}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/TKA/TKR_UNARMED_2.et"
+   "{3B5835DE5C6BB734}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/TKA/TKR_UNARMED_3.et"
+   "{066C10E629073E03}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/TKA/TKR_UNARMED_4.et"
+   "{E3F05C1F25E2A968}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/TKA/TKR_UNARMED_5.et"
+   "{B2904DC7EC4AAF71}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/TKA/TKR_UNARMED_1.et"
+  }
+  m_sCustomNameSet "Боевики\гражданские"
+ }
+}
+$grp SCR_AIGroup : "{B2829E998DF41555}Prefabs/Groups/OPFOR/Ses_TKA/Group_A2F_TKA_Squad.et" {
+ car2 {
+  components {
+   PS_GroupCallsignAssigner "{690E684CFA37FFC2}" {
+    m_iCompanyCallsign 1
+    m_iSquadCallsign 1
+   }
+  }
+  coords 474.348 324.398 3887.423
+  angles 0 -156.111 0
+  m_faction "Ses_TKR"
+  m_aUnitPrefabSlots {
+   "{833007A59429D956}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_SL_4.et"
+   "{2D40C60697EC021A}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_GL_2.et"
+   "{68C608E7EA187C05}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_AT.et"
+   "{29B8977022F1ADF1}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_AAT.et"
+   "{F77ABDD02B6EE454}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_AR_2.et"
+   "{BDBB1F0764260B73}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_GL.et"
+   "{878B3AA80A71C6A6}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_MG_3.et"
+   "{C1A8BFBAB699A563}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_AMG_3.et"
+   "{D0E3CB03406978A3}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_Marksman.et"
+  }
+  m_sCustomNameSet "Отряд боевиков"
+ }
+ car3 {
+  components {
+   PS_GroupCallsignAssigner "{690E684CFA37FFC2}" {
+    m_iCompanyCallsign 2
+   }
+  }
+  coords 1486.95 299.134 2297.655
+  angles 0 70.29 0
+  m_faction "Ses_TKR"
+  m_aUnitPrefabSlots {
+   "{3EAB31BD43ECDF10}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_SL_1.et"
+   "{2D40C60697EC021A}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_GL_2.et"
+   "{AF36A3AE58906F21}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_AT_3.et"
+   "{29B8977022F1ADF1}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_AAT.et"
+   "{F77ABDD02B6EE454}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_AR_2.et"
+   "{BDBB1F0764260B73}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_GL.et"
+   "{82583650C8E9B5B4}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_Rifleman.et"
+   "{C9F5A5011FDAD89C}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_Sapper_3.et"
+   "{0280BB939933F116}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_Marksman_3.et"
+  }
+  m_sCustomNameSet "Отряд боевиков"
+ }
+ car4 {
+  components {
+   PS_GroupCallsignAssigner "{690E684CFA37FFC2}" {
+    m_iCompanyCallsign 2
+    m_iSquadCallsign 1
+   }
+  }
+  coords 1497.543 300.001 2278.141
+  angles 0 48.225 0
+  m_faction "Ses_TKR"
+  m_aUnitPrefabSlots {
+   "{3EAB31BD43ECDF10}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_SL_1.et"
+   "{2D40C60697EC021A}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_GL_2.et"
+   "{AF36A3AE58906F21}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_AT_3.et"
+   "{29B8977022F1ADF1}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_AAT.et"
+   "{F77ABDD02B6EE454}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_AR_2.et"
+   "{BDBB1F0764260B73}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_GL.et"
+   "{82583650C8E9B5B4}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_Rifleman.et"
+   "{C9F5A5011FDAD89C}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_Sapper_3.et"
+   "{0280BB939933F116}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_Marksman_3.et"
+  }
+  m_sCustomNameSet "Отряд боевиков"
+ }
+}
+Vehicle YoyotaDJ78_transport_Desert1 : "{EA1376958FDDDD7A}Prefabs/Vehicles/Wheeled/YoyotaDJ78/Variants/Desert/YoyotaDJ78_transport_Desert.et" {
+ coords 1493.899 298.891 2286.598
+ angles 3.916 -28.822 -2.152
+ m_sAttachmentGroupName "car3"
+}
+Vehicle Ural4320_transport_covered_CIV_blue1 : "{F66EAD0D2016B6BA}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_transport_covered_CIV_blue.et" {
+ coords 472.967 324.235 3884.076
+ angles -0.821 113.552 -0.358
+ m_sAttachmentGroupName "car2"
+ m_bEnableMoveOnFreeze 1
+}

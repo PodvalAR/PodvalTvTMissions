@@ -1,0 +1,68 @@
+GenericEntity : "{AE300E34EA8FF40C}Prefabs/Props/Wrecks/Ural4320_wreck/Ural4320_wreck_static.et" {
+ ID "F0DBA538AC2A0552"
+ components {
+  MeshObject "{5872F0EB7FA40561}" {
+   Materials {
+    MaterialAssignClass "{6AF97888B7BB2133}" {
+     SourceMaterial "Ural_4320_Body_wreck"
+     AssignedMaterial "{06FC9D0797DCB20C}Assets/Vehicles/Wheeled/Ural4320/Data/dim_Ural_4320_Body_CIV_White.emat"
+    }
+   }
+  }
+ }
+ coords 4415.403 239.669 7266.667
+ angles -4.806 -2.218 -1.004
+ {
+  $grp GenericEntity : "{05A9C7522CA07B21}Prefabs/Vehicles/Wheeled/Ural4320/VehParts/Wheels/Ural4320_wheel_right_01.et" {
+   {
+    ID "6AFCCBAA0EC01D54"
+    coords 1.142 0.429 -2.476
+    angles 2.373 0 5.947
+   }
+   {
+    ID "6AFCCBAA0EC08FAE"
+    coords 1.14 0.486 -1.089
+    angles 3.449 -10.817 5.396
+   }
+   {
+    ID "6AFCCBAA0EC08FAF"
+    coords 1.152 0.634 2.494
+    angles 3.449 -10.817 5.396
+   }
+  }
+  GenericEntity : "{3C8EE2D3AB64E1E5}Prefabs/Vehicles/Wheeled/Ural4320/VehParts/dim_Ural4320_cargo_canvas_closed_White.et" {
+   ID "6AFCCBAA0EC08FA9"
+   components {
+    SCR_BaseCompartmentManagerComponent "{2CD4A765A7D52986}" {
+     Enabled 0
+     DoorInfoList {
+      CompartmentDoorInfo "{60CCC705E7BDD2C3}" {
+       ContextName ""
+      }
+      CompartmentDoorInfo "{61D4848C135C081D}" {
+       ContextName ""
+      }
+     }
+    }
+   }
+   coords 0 0 0
+  }
+  $grp GenericEntity : "{69FDF3B29064F40F}Prefabs/Vehicles/Wheeled/Ural4320/VehParts/Wheels/Ural4320_wheel_left_01.et" {
+   {
+    ID "6AFCCBAA0EC08FAA"
+    coords -0.98 0.745 2.416
+    angles 2.373 0 9.698
+   }
+   {
+    ID "6AFCCBAA0EC09BCA"
+    coords -1.001 0.489 -2.486
+    angles 7.118 -16.235 -5.147
+   }
+   {
+    ID "6AFCCBAA0EC09BCB"
+    coords -1.023 0.598 -1.147
+    angles 4.733 0.247 9.017
+   }
+  }
+ }
+}

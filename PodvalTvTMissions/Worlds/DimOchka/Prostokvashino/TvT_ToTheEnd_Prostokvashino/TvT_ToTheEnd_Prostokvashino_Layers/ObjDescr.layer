@@ -1,0 +1,267 @@
+$grp PS_MissionDescription : "{3136BE42592F3B1B}PrefabsEditable/MissionDescription/EditableMissionDescription.et" {
+ {
+  coords 6876.31 5.565 6301.583
+  m_sTitle "Правила и задачи"
+  m_sDescriptionLayout "{41DAF7B7061DC0BC}UI/MissionDescription/DescriptionEditable.layout"
+  m_sTextData "ПРАВИЛА:"\
+  "1. США запрещено вывозить хаммеры за пределы города (зеленая зона). Используйте их только для перевозки ПТУРов;"\
+  "2. У США в городе нету фриз-зоны, НО запрещено выходить за пределы города до конца фриз-тайма."\
+  ""\
+  "ЗАДАЧИ:"\
+  "• РФ: "\
+  " 1. Захватить штаб в н.п. Малая Кокмачка."\
+  ""\
+  "• США:"\
+  " 1. Удержать штаб в н.п. Малая Кокмачка."\
+  ""\
+  "ДОПОЛНИТЕЛЬНО:"\
+  "1. Для захвата штаба нужно поменять частоту в штабе (как на конфликте на ентре-дё захватывается радиовышка. Экшн \"Сменить частоту);"\
+  "2. На хаммерах в городе можно ездить во время фриз-тайма;"\
+  "3. На УРАЛах с Васильками можно ездить во время фриз-тайма."
+  m_aVisibleForFactions {
+   "RHS_AFRF"
+   "RHS_USAF"
+   "CCA"
+   ""
+  }
+  m_bEmptyFactionVisibility 1
+ }
+ {
+  coords 6876.31 5.565 6301.583
+  m_sTitle "Обстановка"
+  m_sDescriptionLayout "{B6DE04F7CF7A95DA}UI/MissionDescription/DescriptionEditableScrollable.layout"
+  m_sTextData "2023 г."\
+  "После продолжительных боёв на южном направлении подразделения 82-й ВДД США понесли тяжёлые потери и были вынуждены отступить к Малой Кокмачке. Оставшиеся в живых десантники заняли оборону в населённом пункте, превратив его в последний опорный пункт на данном участке фронта."\
+  ""\
+  "Российское командование, воспользовавшись ослаблением американской группировки, приняло решение окончательно выбить противника из населённого пункта. К району боевых действий были переброшены танковые подразделения, бронетранспортёры К-17 \"Бумеранг\" и миномётные расчёты 2Б9 \"Василёк\"."\
+  ""\
+  "Несмотря на численное и техническое превосходство российских войск, американские десантники не намерены сдаваться. Для них Малая Кокмачка - последняя возможность удержать позиции и дождаться подкрепления."\
+  ""
+  m_aVisibleForFactions {
+   "RHS_AFRF"
+   "RHS_USAF"
+   "CCA"
+   ""
+  }
+  m_bEmptyFactionVisibility 1
+ }
+}
+$grp PS_Objective : "{A4F0B4846EF850C4}Prefabs/Objective/Objective.et" {
+ AFRF_WIN {
+  coords 6927.594 8.248 6204.361
+  m_sTitle "Малая Кокмачка захвачена"
+  m_sFactionKey "RHS_AFRF"
+ }
+ USAF_WIN {
+  coords 6927.594 8.248 6204.361
+  m_sTitle "Малая Кокмачка удержана"
+  m_sFactionKey "RHS_USAF"
+ }
+}
+PolylineShapeEntity : "{BD11B8FAA469D169}Prefabs/PolyZone/PolyZone.et" {
+ components {
+  PS_PolyZone "{60E90266F25533F6}" {
+   m_cPolygonColor 0.506 0.812 0.584 1
+   m_fPolygonUVScale 0.44
+   m_cPolygonBorderColor 0.071 0.561 0.192 1
+   m_aVisibleForFactions {
+    "RHS_USAF"
+    "RHS_AFRF"
+    ""
+   }
+  }
+ }
+ coords 6264.514 11.5 4429.595
+ Points {
+  ShapePoint "{6AF92993B3D4AF00}" {
+   Position -26.86 -0.005 -23.775
+  }
+  ShapePoint "{6AF92993BD9F8ECE}" {
+   Position -49.809 0 -52.659
+  }
+  ShapePoint "{6AF92993BD4EA3D3}" {
+   Position -67.801 0 -72.582
+  }
+  ShapePoint "{6AF92993BC806BAA}" {
+   Position -75.677 0 -83.681
+  }
+  ShapePoint "{6AF92993BCC43C7B}" {
+   Position -75.784 -0.068 -101.481
+  }
+  ShapePoint "{6AF92993BC060421}" {
+   Position -68.302 0 -119.667
+  }
+  ShapePoint "{6AF92993BC4AFEF5}" {
+   Position -50.34 0 -147.386
+  }
+  ShapePoint "{6AF92993BF90EDEF}" {
+   Position -45.225 0.001 -160.052
+  }
+  ShapePoint "{6AF92993BE92E6B5}" {
+   Position -90.876 -0.509 -193.174
+  }
+  ShapePoint "{6AF92993BE378F98}" {
+   Position -106.651 0 -201.094
+  }
+  ShapePoint "{6AF92993BE6BFE94}" {
+   Position -134.117 -0.001 -201.673
+  }
+  ShapePoint "{6AF92993B91AF00A}" {
+   Position -237.005 -1.5 -256.631
+  }
+  ShapePoint "{6AF92993B8A48E6C}" {
+   Position -256.612 -1.501 -264.931
+  }
+  ShapePoint "{6AF92993BBD6FEE0}" {
+   Position -303.99 -1.501 -300.95
+  }
+  ShapePoint "{6AF92993BB0FA5F4}" {
+   Position -343.251 -1.5 -331.013
+  }
+  ShapePoint "{6AF92993BB4DA2C0}" {
+   Position -350.717 -1.5 -364.441
+  }
+  ShapePoint "{6AF92993BA925828}" {
+   Position -393.132 -0.762 -406.59
+  }
+  ShapePoint "{6AF92993BA5B9796}" {
+   Position -471.856 1.164 -387.135
+  }
+  ShapePoint "{6AF92993C5987FC4}" {
+   Position -512.112 0.155 -339.538
+  }
+  ShapePoint "{6AF92993C4A0DF60}" {
+   Position -538.086 -2.065 -279.403
+  }
+  ShapePoint "{6AF92993C4E185D1}" {
+   Position -549.107 -1.925 -218.241
+  }
+  ShapePoint "{6AF92993C4335AAC}" {
+   Position -573.041 -2.391 -180.719
+  }
+  ShapePoint "{6AF92993C720445F}" {
+   Position -596.9 -1.63 -146.733
+  }
+  ShapePoint "{6AF92993C7613038}" {
+   Position -631.719 -1.857 -128.004
+  }
+  ShapePoint "{6AF92993C6A2408B}" {
+   Position -668.665 -1.848 -123.505
+  }
+  ShapePoint "{6AF92993C6995F3D}" {
+   Position -708.467 -1.553 -112.097
+  }
+  ShapePoint "{6AF92993C6C6EEB2}" {
+   Position -719.362 0.577 -77.047
+  }
+  ShapePoint "{6AF92993C6305361}" {
+   Position -716.256 1.092 -32.36
+  }
+  ShapePoint "{6AF92993C1F49AEA}" {
+   Position -702.687 2.372 0.712
+  }
+  ShapePoint "{6AF92993C129AA05}" {
+   Position -671.952 2.94 47.661
+  }
+  ShapePoint "{6AF92993C165532D}" {
+   Position -620.29 0 108.201
+  }
+  ShapePoint "{6AF92993C0B4C2DB}" {
+   Position -644.521 0.53 162.25
+  }
+  ShapePoint "{6AF92993C0E8C800}" {
+   Position -678.99 1.165 194.969
+  }
+  ShapePoint "{6AF92993C0DD8948}" {
+   Position -716.125 1.866 212.274
+  }
+  ShapePoint "{6AF92993C00E6C9E}" {
+   Position -736.211 1.042 263.199
+  }
+  ShapePoint "{6AF92993C04F5BF5}" {
+   Position -734.193 0.156 306.263
+  }
+  ShapePoint "{6AF92993C22186F9}" {
+   Position -694.113 0.316 368.136
+  }
+  ShapePoint "{6AF92993C2575545}" {
+   Position -528.935 0.268 513.255
+  }
+  ShapePoint "{6AF92993CD71D5AB}" {
+   Position -404.244 0.407 612.101
+  }
+  ShapePoint "{6AF92993CCA1CF7B}" {
+   Position -362.144 0.406 664.96
+  }
+  ShapePoint "{6AF92993CC9605D1}" {
+   Position -321.757 0.154 699.631
+  }
+  ShapePoint "{6AF92993CCDC0398}" {
+   Position -278.826 0.443 690.065
+  }
+  ShapePoint "{6AF92993CFA18E0F}" {
+   Position -245.321 0 626.761
+  }
+  ShapePoint "{6AF92993CFE11F4A}" {
+   Position -201.315 -0.053 636.627
+  }
+  ShapePoint "{6AF92993CF5DB417}" {
+   Position -170.08 0.19 626.978
+  }
+  ShapePoint "{6AF92993CE8CBA32}" {
+   Position -151.058 -0.138 607.808
+  }
+  ShapePoint "{6AF92993CE4E3C4B}" {
+   Position 23.13 0.399 260.992
+  }
+  ShapePoint "{6AF92993C994AAAF}" {
+   Position 23.576 0.411 223.542
+  }
+  ShapePoint "{6AF92993C924E0E8}" {
+   Position 34.034 0.413 182.419
+  }
+  ShapePoint "{6AF92993C89248E1}" {
+   Position 53.409 0 157.572
+  }
+  ShapePoint "{6AF92993C8CF2D35}" {
+   Position 78.471 0 137.367
+  }
+  ShapePoint "{6AF92993C8034F11}" {
+   Position 66.627 0 103.561
+  }
+  ShapePoint "{6AF92993CBD69DC0}" {
+   Position 28.776 0 36.811
+  }
+  ShapePoint "{6AF92993CB631754}" {
+   Position 7.888 0 8.765
+  }
+ }
+}
+PS_ManualMarker : "{CD85ADE9E0F54679}PrefabsEditable/Markers/EditableMarker.et" {
+ coords 5940.858 25.654 4377.57
+ angles 0 90 0
+ m_MarkerColor 0.502 0 0 1
+ m_sQuadName "flag-2"
+ m_fWorldSize 75
+ m_sDescription "Штаб США"
+ m_bUseWorldScale 0
+ m_aVisibleForFactions {
+  "RHS_USAF"
+  "RHS_AFRF"
+  ""
+ }
+ m_bVisibleForEmptyFaction 1
+ m_bShowForAnyFaction 1
+}
+GenericEntity : "{D4B2EE47859D39BD}Worlds/DimOchka/Prostokvashino/TvT_ToTheEnd_Prostokvashino/radio_dim.et" {
+ coords 5938.839 26.56 4378.869
+ angles 0 60 0
+}
+GenericEntity : "{E6FC6DD69FA3479F}Prefabs/System/DRG_MissionEndTimerPrefab.et" {
+ components {
+  DRG_MissionEndTimerComponent "{651B0839B21B3BBF}" {
+   m_iMissionTime 3000
+  }
+ }
+ coords 5547.709 15.194 4020.56
+}
