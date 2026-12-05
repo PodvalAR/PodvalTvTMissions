@@ -1,0 +1,56 @@
+$grp GenericEntity : "{F5EF4223ACA6169D}PrefabsEditable/Auto/Structures/Military/Flags/E_FlagPole_02_V1_AFRF.et" {
+ FLAG_1 {
+  components {
+   SCR_FlagComponent "{5E3C95A1E1EE9681}" {
+    m_aObjectiveNames {
+     "USAF_2"
+    }
+    m_aFlagData {
+     PS_FlagData "{68B726B5C8F14CB0}" {
+      m_sFactionKey "RHS_AFRF"
+     }
+    }
+    m_sNotificationText ""
+   }
+   BaseActionsManagerComponent "{6202D4E6F133BF4A}" {
+    ActionContexts {
+     UserActionContext "{6202D793E4B0C277}" {
+      Radius 1.17
+      LineOfSightCheck 1
+     }
+    }
+   }
+  }
+  coords 7571.151 82.818 5479.162
+  angles 0 -157.717 0
+ }
+ FLAG_2 {
+  components {
+   SCR_FlagComponent "{5E3C95A1E1EE9681}" {
+    m_aObjectiveNames {
+     "USAF_3"
+    }
+    m_aFlagData {
+     PS_FlagData "{68B726B4519A4BD2}" {
+      m_sFactionKey "RHS_AFRF"
+     }
+    }
+    m_sNotificationText ""
+   }
+   BaseActionsManagerComponent "{6202D4E6F133BF4A}" {
+    ActionContexts {
+     UserActionContext "{6202D793E4B0C277}" {
+      Radius 2
+      LineOfSightCheck 1
+     }
+    }
+    additionalActions {
+     PS_FlagChangeAction "{6202D4E6A53D4B3C}" {
+     }
+    }
+   }
+  }
+  coords 7098.994 123.41 6029.388
+  angles 29.708 37.686 0
+ }
+}
