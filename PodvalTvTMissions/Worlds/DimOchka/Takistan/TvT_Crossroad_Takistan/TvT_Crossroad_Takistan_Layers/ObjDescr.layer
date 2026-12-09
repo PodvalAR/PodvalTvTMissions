@@ -1,0 +1,195 @@
+$grp PS_MissionDescription : "{3136BE42592F3B1B}PrefabsEditable/MissionDescription/EditableMissionDescription.et" {
+ {
+  coords 6876.31 5.565 6301.583
+  m_sTitle "Правила"
+  m_sTextData "<h>ПРАВИЛА</h><hr/>"\
+  "1. ВС Германии запрещено вывозить строительные грузовики за пределы триггера. Используйте его только для строительства. Строить можно даже после конца фриз-тайма."
+  m_aVisibleForFactions {
+   "BWAR"
+   "RHS_ION"
+   "Ses_TKR"
+   ""
+  }
+  m_bEmptyFactionVisibility 1
+ }
+ {
+  coords 6876.31 5.565 6301.583
+  m_sTitle "Обстановка и задачи"
+  m_sDescriptionLayout "{B6DE04F7CF7A95DA}UI/MissionDescription/DescriptionEditableScrollable.layout"
+  m_sTextData "<h>Сюжет</h><hr/>"\
+  "<color=#00bc63><b>Такистан</b></color><gap/>"\
+  "На фоне затяжной гражданской войны НАТО вводит ограниченный военный контингент в Такистан с целью стабилизации обстановки и восстановления порядка в регионе. Бундесверу поручено удерживать <link=capture:1>стратегический перекрёсток</link>, связывающий несколько крупных городов и десятки кишлаков."\
+  ""\
+  "Однако местные повстанцы выступают против иностранного присутствия и готовят масштабное наступление, чтобы выбить немецкие подразделения и вернуть контроль над транспортными маршрутами.<hr/>"\
+  "<h>Задачи Бундесвера</h><gap/>"\
+  "1. Удержать <link=capture:1>перекрёсток</link>.<br/><hr/>"\
+  "<h>Задачи Повстанцев</h><gap/>"\
+  "1. Захватить <link=capture:1>перекрёсток</link>."
+  m_aVisibleForFactions {
+   "BWAR"
+   "RHS_ION"
+   "Ses_TKR"
+   ""
+  }
+  m_bEmptyFactionVisibility 1
+ }
+}
+$grp GenericEntity : "{3D78D7D606FF9818}PrefabsEditable/Auto/Structures/Military/Flags/E_FlagPole_NoCapture.et" {
+ flag1 {
+  coords 5660.063 110.102 9957.449
+  angles 0 79.607 0
+ }
+ flag2 {
+  coords 5787.704 130.481 10017.484
+  angles 0 79.607 0
+ }
+ flag3 {
+  coords 5693.812 110.45 10040.623
+  angles 0 148.383 0
+ }
+}
+GenericEntity : "{592E8C59C778A189}Prefabs/System/GUB_ZoneControlBetweenFactionsPrefab.et" {
+ components {
+  GUB_ZoneControlComponent "{66E34DFE0E54C4B7}" {
+   m_aControlLogics {
+    GUB_ZoneControlLogic "{6AB29B53F23A9E15}" {
+     m_bAdvanceGameStage 1
+     m_sSuccessObjectiveNames {
+      "TKR_WIN"
+     }
+     m_sFailedObjectiveNames {
+      "BW_WIN"
+     }
+     m_sMessage "Перекресток захвачен"
+     m_Timer GUB_ZoneControlTimer "{6AB29B5207BC392A}" {
+      timeToComplete 180
+     }
+     m_ZoneController GUB_ZoneController "{6AB29B5206290164}" {
+      m_sZoneEntityName "capture"
+     }
+     m_FlagController GUB_FlagController "{6AB29B52007FC392}" {
+      m_aFlagNames {
+       "flag1"
+       "flag2"
+       "flag3"
+      }
+      m_fStartFactionKey "BWAR"
+      m_fEndFactionKey "Ses_TKR"
+     }
+     m_aConditions {
+      GUB_ZoneControlBetweenFactionsCondition "{6AB29B520A530BB7}" {
+       m_sFirstFactionKey "Ses_TKR"
+       m_sSecondFactionKey "BWAR"
+       m_fComparisonMultiplier 2
+       m_iOperator GREATER
+      }
+     }
+    }
+   }
+  }
+ }
+ coords 2589.084 82.615 3956.019
+}
+$grp PS_Objective : "{A4F0B4846EF850C4}Prefabs/Objective/Objective.et" {
+ BW_WIN {
+  coords 3829.863 28 3425.816
+  m_sTitle "Перекресток удержан"
+  m_sFactionKey "BWAR"
+ }
+ TKR_WIN {
+  coords 3834.272 28 3404.242
+  m_sTitle "Перекресток захвачен"
+  m_sFactionKey "Ses_TKR"
+ }
+}
+PolylineShapeEntity capture : "{BD11B8FAA469D169}Prefabs/PolyZone/PolyZone.et" {
+ components {
+  PS_PolyZone "{60E90266F25533F6}" {
+   m_cPolygonColor 0.506 0.584 0.812 1
+   m_fPolygonUVScale 0.44
+   m_cPolygonBorderColor 0 0.502 0.125 1
+   m_aVisibleForFactions {
+    "BWAR"
+    "Ses_TKR"
+    ""
+   }
+  }
+ }
+ coords 5635.737 100.691 9892.568
+ Points {
+  ShapePoint "{6B0F3461FBE74E00}" {
+   Position -23.531 -0.03 9.947
+  }
+  ShapePoint "{6B0F3461FAF17F79}" {
+   Position -10.442 0.496 57.698
+  }
+  ShapePoint "{6B0F346205B96D2B}" {
+   Position -34.171 1.577 67.198
+  }
+  ShapePoint "{6B0F346205046652}" {
+   Position -25.595 -0.132 90.403
+  }
+  ShapePoint "{6B0F346204A1CB3D}" {
+   Position 1.042 -0.222 93.162
+  }
+  ShapePoint "{6B0F3462078BF67A}" {
+   Position 35.268 -0.157 130.469
+  }
+  ShapePoint "{6B0F346206A602AE}" {
+   Position 45.624 0.008 146.88
+  }
+  ShapePoint "{6B0F346206F6B66E}" {
+   Position 54.706 0.336 158.058
+  }
+  ShapePoint "{6B0F346206540B18}" {
+   Position 70.553 0.09 161.026
+  }
+  ShapePoint "{6B0F346201FDEB6A}" {
+   Position 102.398 0.019 189.12
+  }
+  ShapePoint "{6B0F3462002773A3}" {
+   Position 117.861 0.277 174.712
+  }
+  ShapePoint "{6B0F3462038380CE}" {
+   Position 158.605 0.077 192.724
+  }
+  ShapePoint "{6B0F3462037978C3}" {
+   Position 170.675 -0.052 184.492
+  }
+  ShapePoint "{6B0F346202F3D505}" {
+   Position 179.651 -0.069 151.04
+  }
+  ShapePoint "{6B0F34620D0B732F}" {
+   Position 195.104 -0.098 97.767
+  }
+  ShapePoint "{6B0F34620D5C56DD}" {
+   Position 195.712 -0.129 72.898
+  }
+  ShapePoint "{6B0F34620C2B0300}" {
+   Position 168.866 -0.141 57.458
+  }
+  ShapePoint "{6B0F34620FC3050A}" {
+   Position 142.798 -2.657 14.022
+  }
+  ShapePoint "{6B0F34620E890E43}" {
+   Position 104.204 -2.209 1.791
+  }
+  ShapePoint "{6B0F346209F197C0}" {
+   Position 41.872 -0.042 5.108
+  }
+  ShapePoint "{6B0F3462089AC5C6}" {
+   Position 22.796 0.044 8.833
+  }
+  ShapePoint "{6B0F34620876726C}" {
+   Position 19.698 0.027 0.341
+  }
+ }
+}
+GenericEntity : "{E6FC6DD69FA3479F}Prefabs/System/DRG_MissionEndTimerPrefab.et" {
+ components {
+  DRG_MissionEndTimerComponent "{651B0839B21B3BBF}" {
+   m_iMissionTime 2700
+  }
+ }
+ coords 5547.709 75.207 4020.56
+}

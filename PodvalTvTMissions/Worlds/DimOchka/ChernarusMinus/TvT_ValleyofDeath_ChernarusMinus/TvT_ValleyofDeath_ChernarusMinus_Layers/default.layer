@@ -1,0 +1,1141 @@
+SCR_AIWorld : "{E0A05C76552E7F58}Prefabs/AI/SCR_AIWorld.et" {
+ coords 11476.386 70.288 9537.874
+}
+PerceptionManager PerceptionManager1 : "{028DAEAD63E056BE}Prefabs/World/Game/PerceptionManager.et" {
+ coords 11375.563 83.456 9511.267
+}
+PS_GameModeCoop PS_GameMode_Lobby1 : "{9C2001FE7A2F2281}Prefabs/MP/Modes/PS_GameMode_Lobby.et" {
+ components {
+  PS_CutsceneManager "{60E6C661B81E7619}" {
+   m_aCutscenes {
+    PS_Cutscene "{6B0CD27855D1EE70}" {
+     m_sCutsceneEntityName "Scene"
+    }
+   }
+  }
+  SCR_TimeAndWeatherHandlerComponent "{5EE3229927D4D2F5}" {
+   m_bUsePredefineStartingTimeAndWeather 1
+   m_aStartingWeatherAndTime {
+    SCR_TimeAndWeatherState "{6B0E05D2D360D4FB}" {
+     m_sWeatherPresetName "Cloudy"
+     m_iStartingHour 20
+    }
+   }
+  }
+ }
+ coords 11460.469 72.177 9494.794
+ m_bShowCutscene 1
+}
+CinematicEntity Scene {
+ coords 0 0 0
+ Scene CinematicScene "{6B0CD27ACF79730F}" {
+  Tracks {
+   CustomCinematicTrack "{6B0CD27AC93DCC47}" {
+    TrackName "il"
+    Flags 0 0
+    ClassName "SlotBoneAnimationCinematicTrack"
+    ChildTracks {
+     StringCinematicTrack "{6B0CD27AC93DC0D7}" {
+      TrackName "m_sSlotName"
+      Flags 0 0
+     }
+     StringCinematicTrack "{6B0CD27AC93DC30C}" {
+      TrackName "m_sBoneName"
+      Keyframes {
+       StringCinematicKeyframe "{6B0CD27AD28A8017}" {
+        FrameNumber 0
+        Value "ramp"
+       }
+      }
+      Flags 0 0
+     }
+     Vector3CinematicTrack "{6B0CD27AC93DC22C}" {
+      TrackName "m_YawPitchRoll"
+      Flags 0 0
+      X FloatCinematicTrack "{6B0CD27AC93DC223}" {
+       TrackName "X"
+       Flags 0 0
+      }
+      Y FloatCinematicTrack "{6B0CD27AC93DC218}" {
+       TrackName "Y"
+       Keyframes {
+        FloatCinematicKeyframe "{6B0CD27ADDF9A825}" {
+         FrameNumber 0
+         Value 0.56
+        }
+       }
+       Flags 0 0
+      }
+      Z FloatCinematicTrack "{6B0CD27AC93DC215}" {
+       TrackName "Z"
+       Flags 0 0
+      }
+     }
+     Vector3CinematicTrack "{6B0CD27AC93DC573}" {
+      TrackName "m_Position"
+      Flags 0 0
+      X FloatCinematicTrack "{6B0CD27AC93DC56D}" {
+       TrackName "X"
+       Flags 0 0
+      }
+      Y FloatCinematicTrack "{6B0CD27AC93DC569}" {
+       TrackName "Y"
+       Flags 0 0
+      }
+      Z FloatCinematicTrack "{6B0CD27AC93DC565}" {
+       TrackName "Z"
+       Flags 0 0
+      }
+     }
+    }
+   }
+   CustomCinematicTrack "{6B0CE07995182114}" {
+    TrackName "il2"
+    Flags 0 0
+    ClassName "SlotBoneAnimationCinematicTrack"
+    ChildTracks {
+     StringCinematicTrack "{6B0CE07995182106}" {
+      TrackName "m_sSlotName"
+      Flags 0 0
+     }
+     StringCinematicTrack "{6B0CE07995182105}" {
+      TrackName "m_sBoneName"
+      Keyframes {
+       StringCinematicKeyframe "{6B0CE07995182103}" {
+        FrameNumber 0
+        Value "ramp"
+       }
+      }
+      Flags 0 0
+     }
+     Vector3CinematicTrack "{6B0CE079951821FE}" {
+      TrackName "m_YawPitchRoll"
+      Flags 0 0
+      X FloatCinematicTrack "{6B0CE079951821FA}" {
+       TrackName "X"
+       Flags 0 0
+      }
+      Y FloatCinematicTrack "{6B0CE079951821F9}" {
+       TrackName "Y"
+       Keyframes {
+        FloatCinematicKeyframe "{6B0CE079951821F7}" {
+         FrameNumber 0
+         Value 0.56
+        }
+       }
+       Flags 0 0
+      }
+      Z FloatCinematicTrack "{6B0CE079951821F2}" {
+       TrackName "Z"
+       Flags 0 0
+      }
+     }
+     Vector3CinematicTrack "{6B0CE079951821F3}" {
+      TrackName "m_Position"
+      Flags 0 0
+      X FloatCinematicTrack "{6B0CE079951821F0}" {
+       TrackName "X"
+       Flags 0 0
+      }
+      Y FloatCinematicTrack "{6B0CE079951821EE}" {
+       TrackName "Y"
+       Flags 0 0
+      }
+      Z FloatCinematicTrack "{6B0CE079951821EF}" {
+       TrackName "Z"
+       Flags 0 0
+      }
+     }
+    }
+   }
+   CustomCinematicTrack "{6B0CD27ADBD1CB6D}" {
+    TrackName "il_2"
+    Flags 0 0
+    ClassName "SlotBoneAnimationCinematicTrack"
+    ChildTracks {
+     StringCinematicTrack "{6B0CD27ADBD1CB5D}" {
+      TrackName "m_sSlotName"
+      Flags 0 0
+     }
+     StringCinematicTrack "{6B0CD27ADBD1CB58}" {
+      TrackName "m_sBoneName"
+      Keyframes {
+       StringCinematicKeyframe "{6B0CD27AE1BF5731}" {
+        FrameNumber 0
+        Value "ramp_cover_inside"
+       }
+      }
+      Flags 0 0
+     }
+     Vector3CinematicTrack "{6B0CD27ADBD1CB52}" {
+      TrackName "m_YawPitchRoll"
+      Flags 0 0
+      X FloatCinematicTrack "{6B0CD27ADBD1CB50}" {
+       TrackName "X"
+       Flags 0 0
+      }
+      Y FloatCinematicTrack "{6B0CD27ADBD1CB51}" {
+       TrackName "Y"
+       Keyframes {
+        FloatCinematicKeyframe "{6B0CD27AEDDF5122}" {
+         FrameNumber 0
+         Value 1.56
+         InterpMode 0
+        }
+       }
+       Flags 0 0
+      }
+      Z FloatCinematicTrack "{6B0CD27ADBD1CB4C}" {
+       TrackName "Z"
+       Flags 0 0
+      }
+     }
+     Vector3CinematicTrack "{6B0CD27ADBD1CB4D}" {
+      TrackName "m_Position"
+      Flags 0 0
+      X FloatCinematicTrack "{6B0CD27ADBD045E5}" {
+       TrackName "X"
+       Flags 0 0
+      }
+      Y FloatCinematicTrack "{6B0CD27ADBD04581}" {
+       TrackName "Y"
+       Flags 0 0
+      }
+      Z FloatCinematicTrack "{6B0CD27ADBD0458E}" {
+       TrackName "Z"
+       Flags 0 0
+      }
+     }
+    }
+   }
+   CustomCinematicTrack "{6B0CE07993806FA0}" {
+    TrackName "il2_2"
+    Flags 0 0
+    ClassName "SlotBoneAnimationCinematicTrack"
+    ChildTracks {
+     StringCinematicTrack "{6B0CE07993806F93}" {
+      TrackName "m_sSlotName"
+      Flags 0 0
+     }
+     StringCinematicTrack "{6B0CE07993806F8E}" {
+      TrackName "m_sBoneName"
+      Keyframes {
+       StringCinematicKeyframe "{6B0CE07993806F8C}" {
+        FrameNumber 0
+        Value "ramp_cover_inside"
+       }
+      }
+      Flags 0 0
+     }
+     Vector3CinematicTrack "{6B0CE07993806F8A}" {
+      TrackName "m_YawPitchRoll"
+      Flags 0 0
+      X FloatCinematicTrack "{6B0CE07993806F87}" {
+       TrackName "X"
+       Flags 0 0
+      }
+      Y FloatCinematicTrack "{6B0CE07993806F85}" {
+       TrackName "Y"
+       Keyframes {
+        FloatCinematicKeyframe "{6B0CE07993806F83}" {
+         FrameNumber 0
+         Value 1.56
+         InterpMode 0
+        }
+       }
+       Flags 0 0
+      }
+      Z FloatCinematicTrack "{6B0CE07993806F81}" {
+       TrackName "Z"
+       Flags 0 0
+      }
+     }
+     Vector3CinematicTrack "{6B0CE07993806E7F}" {
+      TrackName "m_Position"
+      Flags 0 0
+      X FloatCinematicTrack "{6B0CE07993806E7C}" {
+       TrackName "X"
+       Flags 0 0
+      }
+      Y FloatCinematicTrack "{6B0CE07993806E7A}" {
+       TrackName "Y"
+       Flags 0 0
+      }
+      Z FloatCinematicTrack "{6B0CE07993806E79}" {
+       TrackName "Z"
+       Flags 0 0
+      }
+     }
+    }
+   }
+   CustomCinematicTrack "{6B0CD27AEF88AA87}" {
+    TrackName "il_3"
+    Flags 0 0
+    ClassName "SlotBoneAnimationCinematicTrack"
+    ChildTracks {
+     StringCinematicTrack "{6B0CD27AEF88AA8A}" {
+      TrackName "m_sSlotName"
+      Flags 0 0
+     }
+     StringCinematicTrack "{6B0CD27AEF88AA89}" {
+      TrackName "m_sBoneName"
+      Keyframes {
+       StringCinematicKeyframe "{6B0CD27AF59F0361}" {
+        FrameNumber 0
+        Value "ramp_rear"
+       }
+      }
+      Flags 0 0
+     }
+     Vector3CinematicTrack "{6B0CD27AEF88AABE}" {
+      TrackName "m_YawPitchRoll"
+      Flags 0 0
+      X FloatCinematicTrack "{6B0CD27AEF88AABA}" {
+       TrackName "X"
+       Flags 0 0
+      }
+      Y FloatCinematicTrack "{6B0CD27AEF88AABB}" {
+       TrackName "Y"
+       Keyframes {
+        FloatCinematicKeyframe "{6B0CD27EE74A37D3}" {
+         FrameNumber 0
+         Value 0.33
+         InterpMode 0
+        }
+       }
+       Flags 0 0
+      }
+      Z FloatCinematicTrack "{6B0CD27AEF88AAA7}" {
+       TrackName "Z"
+       Flags 0 0
+      }
+     }
+     Vector3CinematicTrack "{6B0CD27AEF88AAA4}" {
+      TrackName "m_Position"
+      Flags 0 0
+      X FloatCinematicTrack "{6B0CD27AEF88AAA5}" {
+       TrackName "X"
+       Flags 0 0
+      }
+      Y FloatCinematicTrack "{6B0CD27AEF88AAA2}" {
+       TrackName "Y"
+       Flags 0 0
+      }
+      Z FloatCinematicTrack "{6B0CD27AEF88AAA3}" {
+       TrackName "Z"
+       Flags 0 0
+      }
+     }
+    }
+   }
+   CustomCinematicTrack "{6B0CE0799C16DBE2}" {
+    TrackName "il2_3"
+    Flags 0 0
+    ClassName "SlotBoneAnimationCinematicTrack"
+    ChildTracks {
+     StringCinematicTrack "{6B0CE0799C16DBD7}" {
+      TrackName "m_sSlotName"
+      Flags 0 0
+     }
+     StringCinematicTrack "{6B0CE0799C16DBD2}" {
+      TrackName "m_sBoneName"
+      Keyframes {
+       StringCinematicKeyframe "{6B0CE0799C16DBCE}" {
+        FrameNumber 0
+        Value "ramp_rear"
+       }
+      }
+      Flags 0 0
+     }
+     Vector3CinematicTrack "{6B0CE0799C16DBCD}" {
+      TrackName "m_YawPitchRoll"
+      Flags 0 0
+      X FloatCinematicTrack "{6B0CE0799C16DBC8}" {
+       TrackName "X"
+       Flags 0 0
+      }
+      Y FloatCinematicTrack "{6B0CE0799C16DBC6}" {
+       TrackName "Y"
+       Keyframes {
+        FloatCinematicKeyframe "{6B0CE0799C16DBC4}" {
+         FrameNumber 0
+         Value 0.33
+         InterpMode 0
+        }
+       }
+       Flags 0 0
+      }
+      Z FloatCinematicTrack "{6B0CE0799C16DBC3}" {
+       TrackName "Z"
+       Flags 0 0
+      }
+     }
+     Vector3CinematicTrack "{6B0CE0799C16DBC1}" {
+      TrackName "m_Position"
+      Flags 0 0
+      X FloatCinematicTrack "{6B0CE0799C16DBBF}" {
+       TrackName "X"
+       Flags 0 0
+      }
+      Y FloatCinematicTrack "{6B0CE0799C16DBBC}" {
+       TrackName "Y"
+       Flags 0 0
+      }
+      Z FloatCinematicTrack "{6B0CE0799C16DBBB}" {
+       TrackName "Z"
+       Flags 0 0
+      }
+     }
+    }
+   }
+   CustomCinematicTrack "{6B0CD27921CFE5BA}" {
+    TrackName "il_4"
+    Flags 0 0
+    ClassName "SlotBoneAnimationCinematicTrack"
+    ChildTracks {
+     StringCinematicTrack "{6B0CD27921CFE5AC}" {
+      TrackName "m_sSlotName"
+      Flags 0 0
+     }
+     StringCinematicTrack "{6B0CD27921CFE5AA}" {
+      TrackName "m_sBoneName"
+      Keyframes {
+       StringCinematicKeyframe "{6B0CD2792DA963D8}" {
+        FrameNumber 0
+        Value "ramp_left"
+       }
+      }
+      Flags 0 0
+     }
+     Vector3CinematicTrack "{6B0CD27921CFE556}" {
+      TrackName "m_YawPitchRoll"
+      Flags 0 0
+      X FloatCinematicTrack "{6B0CD27921CFE554}" {
+       TrackName "X"
+       Keyframes {
+        FloatCinematicKeyframe "{6B0CD2792909C77A}" {
+         FrameNumber 0
+         Value -0.88
+        }
+       }
+       Flags 0 0
+      }
+      Y FloatCinematicTrack "{6B0CD27921CFE555}" {
+       TrackName "Y"
+       Keyframes {
+        FloatCinematicKeyframe "{6B0CD2792C24C732}" {
+         FrameNumber 0
+         Value 0
+         InterpMode 0
+        }
+       }
+       Flags 0 0
+      }
+      Z FloatCinematicTrack "{6B0CD27921CFE551}" {
+       TrackName "Z"
+       Flags 0 0
+      }
+     }
+     Vector3CinematicTrack "{6B0CD27921CFE55E}" {
+      TrackName "m_Position"
+      Flags 0 0
+      X FloatCinematicTrack "{6B0CD27921CFE55F}" {
+       TrackName "X"
+       Flags 0 0
+      }
+      Y FloatCinematicTrack "{6B0CD27921CFE55C}" {
+       TrackName "Y"
+       Flags 0 0
+      }
+      Z FloatCinematicTrack "{6B0CD27921CFE55D}" {
+       TrackName "Z"
+       Flags 0 0
+      }
+     }
+    }
+   }
+   CustomCinematicTrack "{6B0CE07999FFD03E}" {
+    TrackName "il2_4"
+    Flags 0 0
+    ClassName "SlotBoneAnimationCinematicTrack"
+    ChildTracks {
+     StringCinematicTrack "{6B0CE07999FFD032}" {
+      TrackName "m_sSlotName"
+      Flags 0 0
+     }
+     StringCinematicTrack "{6B0CE07999FFD02E}" {
+      TrackName "m_sBoneName"
+      Keyframes {
+       StringCinematicKeyframe "{6B0CE07999FFD02D}" {
+        FrameNumber 0
+        Value "ramp_left"
+       }
+      }
+      Flags 0 0
+     }
+     Vector3CinematicTrack "{6B0CE07999FFD028}" {
+      TrackName "m_YawPitchRoll"
+      Flags 0 0
+      X FloatCinematicTrack "{6B0CE07999FFD024}" {
+       TrackName "X"
+       Keyframes {
+        FloatCinematicKeyframe "{6B0CE07999FFD023}" {
+         FrameNumber 0
+         Value -0.88
+        }
+       }
+       Flags 0 0
+      }
+      Y FloatCinematicTrack "{6B0CE07999FFD021}" {
+       TrackName "Y"
+       Keyframes {
+        FloatCinematicKeyframe "{6B0CE07999FFD01C}" {
+         FrameNumber 0
+         Value 0
+         InterpMode 0
+        }
+       }
+       Flags 0 0
+      }
+      Z FloatCinematicTrack "{6B0CE07999FFD016}" {
+       TrackName "Z"
+       Flags 0 0
+      }
+     }
+     Vector3CinematicTrack "{6B0CE07999FFD014}" {
+      TrackName "m_Position"
+      Flags 0 0
+      X FloatCinematicTrack "{6B0CE07999FFD012}" {
+       TrackName "X"
+       Flags 0 0
+      }
+      Y FloatCinematicTrack "{6B0CE07999FFD00F}" {
+       TrackName "Y"
+       Flags 0 0
+      }
+      Z FloatCinematicTrack "{6B0CE07999FFD005}" {
+       TrackName "Z"
+       Flags 0 0
+      }
+     }
+    }
+   }
+   CustomCinematicTrack "{6B0CD2792BC8A861}" {
+    TrackName "il_5"
+    Flags 0 0
+    ClassName "SlotBoneAnimationCinematicTrack"
+    ChildTracks {
+     StringCinematicTrack "{6B0CD2792BC8A812}" {
+      TrackName "m_sSlotName"
+      Flags 0 0
+     }
+     StringCinematicTrack "{6B0CD2792BC8A811}" {
+      TrackName "m_sBoneName"
+      Keyframes {
+       StringCinematicKeyframe "{6B0CD27934B26FAA}" {
+        FrameNumber 0
+        Value "ramp_right"
+       }
+      }
+      Flags 0 0
+     }
+     Vector3CinematicTrack "{6B0CD2792BC8A806}" {
+      TrackName "m_YawPitchRoll"
+      Flags 0 0
+      X FloatCinematicTrack "{6B0CD2792BC8A807}" {
+       TrackName "X"
+       Keyframes {
+        FloatCinematicKeyframe "{6B0CD279314EE56E}" {
+         FrameNumber 0
+         Value 0.88
+         InterpMode 0
+        }
+       }
+       Flags 0 0
+      }
+      Y FloatCinematicTrack "{6B0CD2792BC8A803}" {
+       TrackName "Y"
+       Keyframes {
+        FloatCinematicKeyframe "{6B0CD2792BC8A800}" {
+         FrameNumber 0
+         Value 0
+         InterpMode 0
+        }
+       }
+       Flags 0 0
+      }
+      Z FloatCinematicTrack "{6B0CD2792BC8A801}" {
+       TrackName "Z"
+       Flags 0 0
+      }
+     }
+     Vector3CinematicTrack "{6B0CD2792BC8A80E}" {
+      TrackName "m_Position"
+      Flags 0 0
+      X FloatCinematicTrack "{6B0CD2792BC8A80F}" {
+       TrackName "X"
+       Flags 0 0
+      }
+      Y FloatCinematicTrack "{6B0CD2792BC8A80D}" {
+       TrackName "Y"
+       Flags 0 0
+      }
+      Z FloatCinematicTrack "{6B0CD2792BC8A830}" {
+       TrackName "Z"
+       Flags 0 0
+      }
+     }
+    }
+   }
+   CustomCinematicTrack "{6B0CE0799B7BF076}" {
+    TrackName "il2_5"
+    Flags 0 0
+    ClassName "SlotBoneAnimationCinematicTrack"
+    ChildTracks {
+     StringCinematicTrack "{6B0CE0799B7BF066}" {
+      TrackName "m_sSlotName"
+      Flags 0 0
+     }
+     StringCinematicTrack "{6B0CE0799B7BF065}" {
+      TrackName "m_sBoneName"
+      Keyframes {
+       StringCinematicKeyframe "{6B0CE0799B7BF061}" {
+        FrameNumber 0
+        Value "ramp_right"
+       }
+      }
+      Flags 0 0
+     }
+     Vector3CinematicTrack "{6B0CE0799B7BF05C}" {
+      TrackName "m_YawPitchRoll"
+      Flags 0 0
+      X FloatCinematicTrack "{6B0CE0799B7BF05B}" {
+       TrackName "X"
+       Keyframes {
+        FloatCinematicKeyframe "{6B0CE0799B7BF059}" {
+         FrameNumber 0
+         Value 0.88
+         InterpMode 0
+        }
+       }
+       Flags 0 0
+      }
+      Y FloatCinematicTrack "{6B0CE0799B7BF057}" {
+       TrackName "Y"
+       Keyframes {
+        FloatCinematicKeyframe "{6B0CE0799B7BF055}" {
+         FrameNumber 0
+         Value 0
+         InterpMode 0
+        }
+       }
+       Flags 0 0
+      }
+      Z FloatCinematicTrack "{6B0CE0799B7BF053}" {
+       TrackName "Z"
+       Flags 0 0
+      }
+     }
+     Vector3CinematicTrack "{6B0CE0799B7BF050}" {
+      TrackName "m_Position"
+      Flags 0 0
+      X FloatCinematicTrack "{6B0CE0799B7BF04E}" {
+       TrackName "X"
+       Flags 0 0
+      }
+      Y FloatCinematicTrack "{6B0CE0799B7BF04F}" {
+       TrackName "Y"
+       Flags 0 0
+      }
+      Z FloatCinematicTrack "{6B0CE0799B7BF047}" {
+       TrackName "Z"
+       Flags 0 0
+      }
+     }
+    }
+   }
+  }
+ }
+}
+$grp GenericEntity {
+ il {
+  components {
+   MeshObject "{6B0CD27A00F63E52}" {
+    Object "{9FFEA08EB05FA037}Assets/Vehicles/Airplanes/il76/il76.xob"
+   }
+   RigidBody "{6B0CD2793908F253}" {
+   }
+  }
+  coords 11631.629 2407.565 10372.34
+  angles 0 120 0
+  {
+   LightEntity {
+    coords -0.013 5.459 -13.225
+    angles 0 -90 0
+    Color 0.0001 0.0296 0 1
+    LV 14.46
+    Radius 100
+   }
+   $grp SCR_DestructibleBuildingEntity : "{12981279D4DB92D3}Prefabs/Structures/Infrastructure/Bridges/ConcreteBridge_01/ConcreteBridge_01_Narrow_Base.et" {
+    {
+     components {
+      MeshObject "{506EDA9D46FC6C06}" {
+       Materials {
+        MaterialAssignClass "{6B0CD27EAC8244B1}" {
+         SourceMaterial "Assets/Structures/Infrastructure/Roads/Data/Road_Asphalt_01"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+        MaterialAssignClass "{6B0CD27EAC8244A2}" {
+         SourceMaterial "Concrete_bridge_01_MLOD"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+        MaterialAssignClass "{6B0CD27EAC8244A0}" {
+         SourceMaterial "Concrete_bridge_01_concrete"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+        MaterialAssignClass "{6B0CD27EAC8244AE}" {
+         SourceMaterial "Concrete_bridge_01_metal"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+       }
+      }
+     }
+     coords 0.025 0.68 -10.917
+     angles -0.198 -90.193 -19.619
+     scale 0.366
+    }
+    {
+     components {
+      MeshObject "{506EDA9D46FC6C06}" {
+       Materials {
+        MaterialAssignClass "{6B0CD27EAC824F15}" {
+         SourceMaterial "Assets/Structures/Infrastructure/Roads/Data/Road_Asphalt_01"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+        MaterialAssignClass "{6B0CD27EAC824F10}" {
+         SourceMaterial "Concrete_bridge_01_MLOD"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+        MaterialAssignClass "{6B0CD27EAC824F1E}" {
+         SourceMaterial "Concrete_bridge_01_concrete"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+        MaterialAssignClass "{6B0CD27EAC824F1F}" {
+         SourceMaterial "Concrete_bridge_01_metal"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+       }
+      }
+     }
+     coords -2.42 3.775 13.453
+     angles 89.43 -159.846 -159.652
+     scale 0.394
+    }
+   }
+   $grp SCR_DestructibleBuildingEntity : "{CF86E4F10D9173E9}Prefabs/Structures/Infrastructure/Bridges/ConcreteBridge_01/ConcreteBridge_01_Narrow_Long_Base.et" {
+    {
+     components {
+      MeshObject "{506EDA9D46FC6C06}" {
+       Materials {
+        MaterialAssignClass "{6B0CD27EA044BF04}" {
+         SourceMaterial "Assets/Structures/Infrastructure/Roads/Data/Road_Asphalt_01"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+        MaterialAssignClass "{6B0CD27EA044BF05}" {
+         SourceMaterial "Concrete_bridge_01_MLOD"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+        MaterialAssignClass "{6B0CD27EA044BF03}" {
+         SourceMaterial "Concrete_bridge_01_concrete"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+        MaterialAssignClass "{6B0CD27EA044BF00}" {
+         SourceMaterial "Concrete_bridge_01_metal"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+       }
+      }
+     }
+     coords -0.084 2.351 -6.454
+     angles 0 -90 0
+     scale 0.44
+    }
+    {
+     components {
+      MeshObject "{506EDA9D46FC6C06}" {
+       Materials {
+        MaterialAssignClass "{6B0CD27EA044B1A5}" {
+         SourceMaterial "Assets/Structures/Infrastructure/Roads/Data/Road_Asphalt_01"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+        MaterialAssignClass "{6B0CD27EA044B1A0}" {
+         SourceMaterial "Concrete_bridge_01_MLOD"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+        MaterialAssignClass "{6B0CD27EA044B1A1}" {
+         SourceMaterial "Concrete_bridge_01_concrete"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+        MaterialAssignClass "{6B0CD27EA044B1AE}" {
+         SourceMaterial "Concrete_bridge_01_metal"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+       }
+      }
+     }
+     coords -0.084 2.266 2.379
+     angles 0 -90 -0.699
+     scale 0.44
+    }
+    {
+     components {
+      MeshObject "{506EDA9D46FC6C06}" {
+       Materials {
+        MaterialAssignClass "{6B0CD27EA044CBBA}" {
+         SourceMaterial "Assets/Structures/Infrastructure/Roads/Data/Road_Asphalt_01"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+        MaterialAssignClass "{6B0CD27EA044CBA8}" {
+         SourceMaterial "Concrete_bridge_01_MLOD"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+        MaterialAssignClass "{6B0CD27EA044CB56}" {
+         SourceMaterial "Concrete_bridge_01_concrete"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+        MaterialAssignClass "{6B0CD27EA044CB54}" {
+         SourceMaterial "Concrete_bridge_01_metal"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+       }
+      }
+     }
+     coords -2.441 2.273 5.159
+     angles -89.301 -119.998 -150.001
+     scale 0.44
+    }
+    {
+     components {
+      MeshObject "{506EDA9D46FC6C06}" {
+       Materials {
+        MaterialAssignClass "{6B0CD27E9AD54A52}" {
+         SourceMaterial "Assets/Structures/Infrastructure/Roads/Data/Road_Asphalt_01"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+        MaterialAssignClass "{6B0CD27E9AD54A45}" {
+         SourceMaterial "Concrete_bridge_01_MLOD"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+        MaterialAssignClass "{6B0CD27E9AD54A43}" {
+         SourceMaterial "Concrete_bridge_01_concrete"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+        MaterialAssignClass "{6B0CD27E9AD54A41}" {
+         SourceMaterial "Concrete_bridge_01_metal"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+       }
+      }
+     }
+     coords 2.974 2.215 5.159
+     angles -89.301 -119.998 -150.001
+     scale 0.44
+    }
+    {
+     components {
+      MeshObject "{506EDA9D46FC6C06}" {
+       Materials {
+        MaterialAssignClass "{6B0CD27EA044B3E1}" {
+         SourceMaterial "Assets/Structures/Infrastructure/Roads/Data/Road_Asphalt_01"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+        MaterialAssignClass "{6B0CD27EA044B3EC}" {
+         SourceMaterial "Concrete_bridge_01_MLOD"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+        MaterialAssignClass "{6B0CD27EA044B3ED}" {
+         SourceMaterial "Concrete_bridge_01_concrete"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+        MaterialAssignClass "{6B0CD27EA044B3EB}" {
+         SourceMaterial "Concrete_bridge_01_metal"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+       }
+      }
+     }
+     coords 2.975 2.168 12.922
+     angles -89.301 -119.998 -150.001
+     scale 0.44
+    }
+    {
+     components {
+      MeshObject "{506EDA9D46FC6C06}" {
+       Materials {
+        MaterialAssignClass "{6B0CD27EA044B606}" {
+         SourceMaterial "Assets/Structures/Infrastructure/Roads/Data/Road_Asphalt_01"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+        MaterialAssignClass "{6B0CD27EA044B605}" {
+         SourceMaterial "Concrete_bridge_01_MLOD"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+        MaterialAssignClass "{6B0CD27EA044B600}" {
+         SourceMaterial "Concrete_bridge_01_concrete"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+        MaterialAssignClass "{6B0CD27EA044B601}" {
+         SourceMaterial "Concrete_bridge_01_metal"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+       }
+      }
+     }
+     coords -2.442 2.226 12.923
+     angles -89.301 -119.998 -150.001
+     scale 0.44
+    }
+   }
+  }
+ }
+ il2 {
+  components {
+   MeshObject "{6B0CD27A00F63E52}" {
+    Object "{9FFEA08EB05FA037}Assets/Vehicles/Airplanes/il76/il76.xob"
+   }
+   RigidBody "{6B0CD2793908F253}" {
+   }
+  }
+  coords 13439.967 2407.565 10726.194
+  angles 0 120 0
+  {
+   LightEntity {
+    coords -0.013 5.459 -13.225
+    angles 0 -90 0
+    Color 0.0001 0.0296 0 1
+    LV 14.46
+    Radius 100
+   }
+   $grp SCR_DestructibleBuildingEntity : "{12981279D4DB92D3}Prefabs/Structures/Infrastructure/Bridges/ConcreteBridge_01/ConcreteBridge_01_Narrow_Base.et" {
+    {
+     components {
+      MeshObject "{506EDA9D46FC6C06}" {
+       Materials {
+        MaterialAssignClass "{6B0CD27EAC8244B1}" {
+         SourceMaterial "Assets/Structures/Infrastructure/Roads/Data/Road_Asphalt_01"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+        MaterialAssignClass "{6B0CD27EAC8244A2}" {
+         SourceMaterial "Concrete_bridge_01_MLOD"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+        MaterialAssignClass "{6B0CD27EAC8244A0}" {
+         SourceMaterial "Concrete_bridge_01_concrete"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+        MaterialAssignClass "{6B0CD27EAC8244AE}" {
+         SourceMaterial "Concrete_bridge_01_metal"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+       }
+      }
+     }
+     coords 0.025 0.68 -10.917
+     angles -0.198 -90.193 -19.619
+     scale 0.366
+    }
+    {
+     components {
+      MeshObject "{506EDA9D46FC6C06}" {
+       Materials {
+        MaterialAssignClass "{6B0CD27EAC824F15}" {
+         SourceMaterial "Assets/Structures/Infrastructure/Roads/Data/Road_Asphalt_01"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+        MaterialAssignClass "{6B0CD27EAC824F10}" {
+         SourceMaterial "Concrete_bridge_01_MLOD"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+        MaterialAssignClass "{6B0CD27EAC824F1E}" {
+         SourceMaterial "Concrete_bridge_01_concrete"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+        MaterialAssignClass "{6B0CD27EAC824F1F}" {
+         SourceMaterial "Concrete_bridge_01_metal"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+       }
+      }
+     }
+     coords -2.42 3.775 13.453
+     angles 89.43 -159.846 -159.652
+     scale 0.394
+    }
+   }
+   $grp SCR_DestructibleBuildingEntity : "{CF86E4F10D9173E9}Prefabs/Structures/Infrastructure/Bridges/ConcreteBridge_01/ConcreteBridge_01_Narrow_Long_Base.et" {
+    {
+     components {
+      MeshObject "{506EDA9D46FC6C06}" {
+       Materials {
+        MaterialAssignClass "{6B0CD27EA044BF04}" {
+         SourceMaterial "Assets/Structures/Infrastructure/Roads/Data/Road_Asphalt_01"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+        MaterialAssignClass "{6B0CD27EA044BF05}" {
+         SourceMaterial "Concrete_bridge_01_MLOD"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+        MaterialAssignClass "{6B0CD27EA044BF03}" {
+         SourceMaterial "Concrete_bridge_01_concrete"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+        MaterialAssignClass "{6B0CD27EA044BF00}" {
+         SourceMaterial "Concrete_bridge_01_metal"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+       }
+      }
+     }
+     coords -0.084 2.351 -6.454
+     angles 0 -90 0
+     scale 0.44
+    }
+    {
+     components {
+      MeshObject "{506EDA9D46FC6C06}" {
+       Materials {
+        MaterialAssignClass "{6B0CD27EA044B1A5}" {
+         SourceMaterial "Assets/Structures/Infrastructure/Roads/Data/Road_Asphalt_01"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+        MaterialAssignClass "{6B0CD27EA044B1A0}" {
+         SourceMaterial "Concrete_bridge_01_MLOD"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+        MaterialAssignClass "{6B0CD27EA044B1A1}" {
+         SourceMaterial "Concrete_bridge_01_concrete"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+        MaterialAssignClass "{6B0CD27EA044B1AE}" {
+         SourceMaterial "Concrete_bridge_01_metal"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+       }
+      }
+     }
+     coords -0.084 2.266 2.379
+     angles 0 -90 -0.699
+     scale 0.44
+    }
+    {
+     components {
+      MeshObject "{506EDA9D46FC6C06}" {
+       Materials {
+        MaterialAssignClass "{6B0CD27EA044CBBA}" {
+         SourceMaterial "Assets/Structures/Infrastructure/Roads/Data/Road_Asphalt_01"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+        MaterialAssignClass "{6B0CD27EA044CBA8}" {
+         SourceMaterial "Concrete_bridge_01_MLOD"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+        MaterialAssignClass "{6B0CD27EA044CB56}" {
+         SourceMaterial "Concrete_bridge_01_concrete"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+        MaterialAssignClass "{6B0CD27EA044CB54}" {
+         SourceMaterial "Concrete_bridge_01_metal"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+       }
+      }
+     }
+     coords -2.441 2.273 5.159
+     angles -89.301 -119.998 -150.001
+     scale 0.44
+    }
+    {
+     components {
+      MeshObject "{506EDA9D46FC6C06}" {
+       Materials {
+        MaterialAssignClass "{6B0CD27E9AD54A52}" {
+         SourceMaterial "Assets/Structures/Infrastructure/Roads/Data/Road_Asphalt_01"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+        MaterialAssignClass "{6B0CD27E9AD54A45}" {
+         SourceMaterial "Concrete_bridge_01_MLOD"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+        MaterialAssignClass "{6B0CD27E9AD54A43}" {
+         SourceMaterial "Concrete_bridge_01_concrete"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+        MaterialAssignClass "{6B0CD27E9AD54A41}" {
+         SourceMaterial "Concrete_bridge_01_metal"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+       }
+      }
+     }
+     coords 2.974 2.215 5.159
+     angles -89.301 -119.998 -150.001
+     scale 0.44
+    }
+    {
+     components {
+      MeshObject "{506EDA9D46FC6C06}" {
+       Materials {
+        MaterialAssignClass "{6B0CD27EA044B3E1}" {
+         SourceMaterial "Assets/Structures/Infrastructure/Roads/Data/Road_Asphalt_01"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+        MaterialAssignClass "{6B0CD27EA044B3EC}" {
+         SourceMaterial "Concrete_bridge_01_MLOD"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+        MaterialAssignClass "{6B0CD27EA044B3ED}" {
+         SourceMaterial "Concrete_bridge_01_concrete"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+        MaterialAssignClass "{6B0CD27EA044B3EB}" {
+         SourceMaterial "Concrete_bridge_01_metal"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+       }
+      }
+     }
+     coords 2.975 2.168 12.922
+     angles -89.301 -119.998 -150.001
+     scale 0.44
+    }
+    {
+     components {
+      MeshObject "{506EDA9D46FC6C06}" {
+       Materials {
+        MaterialAssignClass "{6B0CD27EA044B606}" {
+         SourceMaterial "Assets/Structures/Infrastructure/Roads/Data/Road_Asphalt_01"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+        MaterialAssignClass "{6B0CD27EA044B605}" {
+         SourceMaterial "Concrete_bridge_01_MLOD"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+        MaterialAssignClass "{6B0CD27EA044B600}" {
+         SourceMaterial "Concrete_bridge_01_concrete"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+        MaterialAssignClass "{6B0CD27EA044B601}" {
+         SourceMaterial "Concrete_bridge_01_metal"
+         AssignedMaterial "{9668A21511C6F791}Assets/_SharedData/Decals/Invisible_Material.emat"
+        }
+       }
+      }
+     }
+     coords -2.442 2.226 12.923
+     angles -89.301 -119.998 -150.001
+     scale 0.44
+    }
+   }
+  }
+ }
+}

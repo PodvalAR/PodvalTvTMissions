@@ -1,0 +1,63 @@
+SCR_AIWorld : "{E0A05C76552E7F58}Prefabs/AI/SCR_AIWorld.et" {
+ coords 2638.41 87.32 7663.507
+}
+GenericWorldFogEntity Fog_Haze2 {
+ coords 11648.848 3.71 13779.964
+ FakeDistFog 1
+ HeightDensity 0.113
+ DistanceDensity 0.158
+ HeightOffset 0
+ FogHeightStart entity
+}
+PerceptionManager PerceptionManager1 : "{028DAEAD63E056BE}Prefabs/World/Game/PerceptionManager.et" {
+ coords 2666.354 86.479 7672.433
+}
+PS_GameModeCoop PS_GameMode_Lobby1 : "{9C2001FE7A2F2281}Prefabs/MP/Modes/PS_GameMode_Lobby.et" {
+ components {
+  SCR_TimeAndWeatherHandlerComponent "{5EE3229927D4D2F5}" {
+   m_bUsePredefineStartingTimeAndWeather 1
+   m_aStartingWeatherAndTime {
+    SCR_TimeAndWeatherState "{695C5C9B737A86C0}" {
+     m_sWeatherPresetName "Cloudy"
+     m_iStartingHour 17
+     m_iStartingMinutes 15
+    }
+   }
+  }
+ }
+ coords 2641.267 87.799 7675.509
+ m_bDisableBuildingModeAfterFreezeTime 0
+ {
+  SCR_FactionManager "6B0F347037979D2A" {
+   ID "5ED9088735FF2D8B"
+   Factions {
+    SCR_Faction "{5CC8DE37E1FF0F7A}" {
+     FactionColor 0.2961 0.0144 0.0273 1
+     UIInfo SCR_FactionUIInfo "{5CC8B5EDA0CDBD62}" {
+      Name "ВС Латвии"
+      m_sNameUpper "ВС Латвии"
+     }
+     m_OutlineFactionColor 0.191 0.01 0.019 1
+     m_NotificationFactionColor 0.694 0.087 0.125 1
+     m_NotificationTextFactionColor 0.694 0.087 0.125 1
+     m_FactionFlagMaterial "{AA4879B1989DE6D7}Assets/Props/Fabric/Flags/Data/dim_Flag_1_2_Latvia.emat"
+    }
+   }
+  }
+ }
+}
+GenericEntity : "{CFB984D8D7133C57}Prefabs/Alliance/PS_AllianceManager.et" {
+ components {
+  PS_AllianceManagerComponent "{6B10A11A00000002}" {
+   m_aAlliances {
+    PS_AllianceGroup "{6AFD624046062A0E}" {
+     m_aFactionKeys {
+      "BWAR"
+      "RHS_USAF"
+     }
+    }
+   }
+  }
+ }
+ coords 15753.337 138.625 8805.47
+}

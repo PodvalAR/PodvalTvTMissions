@@ -1,0 +1,85 @@
+$grp StaticModelEntity : "{1B2F4654BAEFFB71}PrefabLibrary/DefaultLibrary/Infrastructure/Pavements/Asphalt/AsphaltPavement_01_Narrow_4m_A.et" {
+ {
+  coords 12095.747 -0.008 13745.167
+  angles 0 33.345 0
+ }
+ {
+  coords 12093.064 -0.063 13746.932
+  angles 0 33.345 0
+ }
+}
+$grp SCR_DestructibleEntity : "{55D50B2F067B3FD2}Prefabs/Props/Decorations/Flowerpots/FlowerpotStreet_01/FlowerpotStreet_01_octa_begonia_base.et" {
+ {
+  coords 12092.457 96.062 13747.887
+  angles 0 33.152 0
+  scale 1.122
+ }
+ {
+  coords 12091.259 96.062 13748.67
+  angles 0 33.152 0
+  scale 1.122
+ }
+ {
+  coords 12088.866 96.062 13750.232
+  angles 0 33.152 0
+  scale 1.122
+ }
+ {
+  coords 12090.064 96.062 13749.449
+  angles 0 33.152 0
+  scale 1.122
+ }
+ {
+  coords 12087.663 96.062 13751.019
+  angles 0 33.152 0
+  scale 1.122
+ }
+ {
+  coords 12086.465 96.062 13751.802
+  angles 0 33.152 0
+  scale 1.122
+ }
+ {
+  coords 12085.271 96.062 13752.581
+  angles 0 33.152 0
+  scale 1.122
+ }
+ {
+  coords 12084.072 96.062 13753.364
+  angles 0 33.152 0
+  scale 1.122
+ }
+}
+SCR_DestructibleBuildingEntity : "{99D12A69907148F8}Prefabs/Structures/Houses/Villa/Villa_2I04/Villa_USSR_2I04_Guba.et" {
+ coords 12088.001 0 13742.299
+ angles 0 33.531 0
+}
+$grp SCR_EditorRestrictionZoneEntity : "{B2A519402E9AC209}PrefabsEditable/RestrictionZone/E_EditorRestrictionZoneLarge.et" {
+ {
+  coords 2528.156 194 5058.092
+ }
+ {
+  coords 6951.363 294 7738.933
+ }
+ {
+  coords 12110.081 95.856 13760.274
+  m_fWarnRadius 174
+  m_fZoneRadius 214
+  m_fZoneTeleportedRadius 224
+  {
+   GenericEntity {
+    ID "59D673B36B893D84"
+    components {
+     SCR_CustomAreaMeshComponent "{59D673B22B1EBC57}" {
+      m_fRadius 174
+     }
+    }
+   }
+  }
+ }
+}
+SCR_DestructibleBuildingEntity : "{F7B9B2DD8B512720}Prefabs/Structures/Walls/Concrete/ConcreteRetainingWall_02/ConcreteRetainingWall_02_8m.et" {
+ coords 12080.402 84.244 13736.855
+ angles 0 35.037 0
+ scale 2.92
+}

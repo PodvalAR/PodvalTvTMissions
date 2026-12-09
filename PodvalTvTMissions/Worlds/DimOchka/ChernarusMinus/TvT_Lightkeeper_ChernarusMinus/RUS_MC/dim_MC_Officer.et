@@ -1,0 +1,33 @@
+SCR_ChimeraCharacter : "{3B656DE0801D683B}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_Officer.et" {
+ ID "520EC961A090B1EE"
+ components {
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Jacket {
+     Prefab "{D16546D63B70C432}Prefabs/Characters/Uniforms/VKPO/dim_Field_Jacket_VKPO_VDV.et"
+    }
+    LoadoutSlotInfo ArmoredVest {
+     Prefab "{5240300F9A34BDD5}Prefabs/Characters/Vests/Vest_Ratnik_6B45/dim_Vest_Ratnik_6B45.et"
+    }
+    LoadoutSlotInfo Pants {
+     Prefab "{8EF93CC5575CFD4B}Prefabs/Characters/Uniforms/VKPO/Field_Pants_VKPO.et"
+    }
+    LoadoutSlotInfo FaceSlot {
+     Prefab "{7DC444631AAC3B63}Prefabs/Items/Equipment/Armband/GD_Peacekeepers_Armband_VKPO_Summer.et"
+    }
+   }
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{68A2CC320EE0CC0E}" {
+     TargetStorage "Pants/Field_Pants_VKPO.et"
+    }
+    ItemsInitConfigurationItem "{68A2CC320EF5FDA1}" {
+     TargetStorage "Pants/Field_Pants_VKPO.et"
+    }
+   }
+  }
+ }
+ coords 6289.184 305 7815.794
+ angles 0 0 0
+}

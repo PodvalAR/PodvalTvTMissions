@@ -1,0 +1,23 @@
+SCR_AIWorld : "{E0A05C76552E7F58}Prefabs/AI/SCR_AIWorld.et" {
+ coords 3163.95 140.517 11922.182
+}
+PerceptionManager PerceptionManager1 : "{028DAEAD63E056BE}Prefabs/World/Game/PerceptionManager.et" {
+ coords 3183.562 139.315 11935.132
+}
+PS_GameModeCoop PS_GameMode_Lobby1 : "{9C2001FE7A2F2281}Prefabs/MP/Modes/PS_GameMode_Lobby.et" {
+ coords 3191.967 137.817 11944.989
+ m_bDisableBuildingModeAfterFreezeTime 0
+ {
+  SCR_FactionManager {
+   ID "5ED9088735FF2D8B"
+   Factions {
+    SCR_Faction "{60753DCAAB0E7DBB}" {
+     UIInfo SCR_FactionUIInfo "{60733510FB51878F}" {
+      Name "Повстанцы"
+      m_sNameUpper "Повстанцы"
+     }
+    }
+   }
+  }
+ }
+}

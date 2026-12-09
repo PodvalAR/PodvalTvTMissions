@@ -1,0 +1,29 @@
+GenericEntity : "{A7F7673421CB8CF5}Prefabs/Misc/Laptop/SuitCaseInfo.et" {
+ ID "508AB2013EEE1E00"
+ components {
+  SCR_FlagComponent "{6B0E05D7A44F7E21}" {
+   m_aObjectiveNames {
+    "AFRF_WIN2"
+   }
+   m_sFactionKey "Ses_NAPA"
+   m_bUseAdvanceGameState 0
+   m_sUseNotification 1
+   m_sNotificationText "Чемодан с боеголовкой найден"
+  }
+  ActionsManagerComponent "{508AB5952B584B2E}" {
+   additionalActions {
+    PS_FlagChangeAction "{6B0E05D7CC2F7A43}" {
+     ParentContextList {
+      "default"
+     }
+     UIInfo UIInfo "{6B0E05D7CE28FC44}" {
+      Name "Вскрыть чемодан"
+     }
+     Duration 10
+    }
+   }
+  }
+ }
+ coords 12112.157 95.72 13753.777
+ angles 0 37.699 0
+}

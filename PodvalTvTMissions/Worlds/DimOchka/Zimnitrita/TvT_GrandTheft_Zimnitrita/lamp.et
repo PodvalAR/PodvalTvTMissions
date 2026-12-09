@@ -1,0 +1,33 @@
+GenericEntity {
+ ID "6B10C65B3A6976C9"
+ components {
+  MeshObject "{6B10C65B04C1B600}" {
+   Object "{E74D9D1DDB29520B}Assets/Vehicles/Wheeled/BRDM2/BRDM2_commander.xob"
+  }
+  RigidBody "{6B10C65B35ECCC02}" {
+   ModelGeometry 1
+   Static 1
+  }
+  SlotManagerComponent "{6B10C65B124F8BCC}" {
+   Slots {
+    EntitySlotInfo veh {
+     PivotID "Socket_glass_light"
+     Prefab "{A048A572755C8B4C}Prefabs/Vehicles/Wheeled/BRDM2/VehParts/Lights/VehPart_ES_BRDM2_Reflector.et"
+    }
+    RegisteringComponentSlotInfo svet {
+     PivotID "Socket_glass_light"
+     Prefab "{A5E796DC98B00064}Prefabs/Vehicles/Wheeled/BRDM2/VehParts/VehicleLight_Searchlight_BRDM2_base.et"
+     RegisterActions 1
+     RegisterDamage 1
+    }
+   }
+  }
+  RplComponent "{6B10C65B36F017CC}" {
+   "Rpl State Override" Runtime
+  }
+  Hierarchy "{6B10C65B3C722CDE}" {
+  }
+ }
+ coords 183.337 1.642 23.823
+ angles 0 83.456 0
+}
