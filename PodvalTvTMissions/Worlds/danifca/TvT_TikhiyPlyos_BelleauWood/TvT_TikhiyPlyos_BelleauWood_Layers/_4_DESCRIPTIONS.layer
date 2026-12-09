@@ -1,0 +1,40 @@
+$grp PS_MissionDescription : "{3136BE42592F3B1B}PrefabsEditable/MissionDescription/EditableMissionDescription.et" {
+ "_0_ABOUT" {
+  coords 5781.41 109.312 11405.117
+  m_sTitle "Описание Миссии"
+  m_sTextData "<h>Операция «Тихий плёс»</h>"\
+  "По данным разведки, в населённом пункте <link=Time_Prefab:1.0>Epaux-Bezu</link> развёрнут временный командный пункт <color=#5599FF><b>ВС США</b></color>. В   здании находится штабная папка с секретными документами американского командования."\
+  "<gap/>"\
+  "Оборону сектора держат подразделения противника, используя плотную застройку и пруд на севере как естественное прикрытие. Штурмовой группе <color=#EB5A5A><b>ВС РФ</b></color> приказано провести налёт и изъять документы."\
+  "<hr/>"\
+  ""
+  m_bEmptyFactionVisibility 1
+  m_bShowForAnyFaction 1
+ }
+ "_1_RULES2" {
+  coords 9783.326 142.937 9539.748
+  m_sTitle "Правила и Задачи"
+  m_sDescriptionLayout "{B6DE04F7CF7A95DA}UI/MissionDescription/DescriptionEditableScrollable.layout"
+  m_sTextData "<h>ОБЩИЕ ПРАВИЛА</h>"\
+  "— На миссии действуют правила для игры на проекте."\
+  "<hr/>"\
+  "<h>ПРАВИЛА ВС США</h>"\
+  "<color=#5599FF><b>ВС США (Оборона):</b></color>"\
+  "— <b>Запрещено</b> взаимодействовать с документами."\
+  "<hr/>"\
+  "<h>СПОСОБЫ ПОБЕДЫ ДЛЯ ВС США</h>"\
+  "Для победы необходимо выполнить следующие задачи:"\
+  "— Не дать украсть <link=SEC_D:4.0>«Секретный документ»</link>."\
+  "<hr/>"\
+  "<h>СПОСОБЫ ПОБЕДЫ ДЛЯ РФ</h>"\
+  "<color=#EB5A5A><b>ВС РФ (Атака):</b></color>"\
+  "— Украсть <link=SEC_D:4.0>«Секретный документ»</link>."\
+  "<hr/>"\
+  "<h>ДОПОЛНИТЕЛЬНО</h>"\
+  "— Документ нужно принести в <link=SAFE_ZONE:2.5>зелёный триггер</link>."\
+  ""
+  m_bEmptyFactionVisibility 1
+  m_bShowForAnyFaction 1
+  m_iOrder 1
+ }
+}
