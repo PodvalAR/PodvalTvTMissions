@@ -6,7 +6,7 @@ Vehicle M1083_ENG_GREEN1 : "{12488A3D42829F5E}Prefabs/Vehicles/Wheeled/M1083/M10
 }
 $grp Vehicle : "{351C630225F76D93}Prefabs/Vehicles/Wheeled/Semitrailer/SST_M923A1_Tractor.et" {
  SST_M923A1_Tractor1 {
-  coords 12820.729 10.85 663.211
+  coords 12782.982 11.144 664.136
   angles 0.443 -171.791 0.064
   m_sAttachmentGroupName "USAF"
   m_bEnableMoveOnFreeze 1
@@ -14,37 +14,14 @@ $grp Vehicle : "{351C630225F76D93}Prefabs/Vehicles/Wheeled/Semitrailer/SST_M923A
  SST_M923A1_Tractor2 {
   coords 12822.609 10.844 676.247
   angles 0 -171.791 0
-  m_sAttachmentGroupName "USAF"
+  m_sAttachmentGroupName "USAF2"
   m_bEnableMoveOnFreeze 1
  }
 }
-$grp Vehicle : "{36CFD2EC7644EFF2}Prefabs/Vehicles/Wheeled/M998/M1151_armed_Green.et" {
- M1151_armed_Green1 {
-  components {
-   SCR_FuelManagerComponent "{5622A70CD78A9E2C}" {
-    FuelNodes {
-     SCR_FuelNode "{5622A70CD4036C5A}" {
-      m_fInitialFuelTankState 0
-     }
-    }
-   }
-  }
-  coords 12768.628 10.844 614.848
-  m_bEnableMoveOnFreeze 1
- }
- M1151_armed_Green2 {
-  components {
-   SCR_FuelManagerComponent "{5622A70CD78A9E2C}" {
-    FuelNodes {
-     SCR_FuelNode "{5622A70CD4036C5A}" {
-      m_fInitialFuelTankState 0
-     }
-    }
-   }
-  }
-  coords 12781.952 10.844 614.848
-  m_bEnableMoveOnFreeze 1
- }
+Vehicle M998_uncovered1 : "{5674FAEB9AB7BDD0}Prefabs/Vehicles/Wheeled/M998/M998_uncovered.et" {
+ coords 12781.992 10.844 615.248
+ m_sAttachmentGroupName "USAF"
+ m_bEnableMoveOnFreeze 1
 }
 $grp SCR_AIGroup : "{B1E378B85225424B}Prefabs/Groups/BLUFOR/RHS_USAF/Regular/MTVT/Group_RHS_USAF_DEF_Regular_Squad.et" {
  USAF {
@@ -194,4 +171,16 @@ Vehicle M1083_Transport_Armed1 : "{D427D889D399A35B}Prefabs/Vehicles/Wheeled/M10
  angles 0 92.78 0
  m_sAttachmentGroupName "USAF2"
  m_bEnableMoveOnFreeze 1
+}
+Vehicle M1151_armed_M2HB_AP1 : "{D574C943C9F8C9DF}Prefabs/Vehicles/Wheeled/M998/M1151_armed_M2HB_AP.et" {
+ components {
+  SCR_FuelManagerComponent "{5622A70CD78A9E2C}" {
+   FuelNodes {
+    SCR_FuelNode "{5622A70CD4036C5A}" {
+     m_fInitialFuelTankState 0
+    }
+   }
+  }
+ }
+ coords 12768.047 10.844 615.621
 }
