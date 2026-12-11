@@ -7,26 +7,22 @@ PerceptionManager PerceptionManager1 : "{028DAEAD63E056BE}Prefabs/World/Game/Per
 PS_GameModeCoop PS_GameMode_Lobby1 : "{9C2001FE7A2F2281}Prefabs/MP/Modes/PS_GameMode_Lobby.et" {
  components {
   PS_CutsceneManager "{60E6C661B81E7619}" {
-   m_aCutscenes {
-    PS_Cutscene "{6B0CD27855D1EE70}" {
-     m_sCutsceneEntityName "Scene"
-    }
-   }
+   Enabled 0
   }
   SCR_TimeAndWeatherHandlerComponent "{5EE3229927D4D2F5}" {
    m_bUsePredefineStartingTimeAndWeather 1
    m_aStartingWeatherAndTime {
     SCR_TimeAndWeatherState "{6B0E05D2D360D4FB}" {
      m_sWeatherPresetName "Cloudy"
-     m_iStartingHour 20
+     m_iStartingHour 10
+     m_iStartingMinutes 5
     }
    }
   }
  }
  coords 11460.469 72.177 9494.794
- m_bShowCutscene 1
  {
-  SCR_FactionManager {
+  SCR_FactionManager "6B14E598127C7789" {
    ID "5ED9088735FF2D8B"
    Factions {
     SCR_Faction "{5CC8DE37E1FF0F7A}" {

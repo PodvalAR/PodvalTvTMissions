@@ -33,7 +33,7 @@ $grp PS_MissionDescription : "{3136BE42592F3B1B}PrefabsEditable/MissionDescripti
   " 2. Найти чемодан с боеголовкой.<hr/>"\
   "<h>Задачи НАПА</h><gap/>"\
   " 1. Недопустить ликвидацию <link=vip:3>командира</link>;"\
-  " 2. Не дать найти чемодан.</br>"
+  " 2. Не дать найти чемодан.</br><hr/>"
   m_aVisibleForFactions {
    "RHS_AFRF"
    "Ses_NAPA"
@@ -168,6 +168,24 @@ PolylineShapeEntity trig : "{BD11B8FAA469D169}Prefabs/PolyZone/PolyZone.et" {
    Position 17.801 -1.419 3.552
   }
  }
+}
+PS_ManualMarker : "{CD85ADE9E0F54679}PrefabsEditable/Markers/EditableMarker.et" {
+ coords 12278.069 38.086 8756.006
+ angles 0 90 0
+ m_sImageSet "{D730F2AC1E2819CF}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/gru.edds"
+ m_sImageSetGlow ""
+ m_MarkerColor 0.502 0 0 1
+ m_sQuadName ""
+ m_fWorldSize 200
+ m_sDescription "ГРУ"
+ m_bUseWorldScale 0
+ m_aVisibleForFactions {
+  "RHS_AFRF"
+  "Ses_NAPA"
+  ""
+ }
+ m_bVisibleForEmptyFaction 1
+ m_bShowForAnyFaction 1
 }
 GenericEntity : "{E6FC6DD69FA3479F}Prefabs/System/DRG_MissionEndTimerPrefab.et" {
  components {
