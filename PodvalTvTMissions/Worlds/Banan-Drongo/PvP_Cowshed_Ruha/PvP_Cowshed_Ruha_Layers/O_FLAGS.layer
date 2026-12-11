@@ -2,7 +2,8 @@ GenericEntity : "{F5EF4223ACA6169C}PrefabsEditable/Auto/Structures/Military/Flag
  components {
   SCR_FlagComponent "{5E3C95A1E1EE9681}" {
    m_aObjectiveNames {
-    "FLAG_AFRF" "FLAG_CDF"
+    "FLAG_AFRF"
+    "FLAG_CDF"
    }
    m_aFlagData {
     PS_FlagData "{6578FD1B731D3130}" {
@@ -16,9 +17,15 @@ GenericEntity : "{F5EF4223ACA6169C}PrefabsEditable/Auto/Structures/Military/Flag
    m_bUseAdvanceGameState 1
    m_sUseNotification 1
   }
+  BaseActionsManagerComponent "{6202D4E6F133BF4A}" {
+   additionalActions {
+    PS_FlagChangeAction "{6202D4E6A53D4B3C}" {
+     Duration 10
+     m_fAnimationFPS 60
+    }
+   }
+  }
  }
- coords 5007.302 61.969 4232.301
- angleX -1.819
- angleY 91.945
- angleZ 0.834
+ coords 5004.214 59.283 4248.054
+ angles 11.487 -165.048 -20.868
 }

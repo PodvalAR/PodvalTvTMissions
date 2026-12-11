@@ -1,0 +1,267 @@
+$grp Vehicle : "{2B15F98903994DA3}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_transport_covered_camo1.et" {
+ Ural4320_transport_covered_camo1 {
+  coords 6357.379 305.128 7776.473
+  angles 1.231 -148.393 -0.293
+  m_sAttachmentGroupName "RF5"
+ }
+ Ural4320_transport_covered_camo2 {
+  coords 6353.132 305.125 7779.095
+  angles 0 -148.376 0
+  m_sAttachmentGroupName "RL4"
+ }
+ Ural4320_transport_covered_camo3 {
+  coords 6348.642 305.125 7781.868
+  angles 0 -148.376 0
+  m_sAttachmentGroupName "RL3"
+ }
+}
+$grp SCR_AIGroup : "{7F40D42C0CE8A499}Prefabs/Groups/OPFOR/RHS_AFRF/Group_RHS_AFRF_Base.et" {
+ HQ {
+  coords 6328.834 305.031 7798.208
+  angles 0 -149.615 0
+  m_aUnitPrefabSlots {
+   "{520444C0CB30B798}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_Officer.et"
+  }
+  m_sCustomNameSet "Командующий операцией ВС РФ"
+ }
+ RF1 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 1
+   }
+  }
+  coords 6280.115 304.585 7803.481
+  angles 0 32.098 0
+  m_aUnitPrefabSlots {
+   "{267F5D5AC550F508}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_SL.et"
+   "{5B67B1A2A0C3C991}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_SR.et"
+   "{B6B0E09CC094BE3E}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_MG_Opt.et"
+   "{482E35738E1BE153}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_MGAB.et"
+   "{D51CC8E06AEEB2E0}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_Rfl1.et"
+   "{B948FC00D62A3DCE}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_Rfl2.et"
+   "{E8E1F21B0A064099}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_Medic.et"
+   "{E6D5BAE5703C9AA7}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/Char_RHS_AFRF_Regular_Crew_Gunner.et"
+   "{C71B7D7DEAD5B6F3}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/Char_RHS_AFRF_Regular_Crew.et"
+  }
+  m_sCustomNameSet "Миротворцы на К17"
+ }
+ RF2 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 1
+    m_iPlatoonCallsign 1
+   }
+  }
+  coords 6307.938 304.848 7785.693
+  angles 0 32.576 0
+  m_aUnitPrefabSlots {
+   "{267F5D5AC550F508}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_SL.et"
+   "{5B67B1A2A0C3C991}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_SR.et"
+   "{935FC5848E5D4947}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_AT.et"
+   "{63BA7477A703B629}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_AAT.et"
+   "{5CD4B0F9DACFAAA5}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_Rfl3.et"
+   "{847CD938A346B4F9}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_Rfl5.et"
+   "{E8E1F21B0A064099}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_Medic.et"
+   "{471AB5C88E76AFA9}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_Sniper.et"
+  }
+  m_sCustomNameSet "Миротворцы на К4386 \"Тайфун-ВДВ\""
+ }
+ RF3 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 1
+    m_iPlatoonCallsign 1
+    m_iSquadCallsign 1
+   }
+  }
+  coords 6319.253 304.837 7778.368
+  angles 0 34.268 0
+  m_aUnitPrefabSlots {
+   "{267F5D5AC550F508}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_SL.et"
+   "{5B67B1A2A0C3C991}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_SR.et"
+   "{935FC5848E5D4947}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_AT.et"
+   "{63BA7477A703B629}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_AAT.et"
+   "{B948FC00D62A3DCE}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_Rfl2.et"
+   "{61E095C1AFA32392}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_Rfl4.et"
+   "{E8E1F21B0A064099}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_Medic.et"
+   "{471AB5C88E76AFA9}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_Sniper.et"
+  }
+  m_sCustomNameSet "Миротворцы на К4386 \"Тайфун-ВДВ\""
+ }
+ RL1 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 1
+    m_iSquadCallsign 1
+   }
+  }
+  coords 6296.889 304.729 7792.693
+  angles 0 32.416 0
+  m_aUnitPrefabSlots {
+   "{267F5D5AC550F508}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_SL.et"
+   "{5B67B1A2A0C3C991}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_SR.et"
+   "{B6B0E09CC094BE3E}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_MG_Opt.et"
+   "{482E35738E1BE153}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_MGAB.et"
+   "{5CD4B0F9DACFAAA5}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_Rfl3.et"
+   "{61E095C1AFA32392}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_Rfl4.et"
+   "{E8E1F21B0A064099}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_Medic.et"
+   "{E6D5BAE5703C9AA7}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/Char_RHS_AFRF_Regular_Crew_Gunner.et"
+   "{C71B7D7DEAD5B6F3}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/Char_RHS_AFRF_Regular_Crew.et"
+  }
+  m_sCustomNameSet "Миротворцы на К17"
+ }
+ RL3 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 1
+    m_iPlatoonCallsign 2
+   }
+  }
+  coords 6342.456 305.079 7789.827
+  angles 0 124.549 0
+  m_aUnitPrefabSlots {
+   "{267F5D5AC550F508}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_SL.et"
+   "{5B67B1A2A0C3C991}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_SR.et"
+   "{935FC5848E5D4947}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_AT.et"
+   "{63BA7477A703B629}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_AAT.et"
+   "{B6B0E09CC094BE3E}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_MG_Opt.et"
+   "{61E095C1AFA32392}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_Rfl4.et"
+   "{847CD938A346B4F9}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_Rfl5.et"
+   "{E8E1F21B0A064099}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_Medic.et"
+   "{471AB5C88E76AFA9}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_Sniper.et"
+  }
+  m_sCustomNameSet "Миротворцы"
+ }
+ RL4 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 1
+    m_iPlatoonCallsign 2
+    m_iSquadCallsign 2
+   }
+  }
+  coords 6341.943 304.893 7769.593
+  angles 0 32.626 0
+  m_aUnitPrefabSlots {
+   "{267F5D5AC550F508}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_SL.et"
+   "{5B67B1A2A0C3C991}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_SR.et"
+   "{935FC5848E5D4947}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_AT.et"
+   "{B6B0E09CC094BE3E}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_MG_Opt.et"
+   "{D51CC8E06AEEB2E0}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_Rfl1.et"
+   "{B948FC00D62A3DCE}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_Rfl2.et"
+   "{E8E1F21B0A064099}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_Medic.et"
+   "{471AB5C88E76AFA9}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_Sniper.et"
+  }
+  m_sCustomNameSet "Миротворцы"
+ }
+ REC {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 2
+   }
+  }
+  coords 4974.44 183.13 3497.588
+  angles 0 -136.63 0
+  m_aUnitPrefabSlots {
+   "{853CBC713FC8FCAC}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/SPN/dim_SPN_RF_SL.et"
+   "{F82450895A5BC035}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/SPN/dim_SPN_RF_SR.et"
+   "{7D95CED669FBC912}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/SPN/dim_SPN_RF_Rfl.et"
+   "{BAA3937463034A5C}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/SPN/dim_SPN_RF_MG.et"
+   "{BAC1CB820F78FF06}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/SPN/dim_SPN_RF_Sniper.et"
+  }
+  m_sCustomNameSet "Разведка"
+ }
+ HQ2 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 2
+    m_iPlatoonCallsign 1
+   }
+  }
+  coords 46.639 190.645 3126.726
+  angles 0 120 0
+  m_aUnitPrefabSlots {
+   "{29DF8A1504AF78AB}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/dim_VDV_Observer.et"
+   "{0A7E4024FE229254}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/dim_VDV_Sniper.et"
+  }
+  m_sCustomNameSet "Снайперская пара"
+ }
+ RF4 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 1
+    m_iPlatoonCallsign 1
+    m_iSquadCallsign 2
+   }
+  }
+  coords 6328.702 304.837 7772.04
+  angles 0 34.268 0
+  m_aUnitPrefabSlots {
+   "{267F5D5AC550F508}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_SL.et"
+   "{5B67B1A2A0C3C991}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_SR.et"
+   "{B6B0E09CC094BE3E}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_MG_Opt.et"
+   "{482E35738E1BE153}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_MGAB.et"
+   "{D51CC8E06AEEB2E0}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_Rfl1.et"
+   "{847CD938A346B4F9}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_Rfl5.et"
+   "{E8E1F21B0A064099}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_Medic.et"
+   "{471AB5C88E76AFA9}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_Sniper.et"
+  }
+  m_sCustomNameSet "Миротворцы на К4386 \"Тайфун-ВДВ\""
+ }
+ RF5 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 1
+    m_iPlatoonCallsign 2
+    m_iSquadCallsign 1
+   }
+  }
+  coords 6357.265 305.094 7768.752
+  angles 0 -55.732 0
+  m_aUnitPrefabSlots {
+   "{267F5D5AC550F508}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_SL.et"
+   "{5B67B1A2A0C3C991}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_SR.et"
+   "{B6B0E09CC094BE3E}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_MG_Opt.et"
+   "{482E35738E1BE153}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_MGAB.et"
+   "{B948FC00D62A3DCE}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_Rfl2.et"
+   "{5CD4B0F9DACFAAA5}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_Rfl3.et"
+   "{E8E1F21B0A064099}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_Medic.et"
+   "{471AB5C88E76AFA9}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/RUS_MC/dim_MC_Sniper.et"
+  }
+  m_sCustomNameSet "Миротворцы"
+ }
+}
+$grp Vehicle : "{A61E5C16E9A2161B}Prefabs/Vehicles/Wheeled/K4386/K4386.et" {
+ K1 {
+  coords 6314.23 305.024 7787.653
+  angles 0 -56.717 0
+  m_sAttachmentGroupName "RF2"
+ }
+ K2 {
+  coords 6324.362 305.024 7781.001
+  angles 0 -56.717 0
+  m_sAttachmentGroupName "RF3"
+ }
+ K3 {
+  coords 6333.622 305.024 7774.922
+  angles 0 -56.717 0
+  m_sAttachmentGroupName "RF4"
+ }
+ K4 {
+  coords 6326.53 305.064 7793.878
+  angles -0.491 -56.723 0.748
+  m_sAttachmentGroupName "HQ"
+ }
+}
+$grp Vehicle : "{E5FE9FFC9ED44048}Prefabs/Vehicles/Wheeled/K17/APC_K17_nopt.et" {
+ APC_K17_nopt1 {
+  coords 6286.303 304.85 7806.112
+  angles -0.233 -55.609 -1.244
+  m_sAttachmentGroupName "RF1"
+ }
+ APC_K17_nopt2 {
+  coords 6302.505 304.961 7795.021
+  angles -0.233 -55.609 -1.244
+  m_sAttachmentGroupName "RL1"
+ }
+}

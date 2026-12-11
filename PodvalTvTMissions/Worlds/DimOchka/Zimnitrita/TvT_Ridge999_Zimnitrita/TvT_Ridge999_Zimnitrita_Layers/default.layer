@@ -1,0 +1,43 @@
+GenericEntity : "{195946E5B8F56100}Prefabs/Compositions/TreeHideout/TreeHideout_0.et" {
+ coords 12516.339 117.073 4264.135
+}
+$grp StaticModelEntity : "{7022F1A36DC9510C}Prefabs/Structures/BuildingParts/Entry/ConcreteStairs_02_SideSquareWide.et" {
+ {
+  coords 12439.44 116.464 4349.73
+  angles 0 30 90
+ }
+ {
+  coords 12441.254 116.464 4352.87
+  angles 0 30 90
+ }
+ {
+  coords 12443.086 116.464 4356.042
+  angles 0 30 90
+ }
+ {
+  coords 12437.629 116.464 4346.592
+  angles 0 30 90
+ }
+ {
+  coords 12435.882 116.464 4343.566
+  angles 0 30 90
+ }
+}
+SCR_DestructibleBuildingEntity : "{9B576CEAEDDCB4EA}Prefabs/Compositions/SignalHillMilitaryBase/SignalHillMilitaryBase.et" {
+ coords 12443.322 116.981 4352.717
+ angles 0 -60 0
+}
+SCR_DestructibleBuildingEntity : "{D0D53143B41A886E}Prefabs/Compositions/CastleRuin/CastleRuin.et" {
+ coords 12282.162 13.35 4384.955
+ angles 0 -90 0
+ {
+  SCR_IndestructibleEnvironmentalEntity {
+   ID "60A69C1121F2C097"
+   coords 20.77 -39.69 38.34
+  }
+  SCR_IndestructibleEnvironmentalEntity {
+   ID "60A69C1121F36FC2"
+   coords 27.159 -40.813 31.886
+  }
+ }
+}

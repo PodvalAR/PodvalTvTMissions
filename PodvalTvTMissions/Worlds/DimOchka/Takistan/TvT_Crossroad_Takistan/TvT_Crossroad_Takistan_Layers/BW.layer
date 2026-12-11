@@ -1,0 +1,131 @@
+$grp SCR_AIGroup : "{09720D3168344D21}Prefabs/Groups/BLUFOR/BW/dim_BW_MotoSquad.et" {
+ bw {
+  components {
+   PS_GroupCallsignAssigner "{6B0EF9649ACB71CC}" {
+    m_iCompanyCallsign 1
+    m_iPlatoonCallsign 1
+   }
+  }
+  coords 868.602 572.224 10547.478
+  angles 0 -165 0
+ }
+ bw2 {
+  components {
+   PS_GroupCallsignAssigner "{6B0EF9649ACB71CC}" {
+    m_iCompanyCallsign 1
+    m_iPlatoonCallsign 1
+    m_iSquadCallsign 1
+   }
+  }
+  coords 853.323 572.491 10550.687
+  angles 0 -173.239 0
+ }
+}
+$grp SCR_AIGroup : "{10627626F923AC02}Prefabs/Groups/BLUFOR/BW/dim_BW_RifleSquad.et" {
+ {
+  components {
+   PS_GroupCallsignAssigner "{6B0EF9649ACB71CC}" {
+    m_iCompanyCallsign 2
+   }
+  }
+  coords 5664.642 100.707 9931.001
+  angles 0 -64.466 0
+  m_aUnitPrefabSlots {
+   "{32E530A6EE5D6123}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_SL.et"
+   "{3522CAF788DBDBE0}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_TL.et"
+   "{0D7A1FA3B296D7D3}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_MG.et"
+   "{87C5A878A550DD6C}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_AT.et"
+   "{1B81959B6E3592C2}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_LAT.et"
+   "{52B8BF982B6EAA1A}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_GL.et"
+   "{97EFE0024F769277}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_Medic.et"
+   "{250EAF6B4D138063}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_Sniper.et"
+  }
+ }
+ {
+  components {
+   PS_GroupCallsignAssigner "{6B0EF9649ACB71CC}" {
+    m_iCompanyCallsign 2
+    m_iSquadCallsign 2
+   }
+  }
+  coords 5941.672 107.029 9857.779
+  angles 0 45.868 0
+  m_aUnitPrefabSlots {
+   "{32E530A6EE5D6123}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_SL.et"
+   "{3522CAF788DBDBE0}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_TL.et"
+   "{0D7A1FA3B296D7D3}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_MG.et"
+   "{87C5A878A550DD6C}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_AT.et"
+   "{1B81959B6E3592C2}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_LAT.et"
+   "{52B8BF982B6EAA1A}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_GL.et"
+   "{97EFE0024F769277}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_Medic.et"
+   "{250EAF6B4D138063}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_Sniper.et"
+  }
+ }
+ {
+  components {
+   PS_GroupCallsignAssigner "{6B0EF9649ACB71CC}" {
+    m_iCompanyCallsign 2
+    m_iSquadCallsign 1
+   }
+  }
+  coords 5734.261 100.795 10043.868
+  angles 0 135.897 0
+  m_aUnitPrefabSlots {
+   "{32E530A6EE5D6123}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_SL.et"
+   "{3522CAF788DBDBE0}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_TL.et"
+   "{0D7A1FA3B296D7D3}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_MG.et"
+   "{87C5A878A550DD6C}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_AT.et"
+   "{1B81959B6E3592C2}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_LAT.et"
+   "{52B8BF982B6EAA1A}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_GL.et"
+   "{97EFE0024F769277}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_Medic.et"
+   "{250EAF6B4D138063}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_Sniper.et"
+  }
+ }
+ bw3 {
+  components {
+   PS_GroupCallsignAssigner "{6B0EF9649ACB71CC}" {
+    m_iCompanyCallsign 1
+   }
+  }
+  coords 881.147 571.437 10542.608
+  angles 0 -158.959 0
+ }
+}
+SCR_AIGroup : "{7FC2054294F94018}Prefabs/Groups/BLUFOR/BW/dim_BW_KS.et" {
+ coords 886.317 571.634 10540.415
+ angles 0 -150 0
+}
+Vehicle BWAR_Boxer_APC_GMW_3FT1 : "{ABB42F09742531A0}Prefabs/Vehicles/Wheeled/Boxer/BWAR_Boxer_APC_GMW_3FT.et" {
+ coords 848.233 572.958 10546.406
+ angles -5.982 92.914 0.545
+ m_sAttachmentGroupName "bw2"
+}
+Vehicle BWAR_Boxer_APC_M2_3FT1 : "{B343C39A7A3C14AF}Prefabs/Vehicles/Wheeled/Boxer/BWAR_Boxer_APC_M2_3FT.et" {
+ coords 864.139 571.741 10542.616
+ angles -2.068 104.999 0.034
+ m_sAttachmentGroupName "bw"
+}
+$grp Vehicle : "{C7280E4991A510A5}Prefabs/Vehicles/Wheeled/M1083/M1083_Construction_Tan_eng.et" {
+ M1083_Construction_Tan_eng1 {
+  coords 5680.245 100.777 9949.309
+  angles -0.738 -59.994 -0.426
+  m_bEnableMoveOnFreeze 1
+ }
+ M1083_Construction_Tan_eng2 {
+  coords 5677.92 100.743 9945.282
+  angles -0.738 -59.994 -0.426
+  m_bEnableMoveOnFreeze 1
+ }
+}
+$grp Vehicle : "{F373992A38F2FEF4}Prefabs/Vehicles/Wheeled/Dingo2/BWAR_Dingo2A3_2B_3FT.et" {
+ BWAR_Dingo2A3_2B_3FT1 {
+  coords 877.113 571.481 10538.158
+  angles 0.714 108.936 0.545
+  m_sAttachmentGroupName "bw3"
+ }
+ BWAR_Dingo2A3_2B_3FT2 {
+  coords 886.907 571.752 10534.798
+  angles 3.054 108.93 -0.153
+  m_sAttachmentGroupName "bw3"
+ }
+}

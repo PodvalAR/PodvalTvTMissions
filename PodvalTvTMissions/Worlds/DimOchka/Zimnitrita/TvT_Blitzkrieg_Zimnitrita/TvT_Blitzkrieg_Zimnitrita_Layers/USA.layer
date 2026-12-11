@@ -1,0 +1,196 @@
+$grp SCR_AIGroup : "{09720D3168344D21}Prefabs/Groups/BLUFOR/BW/dim_BW_MotoSquad.et" {
+ bw1 {
+  components {
+   PS_GroupCallsignAssigner "{6B0EF9649ACB71CC}" {
+    m_iCompanyCallsign 1
+   }
+  }
+  coords 15743.462 138.625 8763.266
+  angles 0 15.648 0
+ }
+ bw2 {
+  components {
+   PS_GroupCallsignAssigner "{6B0EF9649ACB71CC}" {
+    m_iCompanyCallsign 1
+    m_iSquadCallsign 1
+   }
+  }
+  coords 15756.799 138.625 8759.53
+  angles 0 15.648 0
+ }
+ bw3 {
+  components {
+   PS_GroupCallsignAssigner "{6B0EF9649ACB71CC}" {
+    m_iCompanyCallsign 1
+    m_iPlatoonCallsign 1
+   }
+  }
+  coords 15769.938 138.625 8755.851
+  angles 0 15.648 0
+ }
+}
+$grp SCR_AIGroup : "{10627626F923AC02}Prefabs/Groups/BLUFOR/BW/dim_BW_RifleSquad.et" {
+ bw4 {
+  components {
+   PS_GroupCallsignAssigner "{6B0EF9649ACB71CC}" {
+    m_iCompanyCallsign 2
+   }
+  }
+  coords 15803.764 138.625 8746.772
+  angles 0 15.766 0
+ }
+ bw5 {
+  components {
+   PS_GroupCallsignAssigner "{6B0EF9649ACB71CC}" {
+    m_iCompanyCallsign 2
+    m_iSquadCallsign 1
+   }
+  }
+  coords 15826.19 138.625 8740.441
+  angles 0 15.766 0
+ }
+ bw6 {
+  coords 15787.698 138.625 8751.308
+  angles 0 15.766 0
+  m_aUnitPrefabSlots {
+   "{D580D73E36643A4F}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_Officer.et"
+  }
+  m_sCustomNameSet "Kommandant"
+ }
+}
+$grp Vehicle : "{755C2907C1E9929D}Assets/Vehicles/Wheeled/STAR266_Transport_Open.et" {
+ STAR266_Transport_Open1 {
+  coords 15829.575 138.625 8749.044
+  angles 0 -75 0
+  m_sAttachmentGroupName "bw5"
+ }
+ STAR266_Transport_Open2 {
+  coords 11336.509 21.501 6781.44
+  angles 1.353 125.51 0.415
+  m_sAttachmentGroupName "AT_HQ9"
+ }
+}
+Vehicle ROSOMAK1 : "{935CA5B25EEF2E4D}Prefabs/Vehicles/Wheeled/LAV25/ROSOMAK.et" {
+ coords 11315.06 21.408 6803.346
+ angles -0.633 135 0
+ m_sAttachmentGroupName "AT_HQ3"
+}
+Vehicle ROSOMAKtransport2 : "{9EA5E74FBE33D514}Prefabs/Vehicles/Wheeled/LAV25/ROSOMAKtransport.et" {
+ coords 11307.338 21.437 6810.312
+ angles 0 133.019 0
+ m_sAttachmentGroupName "AT_HQ2"
+}
+Vehicle BWAR_Boxer_APC_GMW_3FT1 : "{ABB42F09742531A0}Prefabs/Vehicles/Wheeled/Boxer/BWAR_Boxer_APC_GMW_3FT.et" {
+ coords 15776.56 138.625 8762.982
+ angles 0 -75 0
+ m_sAttachmentGroupName "bw3"
+}
+Vehicle STAR266_command1 : "{B20E5D52EDD49297}Assets/Vehicles/Wheeled/STAR266_command.et" {
+ coords 11324.823 21.381 6794.101
+ angles 0.326 133.259 0.307
+ m_sAttachmentGroupName "AT_HQ"
+}
+$grp Vehicle : "{B343C39A7A3C14AF}Prefabs/Vehicles/Wheeled/Boxer/BWAR_Boxer_APC_M2_3FT.et" {
+ BWAR_Boxer_APC_M2_3FT1 {
+  coords 15763.706 138.625 8766.454
+  angles 0 -75 0
+  m_sAttachmentGroupName "bw2"
+ }
+ BWAR_Boxer_APC_M2_3FT2 {
+  coords 15750.134 138.625 8770.12
+  angles 0 -75 0
+  m_sAttachmentGroupName "bw1"
+ }
+}
+$grp Vehicle : "{F373992A38F2FEF4}Prefabs/Vehicles/Wheeled/Dingo2/BWAR_Dingo2A3_2B_3FT.et" {
+ BWAR_Dingo2A3_2B_3FT2 {
+  coords 15815.432 138.625 8752.694
+  angles 0 -75 0
+  m_sAttachmentGroupName "bw4"
+ }
+ BWAR_Dingo2A3_2B_3FT1 {
+  coords 15805.418 138.625 8755.288
+  angles 0 -75 0
+  m_sAttachmentGroupName "bw4"
+ }
+ BWAR_Dingo2A3_2B_3FT3 {
+  coords 15789.494 138.625 8760.017
+  angles 0 -75 0
+  m_sAttachmentGroupName "bw6"
+ }
+}
+$grp SCR_AIGroup : "{F77D5F8E4E2A70A7}Prefabs/Groups/BLUFOR/RHS_USAF/Group_RHS_USAF_Base.et" {
+ AT_HQ {
+  coords 11320.313 21.377 6790.703
+  angles 0 43.797 0
+  m_aUnitPrefabSlots {
+   "{A01565FBD3DF8C5E}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/LatvianArmy/dim_LAT_Officer.et"
+  }
+  m_sCustomNameSet "Командующий ВС Латвии"
+ }
+ AT_HQ3 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 1
+    m_iPlatoonCallsign 1
+   }
+  }
+  coords 11308.762 21.437 6800.84
+  angles 0 41.179 0
+  m_aUnitPrefabSlots {
+   "{5F44C873761F23B9}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/LatvianArmy/dim_LAT_SL.et"
+   "{588332221099997A}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/LatvianArmy/dim_LAT_TL.et"
+   "{EA6450AD3D129FF6}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/LatvianArmy/dim_LAT_AT.et"
+   "{F8FBFBB006F4471A}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/LatvianArmy/dim_LAT_AAT.et"
+   "{3F19474DB32CE880}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/LatvianArmy/dim_LAT_GL.et"
+   "{DA27C1532D507433}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/LatvianArmy/dim_LAT_Rifleman.et"
+   "{889C3C00A5D0B924}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/LatvianArmy/dim_LAT_Marksman.et"
+   "{3E34020C2E71E6D6}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/LatvianArmy/dim_LAT_CC.et"
+   "{B940326B2D5890BE}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/LatvianArmy/dim_LAT_Crew.et"
+  }
+  m_sCustomNameSet "Zemessardze (ROSOMAK)"
+ }
+ AT_HQ2 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 1
+    m_iPlatoonCallsign 1
+    m_iSquadCallsign 1
+   }
+  }
+  coords 11299.725 21.437 6808.746
+  angles 0 41.179 0
+  m_aUnitPrefabSlots {
+   "{5F44C873761F23B9}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/LatvianArmy/dim_LAT_SL.et"
+   "{588332221099997A}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/LatvianArmy/dim_LAT_TL.et"
+   "{EA6450AD3D129FF6}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/LatvianArmy/dim_LAT_AT.et"
+   "{F8FBFBB006F4471A}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/LatvianArmy/dim_LAT_AAT.et"
+   "{3F19474DB32CE880}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/LatvianArmy/dim_LAT_GL.et"
+   "{3F19474DB32CE880}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/LatvianArmy/dim_LAT_GL.et"
+   "{35A3F8CD5CF521C1}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/LatvianArmy/dim_LAT_LAT.et"
+   "{DA27C1532D507433}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/LatvianArmy/dim_LAT_Rifleman.et"
+   "{889C3C00A5D0B924}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/LatvianArmy/dim_LAT_Marksman.et"
+  }
+  m_sCustomNameSet "Zemessardze (ROSOMAK)"
+ }
+ AT_HQ9 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 1
+   }
+  }
+  coords 11340.74 21.573 6784.228
+  angles 0 -142.345 0
+  m_aUnitPrefabSlots {
+   "{5F44C873761F23B9}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/LatvianArmy/dim_LAT_SL.et"
+   "{588332221099997A}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/LatvianArmy/dim_LAT_TL.et"
+   "{EA6450AD3D129FF6}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/LatvianArmy/dim_LAT_AT.et"
+   "{F8FBFBB006F4471A}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/LatvianArmy/dim_LAT_AAT.et"
+   "{3F19474DB32CE880}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/LatvianArmy/dim_LAT_GL.et"
+   "{DA27C1532D507433}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/LatvianArmy/dim_LAT_Rifleman.et"
+   "{35A3F8CD5CF521C1}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/LatvianArmy/dim_LAT_LAT.et"
+   "{889C3C00A5D0B924}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/LatvianArmy/dim_LAT_Marksman.et"
+  }
+  m_sCustomNameSet "Zemessardze"
+ }
+}

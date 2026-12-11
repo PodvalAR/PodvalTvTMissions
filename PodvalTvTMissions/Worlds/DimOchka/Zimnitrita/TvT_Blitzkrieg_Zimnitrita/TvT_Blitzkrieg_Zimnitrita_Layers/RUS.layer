@@ -1,0 +1,238 @@
+$grp Vehicle : "{01F65EFB8D767A91}Prefabs/Vehicles/Wheeled/UAZ452/UAZ452_cargo.et" {
+ UAZ452_cargo1 {
+  coords 14369.434 53.001 3941.607
+  angles 1.326 59.97 -1.283
+  m_sAttachmentGroupName "RL3"
+  m_bEnableMoveOnFreeze 1
+ }
+ UAZ452_cargo2 {
+  coords 14359.121 52.653 3938.046
+  angles 2.019 64.488 -0.963
+  m_sAttachmentGroupName "RL4"
+  m_bEnableMoveOnFreeze 1
+ }
+}
+Vehicle SP01_UAZ469_USSR1 : "{208FEE0BF258449B}Prefabs/Scenarios/SP01/SP01_UAZ469_USSR.et" {
+ coords 15239.788 57.969 2815.158
+ angles 0 -90 0
+ m_sAttachmentGroupName "RL2"
+}
+Vehicle BTR70B_AFRF1 : "{3C52F7B9BFB9BFEE}Prefabs/Vehicles/Wheeled/BTR70/BTR70B_AFRF.et" {
+ coords 15657.159 64.531 1261.032
+ angles 0 -34.253 0
+ m_sAttachmentGroupName "HQ2"
+}
+$grp Vehicle : "{6E9142CD2471741C}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_engineer.et" {
+ Ural4320_engineer1 {
+  coords 14346.961 52.202 3930.687
+  angles 2.49 68.068 -1.002
+  m_bEnableMoveOnFreeze 1
+ }
+ Ural4320_engineer2 {
+  coords 14344.486 52.082 3936.845
+  angles 2.075 68.074 -0.835
+  m_bEnableMoveOnFreeze 1
+ }
+}
+Vehicle GAZ_TIGR_v2_Unarmed_Green1 : "{6F4D5B56F4905A62}Prefabs/Vehicles/Wheeled/TIGR/Unarmed/GAZ_TIGR_v2_Unarmed_Green.et" {
+ coords 15664.482 64.531 1251.68
+ angles 0 -30 0
+ m_sAttachmentGroupName "REC2"
+}
+$grp SCR_AIGroup : "{7F40D42C0CE8A499}Prefabs/Groups/OPFOR/RHS_AFRF/Group_RHS_AFRF_Base.et" {
+ HQ {
+  coords 14337.059 51.877 4020.409
+  angles 0 66.476 0
+  m_aUnitPrefabSlots {
+   "{7551E181CE4C6845}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/dim_VDV_Officer.et"
+  }
+  m_sCustomNameSet "Командующий операцией ВС РФ"
+ }
+ RF2 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 1
+   }
+  }
+  coords 14363.954 52.773 3922.071
+  angles 0 -19.223 0
+  m_aUnitPrefabSlots {
+   "{0D176DE17DEA15F2}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_SL.et"
+   "{700F81191879296B}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_SR.et"
+   "{B837F53F36E7A9BD}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_AT.et"
+   "{9287D086DA9BC5FC}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_AAT.et"
+   "{AD8A207768A10E5A}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_MG_Opt.et"
+   "{40A48243C1CF058E}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Rfl2.et"
+   "{980CEB82B8461BD2}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Rfl4.et"
+   "{52B1F2B87C2D3467}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Medic.et"
+   "{5C20752326431FCD}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Sniper.et"
+  }
+  m_sCustomNameSet "Отделение ВДВ"
+ }
+ RF3 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 1
+    m_iSquadCallsign 1
+   }
+  }
+  coords 14351.141 52.483 3917.549
+  angles 0 -20.722 0
+  m_aUnitPrefabSlots {
+   "{0D176DE17DEA15F2}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_SL.et"
+   "{700F81191879296B}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_SR.et"
+   "{B837F53F36E7A9BD}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_AT.et"
+   "{9287D086DA9BC5FC}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_AAT.et"
+   "{AD8A207768A10E5A}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_MG_Opt.et"
+   "{A538CEBACD2A92E5}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Rfl3.et"
+   "{7D90A77BB4A38CB9}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Rfl5.et"
+   "{52B1F2B87C2D3467}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Medic.et"
+   "{5C20752326431FCD}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Sniper.et"
+  }
+  m_sCustomNameSet "Отделение ВДВ"
+ }
+ RL3 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 1
+    m_iPlatoonCallsign 1
+    m_iSquadCallsign 1
+   }
+  }
+  coords 14369.813 52.898 3948.792
+  angles 0 157.945 0
+  m_aUnitPrefabSlots {
+   "{0D176DE17DEA15F2}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_SL.et"
+   "{700F81191879296B}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_SR.et"
+   "{B837F53F36E7A9BD}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_AT.et"
+   "{9287D086DA9BC5FC}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_AAT.et"
+   "{AD8A207768A10E5A}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_MG_Opt.et"
+   "{40A48243C1CF058E}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Rfl2.et"
+   "{7D90A77BB4A38CB9}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Rfl5.et"
+   "{52B1F2B87C2D3467}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Medic.et"
+   "{5C20752326431FCD}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Sniper.et"
+  }
+  m_sCustomNameSet "Отделение ВДВ с 9К135 \"Корнет\""
+ }
+ RL4 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 1
+    m_iPlatoonCallsign 1
+   }
+  }
+  coords 14358.521 52.63 3944.137
+  angles 0 157.945 0
+  m_aUnitPrefabSlots {
+   "{0D176DE17DEA15F2}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_SL.et"
+   "{700F81191879296B}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_SR.et"
+   "{B837F53F36E7A9BD}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_AT.et"
+   "{9287D086DA9BC5FC}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_AAT.et"
+   "{AD8A207768A10E5A}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_MG_Opt.et"
+   "{2CF0B6A37D0B8AA0}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Rfl1.et"
+   "{980CEB82B8461BD2}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Rfl4.et"
+   "{52B1F2B87C2D3467}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Medic.et"
+   "{5C20752326431FCD}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Sniper.et"
+  }
+  m_sCustomNameSet "Отделение ВДВ с 9К135 \"Корнет\""
+ }
+ REC {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 3
+   }
+  }
+  coords 12427.946 115.219 4332.729
+  angles 0 -4.346 0
+  m_aUnitPrefabSlots {
+   "{853CBC713FC8FCAC}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/SPN/dim_SPN_RF_SL.et"
+   "{F82450895A5BC035}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/SPN/dim_SPN_RF_SR.et"
+   "{BAA3937463034A5C}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/SPN/dim_SPN_RF_MG.et"
+   "{7D95CED669FBC912}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/SPN/dim_SPN_RF_Rfl.et"
+   "{BAC1CB820F78FF06}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/SPN/dim_SPN_RF_Sniper.et"
+  }
+  m_sCustomNameSet "Разведка"
+ }
+ RL2 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 2
+   }
+  }
+  coords 15258.163 57.843 2805.239
+  angles 0 -7.055 0
+  m_aUnitPrefabSlots {
+   "{0D176DE17DEA15F2}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_SL.et"
+   "{700F81191879296B}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_SR.et"
+   "{40A48243C1CF058E}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Rfl2.et"
+   "{A538CEBACD2A92E5}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Rfl3.et"
+   "{980CEB82B8461BD2}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Rfl4.et"
+  }
+  m_sCustomNameSet "Отделение ВДВ с 2Б9 \"Василек\""
+ }
+ REC2 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 3
+    m_iSquadCallsign 1
+   }
+  }
+  coords 15668.944 64.531 1253.314
+  angles 0 -122.563 0
+  m_aUnitPrefabSlots {
+   "{853CBC713FC8FCAC}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/SPN/dim_SPN_RF_SL.et"
+   "{7D95CED669FBC912}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/SPN/dim_SPN_RF_Rfl.et"
+   "{BAC1CB820F78FF06}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/SPN/dim_SPN_RF_Sniper.et"
+  }
+  m_sCustomNameSet "Разведка"
+ }
+ HQ2 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 3
+    m_iPlatoonCallsign 1
+   }
+  }
+  coords 15662.815 64.531 1263.346
+  angles 0 -130.34 0
+  m_aUnitPrefabSlots {
+   "{F8F5DF9F36B961A6}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/Char_RHS_AFRF_Regular_CC.et"
+   "{C71B7D7DEAD5B6F3}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/Char_RHS_AFRF_Regular_Crew.et"
+  }
+  m_sCustomNameSet "Экипаж БТР-70"
+ }
+}
+$grp Vehicle : "{D9B91FAB817A6033}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_transport_covered.et" {
+ Ural4320_transport_covered1 {
+  components {
+   SCR_UniversalInventoryStorageComponent "{5916C58171230A92}" {
+    MultiSlots {
+     MultiSlotConfiguration "{5A60D38EDB3709A9}" {
+      SlotTemplate InventoryStorageSlot Bandages {
+       Prefab "{DD96BA1FF0C2E5CD}Prefabs/Items/Equipment/BallisticTable/TF_BallisticTable_USSR_2B9.et"
+      }
+     }
+    }
+   }
+  }
+  coords 15268.045 57.844 2817.615
+  angles 0.444 -97 -0.055
+  m_sAttachmentGroupName "RL2"
+ }
+ Ural4320_transport_covered2 {
+  components {
+   SCR_UniversalInventoryStorageComponent "{5916C58171230A92}" {
+    MultiSlots {
+     MultiSlotConfiguration "{5A60D38EDB3709A9}" {
+      SlotTemplate InventoryStorageSlot Bandages {
+       Prefab "{DD96BA1FF0C2E5CD}Prefabs/Items/Equipment/BallisticTable/TF_BallisticTable_USSR_2B9.et"
+      }
+     }
+    }
+   }
+  }
+  coords 15251.119 57.913 2815.495
+  angles 0.444 -97 -0.055
+  m_sAttachmentGroupName "RL2"
+ }
+}

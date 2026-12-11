@@ -1,0 +1,56 @@
+SCR_ChimeraCharacter : "{EF3570060297626D}Prefabs/Characters/Factions/INDFOR/RHS_ION/Elite_ION/dim_ION_Elite_Rifleman_4.et" {
+ ID "520EC961A090B1EE"
+ components {
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Hat {
+     Prefab "{7E14D74B4DC987D0}Prefabs/Characters/HeadGear/Helmet_TBH3A/variants/ION/dim_Helmet_TBH3A_2.et"
+    }
+    LoadoutSlotInfo Jacket {
+     Prefab "{D3FAD38F88458238}Prefabs/Characters/Uniforms/Shirt_TShirt_v1/Shirt_TShirt_v1_Greyd.et"
+    }
+    LoadoutSlotInfo ArmoredVest {
+     Prefab "{72A06DD7507A135D}Prefabs/Characters/Vests/SpecOps_Vest/SpecOps_Vest_noFlag.et"
+    }
+    LoadoutSlotInfo Pants {
+     Prefab "{E2407EADE71EAE47}Prefabs/Characters/Uniforms/Pants_CP_G3/BLACK_color/CP_G3_Pants_no_kpads_BLK.et"
+    }
+    LoadoutSlotInfo Boots {
+     Prefab "{AB116B8D9F8E374F}Prefabs/Characters/Footwear/Solomon_midtops.et"
+    }
+    LoadoutSlotInfo Vest {
+     Offset 0 0.02 0.01
+     Prefab "{4692B9D339A6F3F0}Worlds/DimOchka/Zimnitrita/TvT_GrandTheft_Zimnitrita/lbt_ion_scar.et"
+    }
+    LoadoutSlotInfo Extra6 {
+     Enabled 1
+     Prefab "{9DF85654DBD4683C}Prefabs/Characters/Belts/Delta_Belt_04.et"
+    }
+    LoadoutSlotInfo FaceSlot {
+     Prefab "{F3AF4290149DC47E}Prefabs/Characters/Coms/Delta_PTT_02.et"
+    }
+   }
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{689B2D43EA87EF4F}" {
+     TargetStorage "Pants/CP_G3_Pants_no_kpads_BLK.et"
+    }
+    ItemsInitConfigurationItem "{689B2D43EAE0FA83}" {
+     TargetStorage "Pants/CP_G3_Pants_no_kpads_BLK.et"
+     PrefabsToSpawn {
+      "{922F95F91943F69A}Prefabs/Items/Equipment/Maps/Map_Paper_01/PaperMap_01_folded_US.et" "{61D4F80E49BF9B12}Prefabs/Items/Equipment/Compass/Compass_SY183.et" "{C9DBAD43CEFA9EB2}Prefabs/Weapons/Magazines/FN_SCAR_H/Magazine_762x51_SCAR_H_20rnd_m61.et" "{42232FFE6E7AC415}Prefabs/Items/Core/Wirecutters/wirecutters.et"
+     }
+    }
+    ItemsInitConfigurationItem "{689E6D83F89602AF}" {
+     TargetStorage "Jacket/Shirt_TShirt_v1_Greyd.et"
+     PrefabsToSpawn + {
+      "{C9DBAD43CEFA9EB2}Prefabs/Weapons/Magazines/FN_SCAR_H/Magazine_762x51_SCAR_H_20rnd_m61.et" "{C9DBAD43CEFA9EB2}Prefabs/Weapons/Magazines/FN_SCAR_H/Magazine_762x51_SCAR_H_20rnd_m61.et" "{C9DBAD43CEFA9EB2}Prefabs/Weapons/Magazines/FN_SCAR_H/Magazine_762x51_SCAR_H_20rnd_m61.et"
+     }
+    }
+   }
+  }
+ }
+ coords 14720.224 50.907 12214.759
+ angles 0 120 0
+}

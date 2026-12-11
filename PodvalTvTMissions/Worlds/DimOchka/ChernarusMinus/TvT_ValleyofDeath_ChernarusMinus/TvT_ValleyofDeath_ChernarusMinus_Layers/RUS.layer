@@ -1,0 +1,269 @@
+$grp Vehicle : "{3C52F7B9BFB9BFEE}Prefabs/Vehicles/Wheeled/BTR70/BTR70B_AFRF.et" {
+ BTR70B_AFRF1 {
+  coords 5340.247 334.033 8624.955
+  angles 0 -138.098 0
+  m_sAttachmentGroupName "RF1"
+  {
+   GameEnvironmentProbeEntity {
+    ID "654E652E0CEAC5BD"
+    coords 0 -0.002 1.152
+   }
+  }
+ }
+ BTR70B_AFRF2 {
+  coords 5348.943 334.06 8634.646
+  angles 0 -138.098 0
+  m_sAttachmentGroupName "RL1"
+  {
+   GameEnvironmentProbeEntity {
+    ID "654E652E0CEAC5BD"
+    coords -0.004 0.003 1.155
+   }
+  }
+ }
+}
+$grp Vehicle : "{6F4D5B56F4905A62}Prefabs/Vehicles/Wheeled/TIGR/Unarmed/GAZ_TIGR_v2_Unarmed_Green.et" {
+ GAZ_TIGR_v2_Unarmed_Green1 {
+  coords 5357.84 333.912 8644.814
+  angles 0 -141.515 0
+  m_sAttachmentGroupName "RF2"
+  {
+   GameEnvironmentProbeEntity {
+    ID "692D08E4BD6332B3"
+    coords 0 -0.005 -0.273
+   }
+  }
+ }
+ GAZ_TIGR_v2_Unarmed_Green2 {
+  coords 5362.056 333.506 8666.443
+  angles -1.949 127.107 -4.828
+  m_sAttachmentGroupName "RF3"
+  {
+   GameEnvironmentProbeEntity {
+    ID "692D08E4BD6332B3"
+    coords 0.002 0.009 -0.276
+   }
+  }
+ }
+ GAZ_TIGR_v2_Unarmed_Green3 {
+  coords 5363.901 333.568 8653.211
+  angles 0 -158.058 0
+  m_sAttachmentGroupName "RL4"
+  {
+   GameEnvironmentProbeEntity {
+    ID "692D08E4BD6332B3"
+    coords -0.002 -0.008 -0.271
+   }
+  }
+ }
+}
+$grp Vehicle : "{7B4BBFD80FB91FF0}Prefabs/Vehicles/Wheeled/TIGR/KORD/GAZ_TIGR_v2_KORD_SPP_Green.et" {
+ GAZ_TIGR_v2_KORD_SPP_Green1 {
+  coords 5349.596 334.05 8676.374
+  angles -1.873 135.756 -1.922
+  m_sAttachmentGroupName "RL3"
+  {
+   GameEnvironmentProbeEntity {
+    ID "692D08E4BD6332B3"
+    coords 0 0.009 -0.275
+   }
+  }
+ }
+ GAZ_TIGR_v2_KORD_SPP_Green2 {
+  coords 5335.205 333.969 8615.749
+  angles 0 -149.307 0
+  m_sAttachmentGroupName "HQ"
+  {
+   GameEnvironmentProbeEntity {
+    ID "692D08E4BD6332B3"
+    coords 0 0.006 -0.272
+   }
+  }
+ }
+}
+$grp SCR_AIGroup : "{7F40D42C0CE8A499}Prefabs/Groups/OPFOR/RHS_AFRF/Group_RHS_AFRF_Base.et" {
+ HQ {
+  coords 5338.091 335.754 8612.323
+  angles 0 -52.87 0
+  m_aUnitPrefabSlots {
+   "{2A60EF256F21BB03}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/RUS/dim_RUS_Officer.et"
+   "{BFCBC6DCE292AD87}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/RUS/dim_RUS_Rfl5.et"
+   "{A0CE71EC898632A3}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/RUS/dim_RUS_Medic.et"
+   "{20FA8CD4F8ED6D38}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/RUS/dim_RUS_Sniper.et"
+  }
+  m_sCustomNameSet "Командующий операцией ВС РФ"
+ }
+ RF1 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 2
+   }
+  }
+  coords 5342.895 335.824 8617.726
+  angles 0 -46.509 0
+  m_aUnitPrefabSlots {
+   "{9C6C72D0F157939A}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/RUS/dim_RUS_SL.et"
+   "{E1749E2894C4AF03}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/RUS/dim_RUS_SR.et"
+   "{D150D980B60F7CAF}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/RUS/dim_RUS_MG_Opt.et"
+   "{73992A97CFCFF82D}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/RUS/dim_RUS_MGAB.et"
+   "{EEABD7042B3AAB9E}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/RUS/dim_RUS_Rfl1.et"
+   "{BFCBC6DCE292AD87}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/RUS/dim_RUS_Rfl5.et"
+   "{A0CE71EC898632A3}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/RUS/dim_RUS_Medic.et"
+   "{E6D5BAE5703C9AA7}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/Char_RHS_AFRF_Regular_Crew_Gunner.et"
+   "{C71B7D7DEAD5B6F3}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/Char_RHS_AFRF_Regular_Crew.et"
+  }
+  m_sCustomNameSet "Отделение ВДВ на БТР"
+ }
+ RF2 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 2
+    m_iPlatoonCallsign 1
+   }
+  }
+  coords 5354.846 335.77 8648.92
+  angles 0 130.611 0
+  m_aUnitPrefabSlots {
+   "{9C6C72D0F157939A}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/RUS/dim_RUS_SL.et"
+   "{E1749E2894C4AF03}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/RUS/dim_RUS_SR.et"
+   "{D150D980B60F7CAF}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/RUS/dim_RUS_MG_Opt.et"
+   "{73992A97CFCFF82D}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/RUS/dim_RUS_MGAB.et"
+   "{EEABD7042B3AAB9E}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/RUS/dim_RUS_Rfl1.et"
+   "{A0CE71EC898632A3}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/RUS/dim_RUS_Medic.et"
+   "{20FA8CD4F8ED6D38}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/RUS/dim_RUS_Sniper.et"
+  }
+  m_sCustomNameSet "Отделение ВДВ"
+ }
+ RF3 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 2
+    m_iPlatoonCallsign 1
+    m_iSquadCallsign 2
+   }
+  }
+  coords 5356.213 335.661 8664.999
+  angles 0 42.148 0
+  m_aUnitPrefabSlots {
+   "{9C6C72D0F157939A}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/RUS/dim_RUS_SL.et"
+   "{E1749E2894C4AF03}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/RUS/dim_RUS_SR.et"
+   "{294CEA0EBA5A2FD5}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/RUS/dim_RUS_AT.et"
+   "{3BAF9DDE23246A4D}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/RUS/dim_RUS_AAT.et"
+   "{EEABD7042B3AAB9E}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/RUS/dim_RUS_Rfl1.et"
+   "{A0CE71EC898632A3}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/RUS/dim_RUS_Medic.et"
+   "{20FA8CD4F8ED6D38}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/RUS/dim_RUS_Sniper.et"
+  }
+  m_sCustomNameSet "Отделение ВДВ"
+ }
+ RL1 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 2
+    m_iSquadCallsign 1
+   }
+  }
+  coords 5351.391 335.855 8626.746
+  angles 0 -50.537 0
+  m_aUnitPrefabSlots {
+   "{9C6C72D0F157939A}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/RUS/dim_RUS_SL.et"
+   "{E1749E2894C4AF03}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/RUS/dim_RUS_SR.et"
+   "{D150D980B60F7CAF}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/RUS/dim_RUS_MG_Opt.et"
+   "{73992A97CFCFF82D}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/RUS/dim_RUS_MGAB.et"
+   "{6763AF1D9B1BB3DB}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/RUS/dim_RUS_Rfl3.et"
+   "{5A578A25EE773AEC}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/RUS/dim_RUS_Rfl4.et"
+   "{A0CE71EC898632A3}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/RUS/dim_RUS_Medic.et"
+   "{E6D5BAE5703C9AA7}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/Char_RHS_AFRF_Regular_Crew_Gunner.et"
+   "{C71B7D7DEAD5B6F3}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/Char_RHS_AFRF_Regular_Crew.et"
+  }
+  m_sCustomNameSet "Отделение ВДВ на БТР"
+ }
+ RL3 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 2
+    m_iPlatoonCallsign 1
+    m_iSquadCallsign 3
+   }
+  }
+  coords 5344.642 335.982 8673.262
+  angles 0 39.784 0
+  m_aUnitPrefabSlots {
+   "{9C6C72D0F157939A}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/RUS/dim_RUS_SL.et"
+   "{E1749E2894C4AF03}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/RUS/dim_RUS_SR.et"
+   "{294CEA0EBA5A2FD5}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/RUS/dim_RUS_AT.et"
+   "{3BAF9DDE23246A4D}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/RUS/dim_RUS_AAT.et"
+   "{82FFE3E497FE24B0}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/RUS/dim_RUS_Rfl2.et"
+   "{A0CE71EC898632A3}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/RUS/dim_RUS_Medic.et"
+   "{20FA8CD4F8ED6D38}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/RUS/dim_RUS_Sniper.et"
+  }
+  m_sCustomNameSet "Отделение ВДВ"
+ }
+ RL4 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 2
+    m_iPlatoonCallsign 1
+    m_iSquadCallsign 1
+   }
+  }
+  coords 5363.939 335.622 8647.184
+  angles 0 -51.362 0
+  m_aUnitPrefabSlots {
+   "{9C6C72D0F157939A}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/RUS/dim_RUS_SL.et"
+   "{E1749E2894C4AF03}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/RUS/dim_RUS_SR.et"
+   "{D150D980B60F7CAF}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/RUS/dim_RUS_MG_Opt.et"
+   "{73992A97CFCFF82D}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/RUS/dim_RUS_MGAB.et"
+   "{82FFE3E497FE24B0}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/RUS/dim_RUS_Rfl2.et"
+   "{A0CE71EC898632A3}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/RUS/dim_RUS_Medic.et"
+   "{20FA8CD4F8ED6D38}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/RUS/dim_RUS_Sniper.et"
+  }
+  m_sCustomNameSet "Отделение ВДВ"
+ }
+ REC {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 1
+   }
+  }
+  coords 11628.923 2409.958 10372.356
+  angles 0 31.426 0
+  m_aUnitPrefabSlots {
+   "{ADF9F45B901DF828}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/SPN/dim_AFRF_HALO_SL.et"
+   "{CDA47B65552E3311}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/SPN/dim_AFRF_HALO_GL.et"
+   "{9266DB5ECCD64ED8}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/SPN/dim_AFRF_HALO_MG.et"
+   "{E6C1D90C81B99F72}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/SPN/dim_AFRF_HALO_Rfl.et"
+   "{5AFBA987D4972A5C}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/SPN/dim_AFRF_HALO_Rfl2.et"
+   "{BF67E57ED872BD37}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/SPN/dim_AFRF_HALO_Rfl3.et"
+   "{A654DF1A8443C089}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/SPN/dim_AFRF_HALO_GL2.et"
+   "{31D0C222EE5F74BE}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/SPN/dim_AFRF_HALO_Sapper.et"
+   "{7C20410FFBB2D710}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/SPN/dim_AFRF_HALO_Medic.et"
+   "{4E8D71D3A166BB5E}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/SPN/dim_AFRF_HALO_SVD.et"
+  }
+  m_bSnapToTerrain 0
+  m_sCustomNameSet "Спецназ ГРУ"
+ }
+ REC2 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 1
+    m_iSquadCallsign 1
+   }
+  }
+  coords 13437.262 2409.958 10726.21
+  angles 0 31.426 0
+  m_aUnitPrefabSlots {
+   "{ADF9F45B901DF828}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/SPN/dim_AFRF_HALO_SL.et"
+   "{CDA47B65552E3311}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/SPN/dim_AFRF_HALO_GL.et"
+   "{9266DB5ECCD64ED8}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/SPN/dim_AFRF_HALO_MG.et"
+   "{E6C1D90C81B99F72}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/SPN/dim_AFRF_HALO_Rfl.et"
+   "{5AFBA987D4972A5C}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/SPN/dim_AFRF_HALO_Rfl2.et"
+   "{BF67E57ED872BD37}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/SPN/dim_AFRF_HALO_Rfl3.et"
+   "{A654DF1A8443C089}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/SPN/dim_AFRF_HALO_GL2.et"
+   "{31D0C222EE5F74BE}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/SPN/dim_AFRF_HALO_Sapper.et"
+   "{7C20410FFBB2D710}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/SPN/dim_AFRF_HALO_Medic.et"
+   "{4E8D71D3A166BB5E}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/SPN/dim_AFRF_HALO_SVD.et"
+  }
+  m_bSnapToTerrain 0
+  m_sCustomNameSet "Спецназ ГРУ"
+ }
+}
