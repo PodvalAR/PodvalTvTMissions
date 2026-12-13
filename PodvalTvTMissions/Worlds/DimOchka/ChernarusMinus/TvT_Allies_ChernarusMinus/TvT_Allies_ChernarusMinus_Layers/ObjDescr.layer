@@ -1,0 +1,80 @@
+$grp PS_MissionDescription : "{3136BE42592F3B1B}PrefabsEditable/MissionDescription/EditableMissionDescription.et" {
+ {
+  coords 6876.31 5.565 6301.583
+  m_sTitle "Правила и доп. информация"
+  m_sTextData "<h>ПРАВИЛА</h><hr/>"\
+  "1. ВС РФ запрещено вывозить за пределы города строительные грузовики;"\
+  "2. ВС РФ запрещено строить командный пункт, ПТУРы, минометы;"\
+  "3. 2С43 после старта игры должны <link=C:1>ехать в красную зону</link>. Дальше им запрещено пересекать красную линию;"\
+  "4. НАТО для победы надо захватить два флага.<hr/>"\
+  "<color=#9aa3b2><b>Дополнительно:</b> ВС РФ достаточно удержать 1 флаг.</color><hr/>"
+  m_aVisibleForFactions {
+   "RHS_AFRF"
+   "FR"
+   "BWAR"
+   ""
+  }
+  m_bEmptyFactionVisibility 1
+ }
+ {
+  coords 6876.31 5.565 6301.583
+  m_sTitle "Обстановка и задачи"
+  m_sDescriptionLayout "{B6DE04F7CF7A95DA}UI/MissionDescription/DescriptionEditableScrollable.layout"
+  m_sTextData "<h>Сюжет</h><hr/>"\
+  "<color=#00bc63><b>Чернорусь, 2023 г.</b></color><gap/>"\
+  "После серии нападений неизвестных сил со стороны Черноруси на российские пограничные объекты и гибели российских граждан Москва объявляет о начале военной операции на территории Черноруси, обвиняя местное правительство в поддержке вооружённых группировок. ВС РФ стремительно продвигаются вглубь страны, занимая ключевые населённые пункты и транспортные узлы."\
+  ""\
+  "Пока основные силы Чернорусских сил обороны (ЧСО) скованы боями на других направлениях, подразделения Бундесвера и французской армии готовят совместную контратаку. Их цель - выбить российские войска <link=D:2>из Старого Собора</link>, превращённого в укреплённый опорный пункт, и вернуть контроль над прилегающим районом.<hr/>"\
+  "<h>Задачи РФ</h><gap/>"\
+  " 1. Удержать город (не дать поменять оба флага).<hr/>"\
+  "<h>Задачи НАТО</h><gap/>"\
+  " 1. Захватить <link=B:3>восточную часть</link> города;"\
+  " 2. Захватить <link=A:3>западную часть </link>города.</br><hr/>"
+  m_aVisibleForFactions {
+   "RHS_AFRF"
+   "FR"
+   "BWAR"
+   ""
+  }
+  m_bEmptyFactionVisibility 1
+ }
+}
+$grp PS_Objective : "{A4F0B4846EF850C4}Prefabs/Objective/Objective.et" {
+ USAF_WIN {
+  coords 6927.594 8.248 6204.361
+  m_sTitle "Западная часть города захвачена"
+  m_iScore 50
+  m_sFactionKey "BWAR"
+ }
+ USAF_WIN2 {
+  coords 6927.594 8.248 6204.361
+  m_sTitle "Восточная часть города захвачена"
+  m_iScore 50
+  m_sFactionKey "BWAR"
+ }
+ AFRF_WIN {
+  coords 6927.594 8.248 6204.361
+  m_sTitle "Старый собор удержан"
+  m_sFactionKey "RHS_AFRF"
+ }
+ USAF_WIN3 {
+  coords 6927.594 8.248 6204.361
+  m_sTitle "Западная часть города захвачена"
+  m_iScore 50
+  m_sFactionKey "FR"
+ }
+ USAF_WIN4 {
+  coords 6927.594 8.248 6204.361
+  m_sTitle "Восточная часть города захвачена"
+  m_iScore 50
+  m_sFactionKey "FR"
+ }
+}
+GenericEntity : "{E6FC6DD69FA3479F}Prefabs/System/DRG_MissionEndTimerPrefab.et" {
+ components {
+  DRG_MissionEndTimerComponent "{651B0839B21B3BBF}" {
+   m_iMissionTime 3000
+  }
+ }
+ coords 5547.709 15.194 4020.56
+}

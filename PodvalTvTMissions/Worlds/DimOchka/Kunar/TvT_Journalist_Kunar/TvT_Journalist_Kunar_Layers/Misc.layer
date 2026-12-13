@@ -213,6 +213,15 @@ GenericEntity : "{BB2868026755FF03}Worlds/DimOchka/EveronWinter/TvT_SpyGame_Eden
    ID "6AD6CDB635E63D21"
   }
   SCR_ChimeraCharacter victim : "{13DB84E97627A536}Worlds/DimOchka/Kunar/TvT_Journalist_Kunar/journalist.et" {
+   components {
+    ActionsManagerComponent "{520EA1D2F659CE02}" {
+     additionalActions {
+      TvT_InterrogationRescueAction "{660CD133E7321DD6}" {
+       Duration 15
+      }
+     }
+    }
+   }
   }
  }
 }

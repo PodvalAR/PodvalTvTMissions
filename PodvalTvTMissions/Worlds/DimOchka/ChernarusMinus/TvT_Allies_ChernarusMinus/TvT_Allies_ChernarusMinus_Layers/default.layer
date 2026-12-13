@@ -1,0 +1,36 @@
+SCR_AIWorld : "{E0A05C76552E7F58}Prefabs/AI/SCR_AIWorld.et" {
+ coords 11476.386 70.288 9537.874
+}
+PerceptionManager PerceptionManager1 : "{028DAEAD63E056BE}Prefabs/World/Game/PerceptionManager.et" {
+ coords 11375.563 83.456 9511.267
+}
+PS_GameModeCoop PS_GameMode_Lobby1 : "{9C2001FE7A2F2281}Prefabs/MP/Modes/PS_GameMode_Lobby.et" {
+ components {
+  SCR_TimeAndWeatherHandlerComponent "{5EE3229927D4D2F5}" {
+   m_bUsePredefineStartingTimeAndWeather 1
+   m_aStartingWeatherAndTime {
+    SCR_TimeAndWeatherState "{6B0E05D2D360D4FB}" {
+     m_sWeatherPresetName "Clear"
+     m_iStartingHour 12
+     m_iStartingMinutes 26
+    }
+   }
+  }
+ }
+ coords 11460.469 72.177 9494.794
+}
+GenericEntity : "{CFB984D8D7133C57}Prefabs/Alliance/PS_AllianceManager.et" {
+ components {
+  PS_AllianceManagerComponent "{6B10A11A00000002}" {
+   m_aAlliances {
+    PS_AllianceGroup "{6AFD624046062A0E}" {
+     m_aFactionKeys {
+      "BWAR"
+      "FR"
+     }
+    }
+   }
+  }
+ }
+ coords 11315.459 192.292 13243.619
+}
