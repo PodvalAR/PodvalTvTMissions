@@ -1,0 +1,64 @@
+$grp PS_MissionDescription : "{3136BE42592F3B1B}PrefabsEditable/MissionDescription/EditableMissionDescription.et" {
+ {
+  coords 6876.31 5.565 6301.583
+  m_sTitle "Правила и доп. информация"
+  m_sTextData "<h>ПРАВИЛА</h><hr/>"\
+  "1. РФ разрешено строить только укрепления (запрещено командный пункт, минометы, птуры). Строительство доступно даже после фриз-тайма;"\
+  "2. РФ запрещено увозить строительные грузовики далеко от тригера;"\
+  "3. Отделению с 2Б9 запрещено выезжать за красную линию;"\
+  "4. РФ запрещено вывозить буханки за территорию базы. (используйте чтоб поставить птур куда-нибудь, мб даже на крышу).<hr/>"\
+  "<color=#9aa3b2><b>Дополнительно:</b> для захвата надо поменять флаг. Смена флага 15 секунд.</color>"
+  m_aVisibleForFactions {
+   "RHS_AFRF"
+   "RHS_USAF"
+   "BWAR"
+   ""
+  }
+  m_bEmptyFactionVisibility 1
+ }
+ {
+  coords 6876.31 5.565 6301.583
+  m_sTitle "Обстановка и задачи"
+  m_sTextData "<h>Сюжет</h><hr/>"\
+  "<color=#d95363><b>Латвия</b></color><gap/>"\
+  "После прорыва линии обороны и разгрома американской группировки ВС РФ продвинулись вглубь территории и заняли <link=a:1>стратегический перевалочный пункт</link>, используемый для пополнения личного состава и снабжения войск."\
+  ""\
+  "Однако ситуация меняется с прибытием свежих подразделений <link=b:2.5>Бундесвера</link> и <link=c:2.5>латвийских резервистов</link>. Объединив силы, они готовят контрудар, чтобы выбить российские войска с занимаемых позиций и вернуть контроль над узлом снабжения.<hr/>"\
+  "<h>Задачи РФ</h><gap/>"\
+  "1. Удержать <link=a:1>перевалочный пункт</link>.<hr/>"\
+  "<h>Задачи НАТО</h><gap/>"\
+  "1. Захватить <link=a:1>перевалочный пункт</link>.<hr/>"
+  m_aVisibleForFactions {
+   "RHS_AFRF"
+   "RHS_USAF"
+   "BWAR"
+   ""
+  }
+  m_bEmptyFactionVisibility 1
+ }
+}
+$grp PS_Objective : "{A4F0B4846EF850C4}Prefabs/Objective/Objective.et" {
+ AFRF_WIN {
+  coords 6927.594 8.248 6204.361
+  m_sTitle "Перевалочный пункт удержан"
+  m_sFactionKey "RHS_AFRF"
+ }
+ USAF_WIN {
+  coords 6927.594 8.248 6204.361
+  m_sTitle "Перевалочный пункт захвачен"
+  m_sFactionKey "RHS_USAF"
+ }
+ BW_WIN {
+  coords 6927.594 8.248 6204.361
+  m_sTitle "Перевалочный пункт захвачен"
+  m_sFactionKey "BWAR"
+ }
+}
+GenericEntity : "{E6FC6DD69FA3479F}Prefabs/System/DRG_MissionEndTimerPrefab.et" {
+ components {
+  DRG_MissionEndTimerComponent "{651B0839B21B3BBF}" {
+   m_iMissionTime 2700
+  }
+ }
+ coords 5547.709 15.194 4020.56
+}

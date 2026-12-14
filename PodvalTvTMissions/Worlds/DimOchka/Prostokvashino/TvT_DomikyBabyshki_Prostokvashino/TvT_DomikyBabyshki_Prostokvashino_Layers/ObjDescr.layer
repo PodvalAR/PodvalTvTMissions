@@ -1,0 +1,229 @@
+GenericEntity D {
+ components {
+  MeshObject "{6B1D0D550DF00E0F}" {
+   Object "{0755E1856DE90154}Assets/Items/Medicine/MorphineInjection_01/MorphineInjection_01_empty.xob"
+  }
+ }
+ coords 4448.631 18.031 4904.145
+}
+$grp PS_MissionDescription : "{3136BE42592F3B1B}PrefabsEditable/MissionDescription/EditableMissionDescription.et" {
+ {
+  coords 6876.31 5.565 6301.583
+  m_sTitle "Правила и доп. информация"
+  m_sTextData "<h>ПРАВИЛА</h><hr/>"\
+  "1. Андрей \"Акуле\" Лопаткину (КС ЧДКЗ) разрешено прятаться только в домах. Выходить из триггера ему запрещено.<hr/>"
+  m_aVisibleForFactions {
+   "Ses_ChDKZ"
+   "Ses_CDF"
+   "CCA"
+   ""
+  }
+  m_bEmptyFactionVisibility 1
+ }
+ {
+  coords 6876.31 5.565 6301.583
+  m_sTitle "Обстановка и задачи"
+  m_sTextData "<h>Сюжет</h><hr/>"\
+  "<color=#00bc63><b>Чернорусь, Простоквашинский округ, 2010 г.</b></color><gap/>"\
+  "В ходе гражданского конфликта ЧДКЗ захватила значительную часть Простоквашинского округа. Недавно боевики разграбили бывшую базу ЧСО, вывезя оттуда оружие, боеприпасы, технику и запасы снабжения. Всё награбленное было свезено <link=D:3>в деревню Вогово</link>, где <link=Ses_ChDKZ_G_000_M:3>Андрей «Акула» Лопаткин</link>, один из лидеров ЧДКЗ в округе, организовал распределение ресурсов между подконтрольными формированиями."\
+  ""\
+  "ЧСО намерено вернуть утраченное имущество и лишить группировку источника снабжения. Для этого готовится штурм <link=D:3>Вогово</link>, главной целью которого становится ликвидация самого <link=Ses_ChDKZ_G_000_M:3>Лопаткина</link> и возвращение захваченных ресурсов.<hr/>"\
+  "<h>Задачи ЧСО</h><gap/>"\
+  " 1. Захватить <link=D:3>деревню \"Вогово\"</link>;"\
+  " 2. Ликвидировать <link=Ses_ChDKZ_G_000_M:3>Андрея «Акула» Лопаткина</link>.<hr/>"\
+  "<h>Задачи ЧДКЗ</h><gap/>"\
+  " 1. Удержать <link=D:3>деревню \"Вогово\"</link>;"\
+  " 2. Не дать убить <link=Ses_ChDKZ_G_000_M:3>Андрея «Акула» Лопаткина</link>.<gap/><hr/>"
+  m_aVisibleForFactions {
+   "Ses_ChDKZ"
+   "Ses_CDF"
+   "CCA"
+   ""
+  }
+  m_bEmptyFactionVisibility 1
+ }
+}
+$grp GenericEntity : "{3D78D7D606FF9818}PrefabsEditable/Auto/Structures/Military/Flags/E_FlagPole_NoCapture.et" {
+ flag1 {
+  coords 4581.398 51.87 4591.806
+  angles 0 0 45
+ }
+ flag2 {
+  coords 4433.145 26.085 4846.791
+  angles 0 0 45
+ }
+ flag3 {
+  coords 4335.171 25.291 5172.775
+  angles 30 -15 0
+ }
+}
+GenericEntity : "{592E8C59C778A189}Prefabs/System/GUB_ZoneControlBetweenFactionsPrefab.et" {
+ components {
+  GUB_ZoneControlComponent "{66E34DFE0E54C4B7}" {
+   m_aControlLogics {
+    GUB_ZoneControlLogic "{6B1D0D54AC17E0BF}" {
+     m_sSuccessObjectiveNames {
+      "CDF_WIN"
+     }
+     m_sFailedObjectiveNames {
+      "CHE_WIN"
+     }
+     m_Timer GUB_ZoneControlTimer "{6B1D0D54AEF4D4DF}" {
+      timeToComplete 180
+     }
+     m_ZoneController GUB_ZoneController "{6B1D0D54AE0342AD}" {
+      m_sZoneEntityName "capture"
+     }
+     m_FlagController GUB_FlagController "{6B1D0D54A9A6BA8C}" {
+      m_aFlagNames {
+       "flag1"
+       "flag2"
+       "flag3"
+      }
+      m_fStartFactionKey "Ses_ChDKZ"
+      m_fEndFactionKey "Ses_CDF"
+     }
+     m_aConditions {
+      GUB_ZoneControlBetweenFactionsCondition "{6B1D0D54B2B1C3BA}" {
+       m_sFirstFactionKey "Ses_CDF"
+       m_sSecondFactionKey "Ses_ChDKZ"
+       m_fComparisonMultiplier 2
+       m_iOperator GREATER
+      }
+     }
+    }
+   }
+  }
+ }
+ coords 3268.663 44.967 8199.85
+}
+$grp PS_Objective : "{A4F0B4846EF850C4}Prefabs/Objective/Objective.et" {
+ CDF_WIN {
+  coords 6927.594 8.248 6204.361
+  m_sTitle "Деревня \"Вогово\" захвачена"
+  m_iScore 50
+  m_sFactionKey "Ses_CDF"
+ }
+ CHE_WIN {
+  coords 6927.594 8.248 6204.361
+  m_sTitle "Деревня \"Вогово\" удержана"
+  m_iScore 50
+  m_sFactionKey "Ses_ChDKZ"
+ }
+ CDF_WIN2 {
+  coords 6927.594 8.248 6204.361
+  m_sTitle "Андрей \"Акула\" Лопаткин убит"
+  m_iScore 50
+  m_sFactionKey "Ses_CDF"
+ }
+ CHE_WIN2 {
+  coords 6927.594 8.248 6204.361
+  m_sTitle "Андрей \"Акула\" Лопаткин жив"
+  m_iScore 50
+  m_sFactionKey "Ses_ChDKZ"
+ }
+}
+PolylineShapeEntity capture : "{BD11B8FAA469D169}Prefabs/PolyZone/PolyZone.et" {
+ components {
+  PS_PolyZone "{60E90266F25533F6}" {
+   m_cPolygonColor 0.812 0.506 0.506 1
+   m_fPolygonUVScale 0.44
+   m_cPolygonBorderColor 0.502 0 0 1
+   m_aVisibleForFactions {
+    "Ses_CDF"
+    "Ses_ChDKZ"
+    ""
+    ""
+   }
+  }
+ }
+ coords 4593.594 22.896 4576.732
+ Points {
+  ShapePoint "{6B1D0D4D8BA51AB9}" {
+   Position -41.997 -0.191 -12.795
+  }
+  ShapePoint "{6B1D0D4D8B5BE8AA}" {
+   Position -53.954 -0.081 21.369
+  }
+  ShapePoint "{6B1D0D4D8A0FACFC}" {
+   Position -63.568 -0.02 33.703
+  }
+  ShapePoint "{6B1D0D4D94E4E760}" {
+   Position -75.653 0.103 88.463
+  }
+  ShapePoint "{6B1D0D4D97DDFC60}" {
+   Position -132.747 -4.578 250.449
+  }
+  ShapePoint "{6B1D0D4D96046413}" {
+   Position -168.691 -3.642 239.255
+  }
+  ShapePoint "{6B1D0D4D91D4FCD3}" {
+   Position -187.727 -3.918 290.836
+  }
+  ShapePoint "{6B1D0D4D9177DA47}" {
+   Position -198.151 -3.817 288.755
+  }
+  ShapePoint "{6B1D0D4D92817711}" {
+   Position -267.732 -4.177 546.509
+  }
+  ShapePoint "{6B1D0D4D9CB95133}" {
+   Position -227.291 -4.319 558.177
+  }
+  ShapePoint "{6B1D0D4D9F8B377B}" {
+   Position -231.287 -4.271 568.922
+  }
+  ShapePoint "{6B1D0D4D9FD5F7B8}" {
+   Position -240.111 -4.338 578.703
+  }
+  ShapePoint "{6B1D0D4D9F0D0C3A}" {
+   Position -250.135 -4.418 579.892
+  }
+  ShapePoint "{6B1D0D4D9F4702A0}" {
+   Position -258.208 -4.228 576.906
+  }
+  ShapePoint "{6B1D0D4D9E34AAF6}" {
+   Position -272.864 -4.062 568.952
+  }
+  ShapePoint "{6B1D0D4D99906F42}" {
+   Position -270.212 -3.241 604.058
+  }
+  ShapePoint "{6B1D0D4D996D3125}" {
+   Position -271.032 -2.921 608.348
+  }
+  ShapePoint "{6B1D0D4D9BA886C9}" {
+   Position -237.325 -3.373 614.407
+  }
+  ShapePoint "{6B1D0D4D9BCD3E8D}" {
+   Position -214.276 -4.01 612.156
+  }
+  ShapePoint "{6B1D0D4D9A94581B}" {
+   Position -201.137 -4.591 579.812
+  }
+  ShapePoint "{6B1D0D4D9A3D8268}" {
+   Position -178.277 -5.155 586.614
+  }
+  ShapePoint "{6B1D0D4DA57A5D7D}" {
+   Position -160.425 -5.888 536.283
+  }
+  ShapePoint "{6B1D0D4DA4813B90}" {
+   Position -153.618 -6.207 537.518
+  }
+  ShapePoint "{6B1D0D4DA1A7A709}" {
+   Position -26.498 -3.144 160.003
+  }
+  ShapePoint "{6B1D0D4DA3C339E4}" {
+   Position -17.187 -3.868 159.21
+  }
+  ShapePoint "{6B1D0D4DA2A71F37}" {
+   Position -11.161 -3.565 143.864
+  }
+ }
+}
+GenericEntity : "{E6FC6DD69FA3479F}Prefabs/System/DRG_MissionEndTimerPrefab.et" {
+ components {
+  DRG_MissionEndTimerComponent "{651B0839B21B3BBF}" {
+   m_iMissionTime 2700
+  }
+ }
+ coords 5547.709 15.194 4020.56
+}

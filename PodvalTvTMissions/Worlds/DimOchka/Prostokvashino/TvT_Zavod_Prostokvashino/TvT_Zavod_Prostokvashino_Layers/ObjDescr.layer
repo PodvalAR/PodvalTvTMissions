@@ -1,0 +1,147 @@
+GenericEntity D {
+ components {
+  MeshObject "{6B1D0D550DF00E0F}" {
+   Object "{0755E1856DE90154}Assets/Items/Medicine/MorphineInjection_01/MorphineInjection_01_empty.xob"
+  }
+ }
+ coords 3635.812 27.438 7914.923
+}
+$grp PS_MissionDescription : "{3136BE42592F3B1B}PrefabsEditable/MissionDescription/EditableMissionDescription.et" {
+ {
+  coords 6876.31 5.565 6301.583
+  m_sTitle "Правила и доп. информация"
+  m_sTextData "<h>ПРАВИЛА</h><hr/>"\
+  "1. Правила проекта.<hr/>"
+  m_aVisibleForFactions {
+   "RHS_ION"
+   "RHS_AFRF"
+   "CCA"
+   ""
+  }
+  m_bEmptyFactionVisibility 1
+ }
+ {
+  coords 6876.31 5.565 6301.583
+  m_sTitle "Обстановка и задачи"
+  m_sTextData "<h>Сюжет</h><hr/>"\
+  "<color=#00bc63><b>Чернорусь, Простоквашинский округ.</b></color><gap/>"\
+  "Гражданский конфликт в Черноруси подходит к концу. Правительственные войска при поддержке ВС РФ постепенно возвращают контроль над утраченными территориями, а остатки вооружённых формирований теряют последние опорные пункты."\
+  ""\
+  "Одной из целей российских сил становится <link=D:3>промышленный завод в Простоквашинском округе</link>, который с начала конфликта находился под контролем ЧВК «ИОН» и использовался как одна из их основных баз. Понимая, что потеря объекта неизбежна, руководство ИОН принимает решение уничтожить хранящиеся там секретные документы, способные раскрыть деятельность компании во время войны."\
+  ""\
+  "Чтобы выиграть время для ликвидации архива, наёмники готовятся оказать ожесточённое сопротивление наступающим российским подразделениям.<hr/>"\
+  "<h>Задачи РФ</h><gap/>"\
+  " 1. <link=D:3>Захватить завод.</link><hr/>"\
+  "<h>Задачи ИОН</h><gap/>"\
+  " 1. <link=D:3>Удержать завод.</link><gap/><hr/>"
+  m_aVisibleForFactions {
+   "RHS_ION"
+   "RHS_AFRF"
+   "CCA"
+   ""
+  }
+  m_bEmptyFactionVisibility 1
+ }
+}
+$grp GenericEntity : "{3D78D7D606FF9818}PrefabsEditable/Auto/Structures/Military/Flags/E_FlagPole_NoCapture.et" {
+ flag1 {
+  coords 3582.192 48.461 7836.906
+ }
+ flag2 {
+  coords 3729.272 43.568 7898.693
+ }
+ flag3 {
+  coords 3766.922 36.268 8096.163
+ }
+}
+GenericEntity : "{592E8C59C778A189}Prefabs/System/GUB_ZoneControlBetweenFactionsPrefab.et" {
+ components {
+  GUB_ZoneControlComponent "{66E34DFE0E54C4B7}" {
+   m_aControlLogics {
+    GUB_ZoneControlLogic "{6B1D0D54AC17E0BF}" {
+     m_bAdvanceGameStage 1
+     m_sSuccessObjectiveNames {
+      "AFRF_WIN"
+     }
+     m_sFailedObjectiveNames {
+      "ION_WIN"
+     }
+     m_sMessage "Завод захвачен"
+     m_Timer GUB_ZoneControlTimer "{6B1D0D54AEF4D4DF}" {
+      timeToComplete 180
+     }
+     m_ZoneController GUB_ZoneController "{6B1D0D54AE0342AD}" {
+      m_sZoneEntityName "capture"
+     }
+     m_FlagController GUB_FlagController "{6B1D0D54A9A6BA8C}" {
+      m_aFlagNames {
+       "flag1"
+       "flag2"
+       "flag3"
+      }
+      m_fStartFactionKey "RHS_ION"
+      m_fEndFactionKey "RHS_AFRF"
+     }
+     m_aConditions {
+      GUB_ZoneControlBetweenFactionsCondition "{6B1D0D54B2B1C3BA}" {
+       m_sFirstFactionKey "RHS_AFRF"
+       m_sSecondFactionKey "RHS_ION"
+       m_fComparisonMultiplier 2
+       m_iOperator GREATER
+      }
+     }
+    }
+   }
+  }
+ }
+ coords 3268.663 44.967 8199.85
+}
+$grp PS_Objective : "{A4F0B4846EF850C4}Prefabs/Objective/Objective.et" {
+ AFRF_WIN {
+  coords 6927.594 8.248 6204.361
+  m_sTitle "Завод захвачен"
+  m_sFactionKey "RHS_AFRF"
+ }
+ ION_WIN {
+  coords 6927.594 8.248 6204.361
+  m_sTitle "Завод удержан"
+  m_sFactionKey "RHS_ION"
+ }
+}
+PolylineShapeEntity capture : "{BD11B8FAA469D169}Prefabs/PolyZone/PolyZone.et" {
+ components {
+  PS_PolyZone "{60E90266F25533F6}" {
+   m_cPolygonColor 0.506 0.584 0.812 1
+   m_fPolygonUVScale 0.44
+   m_cPolygonBorderColor 0 0.125 0.502 1
+   m_aVisibleForFactions {
+    "RHS_ION"
+    "RHS_AFRF"
+    ""
+   }
+  }
+ }
+ coords 3408.847 29.01 7894.509
+ Points {
+  ShapePoint "{6B1D0D54955F23F0}" {
+   Position 363.697 -1.635 215.272
+  }
+  ShapePoint "{6B1D0D549705C159}" {
+   Position 471.555 -6.072 45.109
+  }
+  ShapePoint "{6B1D0D54911BA110}" {
+   Position 178.058 -2.336 -130.958
+  }
+  ShapePoint "{6B1D0D5493AB3379}" {
+   Position 106.563 -2.858 -175.65
+  }
+ }
+}
+GenericEntity : "{E6FC6DD69FA3479F}Prefabs/System/DRG_MissionEndTimerPrefab.et" {
+ components {
+  DRG_MissionEndTimerComponent "{651B0839B21B3BBF}" {
+   m_iMissionTime 2700
+  }
+ }
+ coords 5547.709 15.194 4020.56
+}

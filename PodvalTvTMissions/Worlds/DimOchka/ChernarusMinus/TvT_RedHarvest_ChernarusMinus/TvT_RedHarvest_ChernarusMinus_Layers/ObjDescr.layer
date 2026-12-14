@@ -1,0 +1,62 @@
+$grp PS_MissionDescription : "{3136BE42592F3B1B}PrefabsEditable/MissionDescription/EditableMissionDescription.et" {
+ {
+  coords 6876.31 5.565 6301.583
+  m_sTitle "Правила и доп. информация"
+  m_sTextData "<h>ПРАВИЛА</h><hr/>"\
+  "1. ВС США может заводить двигатели вертолетов, только после фриз-тайма;"\
+  "2. ЧДКЗ для победы надо пересечь красную линию. Минимум 15 человек.<hr/>"
+  m_aVisibleForFactions {
+   "RHS_USAF"
+   "Ses_CDF"
+   "Ses_ChDKZ"
+   ""
+  }
+  m_bEmptyFactionVisibility 1
+ }
+ {
+  coords 6876.31 5.565 6301.583
+  m_sTitle "Обстановка и задачи"
+  m_sDescriptionLayout "{B6DE04F7CF7A95DA}UI/MissionDescription/DescriptionEditableScrollable.layout"
+  m_sTextData "<h>Сюжет</h><hr/>"\
+  "<color=#00bc63><b>Чернорусь, 2009 г.</b></color><gap/>"\
+  "Чернорусские правительственные силы попросили помощь у сил НАТО, чтобы восстановить мир и порядок на территории страны. После недолго обдумывания, было принято решение об отправке морских пехотинцев, чтобы предотварить дальнейшие гражданские убийства в конфликте между \"Чедаками\" и остатками сил обороны Черноруссии. "\
+  ""\
+  "Увидев на горизонте американскую авианосную группу, ЧДКЗ в спешке планирует уйти вглубь страны и продолжить партизанскую войну. ЧСО и США предпринимают попытку окружения \"Чедаков\" и их устранения.<hr/>"\
+  "<h>Задачи США И ЧСО</h><gap/>"\
+  " 1. Недопустить уход ЧДКЗ вглубь Черноруси (уйти за красную линию).<hr/>"\
+  "<h>Задачи ЧДКЗ</h><gap/>"\
+  " 1. Сбежать и выжить.</br><hr/>"
+  m_aVisibleForFactions {
+   "RHS_USAF"
+   "Ses_CDF"
+   "Ses_ChDKZ"
+   ""
+  }
+  m_bEmptyFactionVisibility 1
+ }
+}
+$grp PS_Objective : "{A4F0B4846EF850C4}Prefabs/Objective/Objective.et" {
+ AFRF_WIN {
+  coords 6927.594 8.248 6204.361
+  m_sTitle "ЧДКЗ удалось уйти вглубь Черноруси"
+  m_sFactionKey "Ses_ChDKZ"
+ }
+ AFRF_WIN2 {
+  coords 6927.594 8.248 6204.361
+  m_sTitle "ЧДКЗ удалось перехватить"
+  m_sFactionKey "Ses_CDF"
+ }
+ AFRF_WIN3 {
+  coords 6927.594 8.248 6204.361
+  m_sTitle "ЧДКЗ удалось перехватить"
+  m_sFactionKey "RHS_USAF"
+ }
+}
+GenericEntity : "{E6FC6DD69FA3479F}Prefabs/System/DRG_MissionEndTimerPrefab.et" {
+ components {
+  DRG_MissionEndTimerComponent "{651B0839B21B3BBF}" {
+   m_iMissionTime 3000
+  }
+ }
+ coords 5547.709 15.194 4020.56
+}

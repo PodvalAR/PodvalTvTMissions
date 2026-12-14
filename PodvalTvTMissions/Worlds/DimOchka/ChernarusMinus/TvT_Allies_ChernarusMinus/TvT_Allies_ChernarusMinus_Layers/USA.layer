@@ -65,6 +65,11 @@ $grp SCR_AIGroup : "{09720D3168344D21}Prefabs/Groups/BLUFOR/BW/dim_BW_MotoSquad.
   }
  }
 }
+Vehicle VBMR_VTT_CE1 : "{0BBC303A84D87434}Prefabs/Vehicles/Land_Vehicles/Wheeled_Vehicles/VBMR/VBMR_VTT_CE.et" {
+ coords 6462.105 5.937 2900.515
+ angles 0 65.375 0
+ m_sAttachmentGroupName "FR4"
+}
 SCR_AIGroup : "{10627626F923AC02}Prefabs/Groups/BLUFOR/BW/dim_BW_RifleSquad.et" {
  components {
   PS_GroupCallsignAssigner "{6B0EF9649ACB71CC}" {
@@ -73,18 +78,6 @@ SCR_AIGroup : "{10627626F923AC02}Prefabs/Groups/BLUFOR/BW/dim_BW_RifleSquad.et" 
  }
  coords 11841.973 148.75 12544.621
  angles 0 20.777 0
-}
-$grp Vehicle : "{144C6975F14C83E2}Prefabs/Vehicles/Land_Vehicles/Wheeled_Vehicles/VBMR/VBMR_VTT_CE_Unarmed.et" {
- VBMR_VTT_CE_Unarmed2 {
-  coords 6438.357 6 2876.711
-  angles 0 36.744 0
-  m_sAttachmentGroupName "FR2"
- }
- VBMR_VTT_CE_Unarmed3 {
-  coords 6430.256 6 2865.063
-  angles 0 37.457 0
-  m_sAttachmentGroupName "FR"
- }
 }
 $grp SCR_AIGroup : "{198852073E7B5D17}Prefabs/Groups/BLUFOR/French Army/dim_FR_Infantry_Squad.et" {
  FR4 {
@@ -149,10 +142,17 @@ SCR_AIGroup : "{7FC2054294F94018}Prefabs/Groups/BLUFOR/BW/dim_BW_KS.et" {
  coords 11864.64 148.75 12535.854
  angles 0 22.584 0
 }
-Vehicle VBMR_EPC_Armed_CE1 : "{8AE6C964DE59392C}Prefabs/Vehicles/Land_Vehicles/Wheeled_Vehicles/VBMR/VBMR_EPC_Armed_CE.et" {
- coords 6463.749 5.937 2900.954
- angles 0 67.237 0
- m_sAttachmentGroupName "FR4"
+$grp Vehicle : "{A5019E4548F81453}Prefabs/Vehicles/Land_Vehicles/Wheeled_Vehicles/GBC180/CCE/GBC180_CCE_MK2_Transport.et" {
+ GBC180_CCE_MK2_Transport1 {
+  coords 6439.125 6 2877.387
+  angles 0 35.586 0
+  m_sAttachmentGroupName "FR2"
+ }
+ GBC180_CCE_MK2_Transport2 {
+  coords 6430.201 6 2864.916
+  angles 0 35.586 0
+  m_sAttachmentGroupName "FR"
+ }
 }
 Vehicle BWAR_Boxer_APC_GMW_3FT1 : "{ABB42F09742531A0}Prefabs/Vehicles/Wheeled/Boxer/BWAR_Boxer_APC_GMW_3FT.et" {
  coords 11858.638 148.652 12521.082
