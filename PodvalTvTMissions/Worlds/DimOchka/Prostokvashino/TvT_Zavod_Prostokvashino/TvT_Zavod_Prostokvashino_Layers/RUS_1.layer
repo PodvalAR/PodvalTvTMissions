@@ -42,10 +42,17 @@ $grp Vehicle : "{9BF596A3464B6DB8}Prefabs/Vehicles/Wheeled/K4386/K4386_Camo.et" 
   m_sAttachmentGroupName "rusik8"
  }
 }
-Vehicle dim_APC_K17_Epoch_camo1 : "{BD52E4E40B9EF900}Prefabs/Vehicles/Wheeled/K17/dim_APC_K17_Epoch_camo1.et" {
- coords 1311.355 114.469 4346.425
- angles 0 -15 0
- m_sAttachmentGroupName "RUS1"
+$grp Vehicle : "{E5FE9FFC9ED44048}Prefabs/Vehicles/Wheeled/K17/APC_K17_nopt.et" {
+ APC_K17_nopt1 {
+  coords 1311.308 114.469 4349.865
+  angles 0 -23.664 0
+  m_sAttachmentGroupName "RUS1"
+ }
+ APC_K17_nopt2 {
+  coords 1314.093 114.469 4336.807
+  angles 0 1.871 0
+  m_sAttachmentGroupName "RUS"
+ }
 }
 $grp SCR_AIGroup : "{EB131DDF464F90FD}Prefabs/Groups/OPFOR/RHS_AFRF/Regular/Group_RHS_AFRF_Regular_Squad.et" {
  rusik4 {
@@ -64,7 +71,7 @@ $grp SCR_AIGroup : "{EB131DDF464F90FD}Prefabs/Groups/OPFOR/RHS_AFRF/Regular/Grou
    "{B1C24B3099FED913}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_MGAB.et"
    "{2CF0B6A37D0B8AA0}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Rfl1.et"
    "{40A48243C1CF058E}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Rfl2.et"
-   "{A538CEBACD2A92E5}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Rfl3.et"
+   "{7D90A77BB4A38CB9}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Rfl5.et"
    "{52B1F2B87C2D3467}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Medic.et"
    "{5C20752326431FCD}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Sniper.et"
   }
@@ -93,7 +100,7 @@ $grp SCR_AIGroup : "{EB131DDF464F90FD}Prefabs/Groups/OPFOR/RHS_AFRF/Regular/Grou
    "{B837F53F36E7A9BD}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_AT.et"
    "{9287D086DA9BC5FC}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_AAT.et"
    "{AD8A207768A10E5A}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_MG_Opt.et"
-   "{980CEB82B8461BD2}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Rfl4.et"
+   "{2CF0B6A37D0B8AA0}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Rfl1.et"
    "{7D90A77BB4A38CB9}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Rfl5.et"
    "{52B1F2B87C2D3467}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Medic.et"
    "{5C20752326431FCD}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Sniper.et"
@@ -114,10 +121,10 @@ $grp SCR_AIGroup : "{EB131DDF464F90FD}Prefabs/Groups/OPFOR/RHS_AFRF/Regular/Grou
    "{700F81191879296B}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_SR.et"
    "{B837F53F36E7A9BD}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_AT.et"
    "{9287D086DA9BC5FC}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_AAT.et"
-   "{AD8A207768A10E5A}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_MG_Opt.et"
    "{2CF0B6A37D0B8AA0}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Rfl1.et"
    "{A538CEBACD2A92E5}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Rfl3.et"
-   "{52B1F2B87C2D3467}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Medic.et"
+   "{F8F5DF9F36B961A6}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/Char_RHS_AFRF_Regular_CC.et"
+   "{C71B7D7DEAD5B6F3}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/Char_RHS_AFRF_Regular_Crew.et"
   }
   m_sCustomNameSet "Отделение ВС РФ на К4386 \"Тайфун-ВДВ\""
  }
@@ -176,7 +183,7 @@ $grp SCR_AIGroup : "{EB131DDF464F90FD}Prefabs/Groups/OPFOR/RHS_AFRF/Regular/Grou
    "{700F81191879296B}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_SR.et"
    "{AD8A207768A10E5A}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_MG_Opt.et"
    "{B1C24B3099FED913}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_MGAB.et"
-   "{A538CEBACD2A92E5}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Rfl3.et"
+   "{2CF0B6A37D0B8AA0}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Rfl1.et"
    "{980CEB82B8461BD2}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Rfl4.et"
    "{7D90A77BB4A38CB9}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Rfl5.et"
    "{52B1F2B87C2D3467}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Medic.et"
@@ -198,7 +205,7 @@ $grp SCR_AIGroup : "{EB131DDF464F90FD}Prefabs/Groups/OPFOR/RHS_AFRF/Regular/Grou
    "{B837F53F36E7A9BD}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_AT.et"
    "{9287D086DA9BC5FC}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_AAT.et"
    "{AD8A207768A10E5A}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_MG_Opt.et"
-   "{40A48243C1CF058E}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Rfl2.et"
+   "{7D90A77BB4A38CB9}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Rfl5.et"
    "{A538CEBACD2A92E5}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Rfl3.et"
    "{52B1F2B87C2D3467}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Medic.et"
    "{5C20752326431FCD}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Sniper.et"
@@ -220,7 +227,7 @@ $grp SCR_AIGroup : "{EB131DDF464F90FD}Prefabs/Groups/OPFOR/RHS_AFRF/Regular/Grou
    "{B837F53F36E7A9BD}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_AT.et"
    "{9287D086DA9BC5FC}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_AAT.et"
    "{40A48243C1CF058E}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Rfl2.et"
-   "{980CEB82B8461BD2}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Rfl4.et"
+   "{7D90A77BB4A38CB9}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Rfl5.et"
    "{52B1F2B87C2D3467}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Medic.et"
   }
   m_sCustomNameSet "Отделение ВС РФ на К4386 \"Тайфун-ВДВ\""
