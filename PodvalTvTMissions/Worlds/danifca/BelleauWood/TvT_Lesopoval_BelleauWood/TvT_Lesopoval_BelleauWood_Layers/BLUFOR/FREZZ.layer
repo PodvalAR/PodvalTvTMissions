@@ -1,13 +1,48 @@
-SCR_EditorRestrictionZoneEntity : "{B2A519402E9AC209}PrefabsEditable/RestrictionZone/E_EditorRestrictionZoneLarge.et" {
- coords 6199.063 111.456 8579.801
- m_fZoneRadius 93.9
- m_fZoneTeleportedRadius 103
+$grp SCR_EditorRestrictionZoneEntity : "{B2A519402E9AC209}PrefabsEditable/RestrictionZone/E_EditorRestrictionZoneLarge.et" {
+ {
+  components {
+   SCR_ZoneRestrictionAreaMeshComponent "{56D8A3C5A31496A1}" {
+    m_fHeight 26
+   }
+  }
+  coords 6199.063 114.456 8579.801
+  m_fZoneRadius 102.8
+  m_fZoneTeleportedRadius 103
+  {
+   GenericEntity {
+    ID "59D673B36B893D84"
+    components {
+     SCR_CustomAreaMeshComponent "{59D673B22B1EBC57}" {
+      m_fHeight 28.5
+     }
+    }
+   }
+  }
+ }
+ {
+  components {
+   SCR_ZoneRestrictionAreaMeshComponent "{56D8A3C5A31496A1}" {
+    m_fHeight 32.4
+   }
+  }
+  coords 6212.77 103.915 8878.339
+  {
+   GenericEntity {
+    ID "59D673B36B893D84"
+    components {
+     SCR_CustomAreaMeshComponent "{59D673B22B1EBC57}" {
+      m_fHeight 20.3
+     }
+    }
+   }
+  }
+ }
 }
 $grp SCR_EditorRestrictionZoneEntity : "{EF72FA7CD87618D5}PrefabsEditable/RestrictionZone/E_EditorRestrictionZoneSmall.et" {
  {
   coords 4742.155 114.16 6908.584
  }
  {
-  coords 5992.452 151.458 8375.052
+  coords 6018.065 118.626 8402.5
  }
 }

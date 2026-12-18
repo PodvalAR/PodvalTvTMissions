@@ -24,8 +24,8 @@ $grp SCR_AIGroup : "{00BDD00EE2FD900E}Prefabs/Groups/BLUFOR/RHS_USAF/Regular/Gro
     m_iCompanyCallsign 4
    }
   }
-  coords 4748.123 114.149 6908.691
-  angles 0 -150.822 0
+  coords 4327.026 96.125 8270.673
+  angles 0 176.421 0
   m_aUnitPrefabSlots +{
    "{8F85FC08D9D6033B}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Recon/Char_RHS_USAF_Sapper.et"
    "{0E12ACF1B2CE68EA}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Recon/Char_RHS_USAF_Rifle.et"
@@ -46,33 +46,32 @@ SCR_AIGroup USAF_000 : "{8BE5C4D411C5E59C}Prefabs/Groups/BLUFOR/RHS_USAF/Regular
  }
 }
 $grp SCR_AIGroup : "{955623450C88D6F3}Prefabs/Groups/BLUFOR/RHS_USAF/Regular/Group_RHS_USAF_Regular_Squad.et" {
- USAF_010 {
+ USAF_001 {
   components {
    PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
-    m_iPlatoonCallsign 1
+    m_iSquadCallsign 1
    }
   }
   coords 6196.807 99.504 8599.003
   angles 0 173.305 0
  }
- USAF_011 {
+ USAF_100 {
   components {
    PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
-    m_iPlatoonCallsign 1
+    m_iCompanyCallsign 1
+   }
+  }
+  coords 6219.79 99.594 8883.826
+  angles 0 153.478 0
+ }
+ USAF_101 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 1
     m_iSquadCallsign 1
    }
   }
-  coords 6212.119 99.566 8600.786
-  angles 0 178.271 0
+  coords 6208.946 99.594 8868.228
+  angles 0 -27.245 0
  }
-}
-SCR_AIGroup USAF_012 : "{F722F19CDE6535BA}Prefabs/Groups/BLUFOR/RHS_USAF/Regular/Group_RHS_USAF_Squad_Motorized.et" {
- components {
-  PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
-   m_iPlatoonCallsign 1
-   m_iSquadCallsign 2
-  }
- }
- coords 6230.525 100.43 8604.224
- angles 0 169.404 0
 }

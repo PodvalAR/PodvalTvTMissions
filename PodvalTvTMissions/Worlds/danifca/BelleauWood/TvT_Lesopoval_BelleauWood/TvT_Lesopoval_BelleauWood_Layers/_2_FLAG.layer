@@ -1,27 +1,72 @@
-GenericEntity Flag_1 : "{52327EA0926E4EC7}PrefabsEditable/Auto/Structures/Military/Flags/E_FlagPole_02_V1_USAF.et" {
- components {
-  SCR_FlagComponent "{5E3C95A1E1EE9681}" {
-   m_aFlagData {
-    PS_FlagData "{6578E944D5ED2B05}" {
+$grp GenericEntity : "{52327EA0926E4EC7}PrefabsEditable/Auto/Structures/Military/Flags/E_FlagPole_02_V1_USAF.et" {
+ Flag_1 {
+  components {
+   SCR_FlagComponent "{5E3C95A1E1EE9681}" {
+    m_aFlagData {
+     PS_FlagData "{6578E944D5ED2B05}" {
+     }
+     PS_FlagData "{6578E944DA2FC5F3}" {
+     }
     }
-    PS_FlagData "{6578E944DA2FC5F3}" {
+   }
+   BaseActionsManagerComponent "{6202D4E6F133BF4A}" {
+    additionalActions {
+     PS_FlagChangeAction "{6202D4E6A53D4B3C}" {
+      Duration 10
+     }
     }
    }
   }
+  coords 6197.28 106.362 8574.261
+  angles 0 0 -18.758
  }
- coords 6197.28 106.362 8574.261
- angles 0 0 -18.758
+ Flag_2 {
+  components {
+   SCR_FlagComponent "{5E3C95A1E1EE9681}" {
+    m_aFlagData {
+     PS_FlagData "{6578E944D5ED2B05}" {
+     }
+     PS_FlagData "{6578E944DA2FC5F3}" {
+     }
+    }
+   }
+   BaseActionsManagerComponent "{6202D4E6F133BF4A}" {
+    additionalActions {
+     PS_FlagChangeAction "{6202D4E6A53D4B3C}" {
+      Duration 10
+     }
+    }
+   }
+  }
+  coords 6215.089 99.69 8876.275
+  angles 0 90 0
+ }
 }
-PS_ManualMarker : "{CD85ADE9E0F54679}PrefabsEditable/Markers/EditableMarker.et" {
- coords 6197.171 106.722 8574.226
- angles 0 0 0
- m_MarkerColor 0.157 0.275 0.624 1
- m_sQuadName "Flag_1"
- m_fWorldSize 20
- m_sDescription "Монтье"
- m_aVisibleForFactions {
-  ""
-  "RHS_AFRF"
-  "RHS_USAF"
+$grp PS_ManualMarker : "{CD85ADE9E0F54679}PrefabsEditable/Markers/EditableMarker.et" {
+ {
+  coords 6197.171 106.722 8574.226
+  m_MarkerColor 0.071 0.192 0.561 1
+  m_sQuadName "flag-2"
+  m_fWorldSize 50
+  m_sDescription "Монтье"
+  m_bUseWorldScale 0
+  m_aVisibleForFactions {
+   ""
+   "RHS_AFRF"
+   "RHS_USAF"
+  }
+ }
+ {
+  coords 6215.098 99.777 8876.224
+  m_MarkerColor 0.071 0.192 0.561 1
+  m_sQuadName "flag-2"
+  m_fWorldSize 50
+  m_sDescription "Двор"
+  m_bUseWorldScale 0
+  m_aVisibleForFactions {
+   ""
+   "RHS_AFRF"
+   "RHS_USAF"
+  }
  }
 }
