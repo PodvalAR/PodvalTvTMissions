@@ -1,0 +1,30 @@
+$grp SCR_EditorRestrictionZoneEntity : "{B2A519402E9AC209}PrefabsEditable/RestrictionZone/E_EditorRestrictionZoneLarge.et" {
+ {
+  coords 1322.297 114.433 4323.835
+ }
+ {
+  components {
+   SCR_ZoneRestrictionAreaMeshComponent "{56D8A3C5A31496A1}" {
+    m_eShape RECTANGLE
+    m_bFollowTerrain 1
+   }
+  }
+  coords 3655.944 31.048 7923.322
+  angles 0 -31.414 0
+  m_fWarnRadius 474
+  m_fZoneRadius 514
+  m_fZoneTeleportedRadius 524
+  {
+   GenericEntity {
+    ID "59D673B36B893D84"
+    components {
+     SCR_CustomAreaMeshComponent "{59D673B22B1EBC57}" {
+      m_eShape RECTANGLE
+      m_bFollowTerrain 1
+      m_fRadius 474
+     }
+    }
+   }
+  }
+ }
+}
