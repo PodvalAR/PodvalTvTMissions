@@ -15,10 +15,11 @@ PS_GameModeCoop PS_GameMode_Lobby1 : "{9C2001FE7A2F2281}Prefabs/MP/Modes/PS_Game
    m_iSetWeatherConstant 1
   }
   SCR_TimeAndWeatherHandlerComponent "{5EE3229927D4D2F5}" {
+   m_bUsePredefineStartingTimeAndWeather 1
    m_aStartingWeatherAndTime {
     SCR_TimeAndWeatherState "{6AF9299E1C6DA699}" {
-     m_sWeatherPresetName "Cloudy"
-     m_iStartingHour 12
+     m_sWeatherPresetName "Clear"
+     m_iStartingHour 17
     }
    }
   }
@@ -37,4 +38,7 @@ PS_GameModeCoop PS_GameMode_Lobby1 : "{9C2001FE7A2F2281}Prefabs/MP/Modes/PS_Game
    }
   }
  }
+}
+TimeAndWeatherManagerEntity : "{9F92C7137E2E6368}Worlds/DimOchka/Prostokvashino/TvT_DomikyBabyshki_Prostokvashino/dim_weather_domik.et" {
+ coords 4183.571 29.678 5084.106
 }

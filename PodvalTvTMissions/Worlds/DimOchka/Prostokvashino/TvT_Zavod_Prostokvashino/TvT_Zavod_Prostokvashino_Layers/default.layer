@@ -10,6 +10,9 @@ PerceptionManager PerceptionManager1 : "{028DAEAD63E056BE}Prefabs/World/Game/Per
 }
 TimeAndWeatherManagerEntity : "{2010C66028B01F71}Worlds/DimOchka/Prostokvashino/TvT_Zavod_Prostokvashino/dim_weather_test2.et" {
  coords 1518.2 111.552 4321.275
+ "Internal variant transition" 0
+ "Internal subvariant 0" 0
+ "Internal subvariant 1" 0
 }
 PS_GameModeCoop PS_GameMode_Lobby1 : "{9C2001FE7A2F2281}Prefabs/MP/Modes/PS_GameMode_Lobby.et" {
  components {
@@ -18,10 +21,11 @@ PS_GameModeCoop PS_GameMode_Lobby1 : "{9C2001FE7A2F2281}Prefabs/MP/Modes/PS_Game
    m_iSetWeatherConstant 1
   }
   SCR_TimeAndWeatherHandlerComponent "{5EE3229927D4D2F5}" {
+   m_bUsePredefineStartingTimeAndWeather 1
    m_aStartingWeatherAndTime {
     SCR_TimeAndWeatherState "{6AF9299E1C6DA699}" {
-     m_sWeatherPresetName "Cloudy"
-     m_iStartingHour 12
+     m_sWeatherPresetName "Clear"
+     m_iStartingHour 9
     }
    }
   }
