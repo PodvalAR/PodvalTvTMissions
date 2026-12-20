@@ -1,0 +1,101 @@
+PolylineShapeEntity Trigger {
+ components {
+  PS_PolyZone "{6B2083D96F681E22}" {
+   m_mPolygonTexture "{62F4404928D33DB5}UI/layouts/Textures/Grid1b.edds"
+   m_cPolygonColor 0.071 0.192 0.561 1
+   m_fPolygonUVScale 0.4
+   m_mPolygonTextureBorder ""
+   m_cPolygonBorderColor 0 0.125 0.502 1
+   m_fPolygonBorderWidth 5
+   m_aVisibleForFactions {
+    "US"
+    "Ses_CDF"
+    "USSR"
+    ""
+   }
+  }
+ }
+ coords 13272.913 4.626 6269.648
+ Points {
+  ShapePoint "{6B1F401C29A32A03}" {
+   Position 8.315 -0.205 0.325
+  }
+  ShapePoint "{6B1F401C3198ECB8}" {
+   Position -4.123 0 58.74
+  }
+  ShapePoint "{6B1F401F75F5EABB}" {
+   Position 73.368 0 82.872
+  }
+  ShapePoint "{6B1F401C337A65BB}" {
+   Position 99.985 0 126.826
+  }
+  ShapePoint "{6B1F401C34CD8AD1}" {
+   Position 181.125 0.009 115.231
+  }
+  ShapePoint "{6B1F401C18F9A3E2}" {
+   Position 183.63 0.032 83.007
+  }
+  ShapePoint "{6B1F401C19643CBC}" {
+   Position 179.193 0.157 -27.021
+  }
+  ShapePoint "{6B1F401C1F11D978}" {
+   Position 65.429 1.263 -13.681
+  }
+ }
+ IsClosed 1
+}
+$grp GenericEntity : "{3D78D7D606FF9818}PrefabsEditable/Auto/Structures/Military/Flags/E_FlagPole_NoCapture.et" {
+ Flag1 {
+  coords 13376.581 13.786 6267.802
+  angles -1.789 -0.028 0.896
+ }
+ Flag2 {
+  coords 13414.527 14.082 6309.777
+  angles -1.789 -0.028 0.896
+ }
+ Flag3 {
+  coords 13411.309 11.466 6274.472
+  angles -1.789 -0.028 0.896
+ }
+}
+GenericEntity : "{592E8C59C778A189}Prefabs/System/GUB_ZoneControlBetweenFactionsPrefab.et" {
+ components {
+  GUB_ZoneControlComponent "{66E34DFE0E54C4B7}" {
+   m_aControlLogics {
+    GUB_ZoneControlLogic "{6B2083D8FF171660}" {
+     m_Timer GUB_ZoneControlTimer "{6B2083D8C8C494F2}" {
+      timeToComplete 300
+     }
+     m_ZoneController GUB_ZoneController "{6B2083D8D345A231}" {
+      m_sZoneEntityName "Trigger"
+     }
+     m_FlagController GUB_FlagController "{6B2083DF21757D50}" {
+      m_aFlagNames {
+       "Flag1"
+       "Flag2"
+       "Flag3"
+      }
+      m_fStartFactionKey "Ses_CDF"
+      m_fEndFactionKey "USSR"
+     }
+     m_aConditions {
+      GUB_ZoneControlBetweenFactionsCondition "{6B2083DF502DF519}" {
+       m_sSecondFactionKey "Ses_CDF"
+       m_fComparisonMultiplier 2
+       m_iOperator GREATER
+      }
+     }
+    }
+   }
+  }
+ }
+ coords 14113.291 177.314 6272.763
+}
+GenericEntity : "{E6FC6DD69FA3479F}Prefabs/System/DRG_MissionEndTimerPrefab.et" {
+ components {
+  DRG_MissionEndTimerComponent "{651B0839B21B3BBF}" {
+   m_iMissionTime 2700
+  }
+ }
+ coords 13811.375 538.226 5852.314
+}
