@@ -1,0 +1,219 @@
+Vehicle USAF_200_V_1 : "{24C2DDAB6129F316}Prefabs/Vehicles/Wheeled/M151A2/M151A2.et" {
+ coords 5262.148 62.262 5359.65
+ angles 0 50.237 0
+}
+$grp Vehicle : "{3277F8B1FA06A2BC}Prefabs/Vehicles/Wheeled/M998/M1025_armed_M2HB_USAF.et" {
+ USAF_010_V_0 {
+  coords 4877.791 39.457 9034.936
+  angles -1.837 -140.757 -2.693
+  m_sAttachmentGroupName "USAF_010"
+ }
+ USAF_011_V_0 {
+  coords 4887.708 38.677 9047.077
+  angles -0.534 -141.014 0.896
+  m_sAttachmentGroupName "USAF_011"
+ }
+ USAF_110_V_0 {
+  coords 7181.852 137.133 2407.849
+  angles -1.847 -3.723 3.226
+  m_sAttachmentGroupName "USAF_110"
+ }
+ USAF_111_V_0 {
+  coords 7182.529 137.237 2393.546
+  angles -1.041 -2.352 3.076
+  m_sAttachmentGroupName "USAF_111"
+ }
+}
+$grp Vehicle : "{3312ADBF53A16DD9}Prefabs/Vehicles/Wheeled/LAV25/LAV25_RHS.et" {
+ USAF_012_V {
+  coords 4899.166 37.817 9061.111
+  angles -0.806 -139.647 1.212
+  m_sAttachmentGroupName "USAF_012"
+ }
+ USAF_112_V {
+  coords 7182.722 137.125 2377.933
+  angles 1.119 -2.201 0.415
+  m_sAttachmentGroupName "USAF_112"
+ }
+}
+SCR_AIGroup USAF_300 : "{3EECAF1E0650D775}Prefabs/Groups/BLUFOR/RHS_USAF/Recon/Group_RHS_USAF_Recon_Squad.et" {
+ components {
+  PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+   m_iCompanyCallsign 3
+  }
+ }
+ coords 2993.503 89.221 6348.817
+ angles 0 172.909 0
+}
+Vehicle USAF_200_V_0 : "{6F01946EE0B0A8B8}Prefabs/Vehicles/Wheeled/M151A2/M151A2_M2HB.et" {
+ coords 5266.658 62.236 5363.39
+ angles 0 50.184 0
+}
+$grp SCR_AIGroup : "{8BE5C4D411C5E59C}Prefabs/Groups/BLUFOR/RHS_USAF/Regular/Group_RHS_USAF_Regular_PL.et" {
+ USAF_000 {
+  coords 4869.351 40.675 9030.62
+  angles 0 126.443 0
+  m_aUnitPrefabSlots +{
+   "{47923D1E7C7429DE}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/Char_RHS_USAF_Regular_TL.et"
+   "{0D659E49AD2F5FF6}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/Char_RHS_USAF_Regular_Medic.et"
+  }
+ }
+ USAF_100 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 1
+   }
+  }
+  coords 7178.008 137.577 2416.434
+  angles 0 87.21 0
+  m_aUnitPrefabSlots {
+   "{4055C74F1AF2931D}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/Char_RHS_USAF_Regular_SL.et"
+   "{47923D1E7C7429DE}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/Char_RHS_USAF_Regular_TL.et"
+   "{0D659E49AD2F5FF6}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/Char_RHS_USAF_Regular_Medic.et"
+  }
+ }
+}
+$grp SCR_AIGroup : "{955623450C88D6F3}Prefabs/Groups/BLUFOR/RHS_USAF/Regular/Group_RHS_USAF_Regular_Squad.et" {
+ USAF_010 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iPlatoonCallsign 1
+   }
+  }
+  coords 4879.375 39.061 9042.9
+  angles 0 129.64 0
+ }
+ USAF_011 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iPlatoonCallsign 1
+    m_iSquadCallsign 1
+   }
+  }
+  coords 4887.855 38.52 9054.407
+  angles 0 126.623 0
+ }
+ USAF_012 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iPlatoonCallsign 1
+    m_iSquadCallsign 2
+   }
+  }
+  coords 4897.735 37.832 9065.669
+  angles 0 131.058 0
+  m_aUnitPrefabSlots {
+   "{4055C74F1AF2931D}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/Char_RHS_USAF_Regular_SL.et"
+   "{47923D1E7C7429DE}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/Char_RHS_USAF_Regular_TL.et"
+   "{2DDD36502876310E}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/Char_RHS_USAF_Regular_AR.et"
+   "{20084871DFC15824}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/Char_RHS_USAF_Regular_GL.et"
+   "{5ED534ADC95D6EFA}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/Char_RHS_USAF_Regular_LAT.et"
+   "{47923D1E7C7429DE}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/Char_RHS_USAF_Regular_TL.et"
+   "{AEC67AECA3B4E70F}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/Char_RHS_USAF_Regular_Marksman_m27.et"
+   "{21250D30429C5672}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/Char_RHS_USAF_Regular_CC.et"
+   "{8C844FA2A8030344}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/Char_RHS_USAF_Regular_Crew.et"
+  }
+ }
+ USAF_110 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 1
+    m_iPlatoonCallsign 1
+   }
+  }
+  coords 7177.708 136.754 2409.685
+  angles 0 86.638 0
+ }
+ USAF_111 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 1
+    m_iPlatoonCallsign 1
+    m_iSquadCallsign 1
+   }
+  }
+  coords 7178.701 137.239 2395.446
+  angles 0 88.29 0
+ }
+}
+Vehicle USAF_301_V : "{999FC99369291EA4}Prefabs/Vehicles/Helicopters/UH1H/UH1H_armed_AP.et" {
+ coords 2992.043 90.588 6335.82
+ m_sAttachmentGroupName "USAF_301"
+}
+$grp Vehicle : "{CC55611936C21F25}Prefabs/Vehicles/Wheeled/M998/M1025_USAF.et" {
+ USAF_010_V_1 {
+  coords 4881.734 39.325 9039.589
+  angles 0 -139.61 0
+  m_sAttachmentGroupName "USAF_010"
+ }
+ USAF_011_V_1 {
+  coords 4891.524 38.467 9051.889
+  angles 2.843 -141.055 0
+  m_sAttachmentGroupName "USAF_011"
+ }
+ USAF_111_V_1 {
+  coords 7182.535 137.08 2387.022
+  angles 0 0.347 0
+  m_sAttachmentGroupName "USAF_111"
+ }
+ USAF_110_V_1 {
+  coords 7182.046 137.317 2401.81
+  angles 0 -2 0
+  m_sAttachmentGroupName "USAF_110"
+ }
+}
+SCR_AIGroup USAF_301 : "{EB63AE8BDE96E7B9}Prefabs/Groups/BLUFOR/British Forces/Regular/1980/dim_UK_Squad_86_random_pilot.et" {
+ components {
+  PS_GroupCallsignAssigner "{68A4F09568F482B4}" {
+   m_iCompanyCallsign 3
+   m_iSquadCallsign 1
+  }
+ }
+ coords 2994.152 92.389 6341.636
+ m_faction "RHS_USAF"
+ m_aUnitPrefabSlots {
+  "{E2C35369F43FD755}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/Char_RHS_USAF_Regular_HeliPilot.et"
+  "{51ACEA1A553DA025}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/Char_RHS_USAF_Regular_HeliCoPilot.et"
+ }
+ m_sCustomNameSet ""
+}
+SCR_AIGroup USAF_112 : "{F722F19CDE6535BA}Prefabs/Groups/BLUFOR/RHS_USAF/Regular/Group_RHS_USAF_Squad_Motorized.et" {
+ components {
+  PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+   m_iCompanyCallsign 1
+   m_iPlatoonCallsign 1
+   m_iSquadCallsign 2
+  }
+ }
+ coords 7178.739 137.241 2381.563
+ angles 0 90.216 0
+}
+$grp Vehicle : "{FA6820A9A52CD05B}Prefabs/Vehicles/Wheeled/M998/M1025_armed_M2HB_MDO_USAF.et" {
+ USAF_000_V {
+  coords 4871.592 40.039 9027.006
+  angles 0.026 -140.713 0.122
+  m_sAttachmentGroupName "USAF_000"
+ }
+ USAF_100_V {
+  coords 7181.649 137.357 2416.169
+  angles -1.173 -0.642 0.716
+  m_sAttachmentGroupName "USAF_100"
+ }
+}
+SCR_AIGroup USAF_200 : "{FD531F571854D70B}Prefabs/Groups/BLUFOR/RHS_USAF/Recon/Group_RHS_USAF_Recon_Squad_6.et" {
+ components {
+  PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+   m_iCompanyCallsign 2
+  }
+ }
+ coords 5261.926 62.503 5364.346
+ angles 0 138.153 0
+ m_aUnitPrefabSlots {
+  "{6FB8DFDF3975B6BA}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Recon/Char_RHS_USAF_SL.et"
+  "{12A033275CE68A23}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Recon/Char_RHS_USAF_SR.et"
+  "{0FE550E1FC467D83}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Recon/Char_RHS_USAF_GL.et"
+  "{63F3DD828742ACF0}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Recon/Char_RHS_USAF_LAT.et"
+  "{8F85FC08D9D6033B}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Recon/Char_RHS_USAF_Sapper.et"
+ }
+ m_sCustomNameSet ""
+}
