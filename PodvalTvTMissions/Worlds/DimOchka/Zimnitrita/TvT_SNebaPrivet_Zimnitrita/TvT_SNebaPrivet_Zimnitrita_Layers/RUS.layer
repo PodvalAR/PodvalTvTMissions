@@ -1,0 +1,293 @@
+$grp Vehicle : "{08F4BDDAD3E2EB7C}Prefabs/Vehicles/FixedWing/C-130/C130J.et" {
+ C130J1 {
+  coords 4667.802 238.906 14661.455
+  angles 0 32.984 0
+  m_sAttachmentGroupName "HQ2"
+  m_bEnableMoveOnFreeze 1
+ }
+ C130J2 {
+  coords 4618.561 238.906 14751.107
+  angles 0 120.258 0
+  m_sAttachmentGroupName "HQ3"
+  m_bEnableMoveOnFreeze 1
+ }
+ C130J3 {
+  coords 4581.365 238.967 14773.093
+  angles -0.611 119.827 0.166
+  m_sAttachmentGroupName "HQ4"
+  m_bEnableMoveOnFreeze 1
+ }
+}
+$grp Vehicle : "{3C52F7B9BFB9BFEE}Prefabs/Vehicles/Wheeled/BTR70/BTR70B_AFRF.et" {
+ BTR70B_AFRF1 {
+  coords 4745.804 238.906 14642.757
+  angles 0 28.781 0
+  m_bEnableMoveOnFreeze 1
+ }
+ BTR70B_AFRF2 {
+  coords 4731.711 238.906 14650.348
+  angles 0 28.431 0
+  m_bEnableMoveOnFreeze 1
+ }
+}
+$grp SCR_AIGroup : "{7F40D42C0CE8A499}Prefabs/Groups/OPFOR/RHS_AFRF/Group_RHS_AFRF_Base.et" {
+ HQ {
+  coords 4736.713 238.906 14662.938
+  angles 0 30 0
+  m_aUnitPrefabSlots {
+   "{8C97064BCCEA2264}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_Officer.et"
+  }
+  m_sCustomNameSet "Командующий операцией ВС РФ"
+ }
+ RF1 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 2
+    m_iSquadCallsign 1
+   }
+  }
+  coords 4737.027 238.906 14635.37
+  angles 0 29.93 0
+  m_aUnitPrefabSlots {
+   "{9FB67C73FA2CF83D}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_SL.et"
+   "{E2AE908B9FBFC4A4}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_SR.et"
+   "{0632CEB28B5F7451}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_MG_Opt.et"
+   "{93802ECDB1FFCB30}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_MGAB.et"
+   "{0EB2D35E550A9883}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_Rfl1.et"
+   "{877AAB47E52B80C6}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_Rfl3.et"
+   "{594F3DB80F28719F}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_Medic.et"
+   "{32926A02E9F13930}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_Crew_Gunner.et"
+   "{E6D19DFDEE25FAF4}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_Crew.et"
+  }
+  m_sCustomNameSet "Отделение ВДВ на БТР"
+ }
+ RF2 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 2
+    m_iPlatoonCallsign 1
+   }
+  }
+  coords 4713.121 238.906 14659.22
+  angles 0 28.773 0
+  m_aUnitPrefabSlots {
+   "{9FB67C73FA2CF83D}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_SL.et"
+   "{E2AE908B9FBFC4A4}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_SR.et"
+   "{2A96E4ADB1214472}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_AT.et"
+   "{26B01CE9A27196F8}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_AAT.et"
+   "{0632CEB28B5F7451}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_MG_Opt.et"
+   "{62E6E7BEE9CE17AD}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_Rfl2.et"
+   "{BA4E8E7F904709F1}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_Rfl4.et"
+   "{594F3DB80F28719F}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_Medic.et"
+   "{F7989BE6C5BD65C6}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_Sniper.et"
+  }
+  m_sCustomNameSet "Отделение ВДВ"
+ }
+ RF3 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 2
+    m_iPlatoonCallsign 1
+    m_iSquadCallsign 1
+   }
+  }
+  coords 4698.801 238.906 14667.354
+  angles 0 29.621 0
+  m_aUnitPrefabSlots {
+   "{9FB67C73FA2CF83D}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_SL.et"
+   "{E2AE908B9FBFC4A4}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_SR.et"
+   "{2A96E4ADB1214472}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_AT.et"
+   "{26B01CE9A27196F8}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_AAT.et"
+   "{0632CEB28B5F7451}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_MG_Opt.et"
+   "{877AAB47E52B80C6}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_Rfl3.et"
+   "{5FD2C2869CA29E9A}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_Rfl5.et"
+   "{594F3DB80F28719F}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_Medic.et"
+   "{F7989BE6C5BD65C6}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_Sniper.et"
+  }
+  m_sCustomNameSet "Отделение ВДВ"
+ }
+ RL2 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 2
+   }
+  }
+  coords 4724.826 238.906 14642.519
+  angles 0 29.769 0
+  m_aUnitPrefabSlots {
+   "{9FB67C73FA2CF83D}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_SL.et"
+   "{E2AE908B9FBFC4A4}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_SR.et"
+   "{0632CEB28B5F7451}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_MG_Opt.et"
+   "{93802ECDB1FFCB30}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_MGAB.et"
+   "{877AAB47E52B80C6}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_Rfl3.et"
+   "{BA4E8E7F904709F1}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_Rfl4.et"
+   "{594F3DB80F28719F}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_Medic.et"
+   "{32926A02E9F13930}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_Crew_Gunner.et"
+   "{E6D19DFDEE25FAF4}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_Crew.et"
+  }
+  m_sCustomNameSet "Отделение ВДВ на БТР"
+ }
+ RL3 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 2
+    m_iPlatoonCallsign 1
+    m_iSquadCallsign 2
+   }
+  }
+  coords 4687.069 238.906 14674.308
+  angles 0 29.297 0
+  m_aUnitPrefabSlots {
+   "{9FB67C73FA2CF83D}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_SL.et"
+   "{E2AE908B9FBFC4A4}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_SR.et"
+   "{2A96E4ADB1214472}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_AT.et"
+   "{26B01CE9A27196F8}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_AAT.et"
+   "{0632CEB28B5F7451}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_MG_Opt.et"
+   "{62E6E7BEE9CE17AD}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_Rfl2.et"
+   "{5FD2C2869CA29E9A}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_Rfl5.et"
+   "{594F3DB80F28719F}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_Medic.et"
+   "{F7989BE6C5BD65C6}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_Sniper.et"
+  }
+  m_sCustomNameSet "Отделение ВДВ"
+ }
+ RL4 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 3
+   }
+  }
+  coords 4749.706 238.906 14655.857
+  angles 0 29.279 0
+  m_aUnitPrefabSlots {
+   "{9FB67C73FA2CF83D}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_SL.et"
+   "{E2AE908B9FBFC4A4}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_SR.et"
+   "{2A96E4ADB1214472}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_AT.et"
+   "{26B01CE9A27196F8}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_AAT.et"
+   "{0632CEB28B5F7451}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_MG_Opt.et"
+   "{0EB2D35E550A9883}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_Rfl1.et"
+   "{BA4E8E7F904709F1}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_Rfl4.et"
+   "{594F3DB80F28719F}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_Medic.et"
+   "{F7989BE6C5BD65C6}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/dim_VDV_TVT_Sniper.et"
+  }
+  m_sCustomNameSet "Отделение ВДВ"
+ }
+ HQ2 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 1
+   }
+  }
+  coords 4691.593 238.906 14690.958
+  angles 0 -147.978 0
+  m_aUnitPrefabSlots {
+   "{3AF9FCD1A5F669AB}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/dim_VDV_Pilot.et"
+   "{B41DB2D49B8FE0A3}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/dim_VDV_Pilot_CoPilot.et"
+  }
+  m_sCustomNameSet "Пилоты"
+ }
+ HQ3 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 1
+    m_iSquadCallsign 1
+   }
+  }
+  coords 4623.622 238.906 14734.894
+  angles 0 30 0
+  m_aUnitPrefabSlots {
+   "{3AF9FCD1A5F669AB}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/dim_VDV_Pilot.et"
+   "{B41DB2D49B8FE0A3}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/dim_VDV_Pilot_CoPilot.et"
+  }
+  m_sCustomNameSet "Пилоты"
+ }
+ HQ4 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 1
+    m_iSquadCallsign 2
+   }
+  }
+  coords 4598.112 238.906 14772.891
+  angles 0 -150 0
+  m_aUnitPrefabSlots {
+   "{3AF9FCD1A5F669AB}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/dim_VDV_Pilot.et"
+  }
+  m_sCustomNameSet "Экипаж C130"
+ }
+ HQ5 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 4
+   }
+  }
+  coords 14355.431 50.906 11973.478
+  angles 0 -32.239 0
+  m_aUnitPrefabSlots {
+   "{3AF9FCD1A5F669AB}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/dim_VDV_Pilot.et"
+  }
+  m_sCustomNameSet "Пилоты"
+ }
+ RL5 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 4
+    m_iPlatoonCallsign 1
+   }
+  }
+  coords 14357.781 50.906 11974.852
+  angles 0 -33.165 0
+  m_aUnitPrefabSlots {
+   "{DC38405EA6ECA687}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/HALO/dim_HALO_VDV_SL.et"
+   "{A120ACA6C37F9A1E}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/HALO/dim_HALO_VDV_SR.et"
+   "{187D1B953465F3C7}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/HALO/dim_HALO_VDV_MG_Opt.et"
+   "{EC5BE41EAAD2FBA7}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/HALO/dim_HALO_VDV_MGAB.et"
+   "{F8A16194FE06B051}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/HALO/dim_HALO_VDV_Rfl3.et"
+   "{7169198D4E27A814}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/HALO/dim_HALO_VDV_Rfl1.et"
+   "{C59544AC8B6A3966}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/HALO/dim_HALO_VDV_Rfl4.et"
+   "{7169198D4E27A814}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/HALO/dim_HALO_VDV_Rfl1.et"
+   "{EE83ED4591AF2755}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/HALO/dim_HALO_VDV_Medic.et"
+   "{E9D74EC17A87E250}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/HALO/dim_HALO_VDV_Sniper.et"
+  }
+  m_sCustomNameSet "Разведка (HALO)"
+ }
+}
+$grp Vehicle : "{A5647958579A4149}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_repair.et" {
+ Ural4320_repair1 {
+  coords 4625.441 238.906 14685.213
+  angles 0 33.425 0
+ }
+ Ural4320_repair2 {
+  coords 4621.709 238.906 14687.828
+  angles 0 33.425 0
+ }
+}
+$grp Vehicle : "{A61E5C16E9A2161B}Prefabs/Vehicles/Wheeled/K4386/K4386.et" {
+ K1 {
+  coords 4703.972 238.906 14679.771
+  angles 0 30 0
+  m_bEnableMoveOnFreeze 1
+ }
+ K2 {
+  coords 4698.217 238.906 14683.094
+  angles 0 30 0
+  m_bEnableMoveOnFreeze 1
+ }
+}
+$grp Vehicle : "{AB5DE68E3E654FCB}Prefabs/Vehicles/Wheeled/K4386/K4386_Armed.et" {
+ K4386_Armed1 {
+  coords 4716.512 238.906 14672.489
+  angles 0 30 0
+  m_bEnableMoveOnFreeze 1
+ }
+ K4386_Armed2 {
+  coords 4711.076 238.906 14675.627
+  angles 0 30 0
+  m_bEnableMoveOnFreeze 1
+ }
+}
+Vehicle Mi8MT_unarmed_transport1 : "{DF5CCB7C0FF049F4}Prefabs/Vehicles/Helicopters/Mi8MT/Mi8MT_unarmed_transport.et" {
+ coords 14346.329 51.237 11997.757
+ angles 0 -30 0
+ m_sAttachmentGroupName "HQ5"
+ m_bEnableMoveOnFreeze 1
+}

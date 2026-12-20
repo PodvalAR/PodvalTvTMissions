@@ -1,0 +1,69 @@
+SCR_AIGroup PLUS : "{15062749E6AB45DE}Prefabs/Groups/BLUFOR/US/Regular/Group_US_Regular_PL.et" {
+ coords 7095.076 6 2540.232
+ angles 0 143.229 0
+ m_aUnitPrefabSlots +{
+  "{C278D8FBFDAA0EA7}Prefabs/Characters/Factions/BLUFOR/US/Regular/Char_US_Regular_SR.et"
+  "{D2E8C51CAABD902D}Prefabs/Characters/Factions/BLUFOR/US/Regular/Char_US_Regular_AR.et"
+  "{7FB18B47A7957C05}Prefabs/Characters/Factions/BLUFOR/US/Regular/Char_US_Regular_Medic.et"
+  "{088464049E963097}Prefabs/Characters/Factions/BLUFOR/US/Regular/Char_US_Regular_Rifle.et"
+ }
+}
+$grp Vehicle : "{3312ADBF53A16DD9}Prefabs/Vehicles/Wheeled/LAV25/LAV25_RHS.et" {
+ LAV25_RHS1 {
+  coords 7055.979 6 2506.717
+  angles 0 53.583 0
+  m_sAttachmentGroupName "crewUS1"
+ }
+ LAV25_RHS2 {
+  coords 7069.941 6 2517.533
+  angles 0 55.67 0
+  m_sAttachmentGroupName "crewUS2"
+ }
+}
+Vehicle M1151_armed_Green1 : "{36CFD2EC7644EFF2}Prefabs/Vehicles/Wheeled/M998/M1151_armed_Green.et" {
+ coords 7085.629 6 2529.221
+ angles 0 56.374 0
+ m_sAttachmentGroupName "RifleUS1"
+}
+$grp Vehicle : "{B995CA2A76E7924A}Prefabs/Vehicles/Wheeled/M998/dim_M1025_armed_M2HB1.et" {
+ dim_M1025_armed_M2HB1 {
+  coords 7095.281 6 2536.792
+  angles 0 54.388 0
+  m_sAttachmentGroupName "PLUS"
+ }
+ dim_M1025_armed_M2HB2 {
+  coords 7079.905 6 2525.194
+  angles 0 54.99 0
+  m_sAttachmentGroupName "RifleUS1"
+ }
+}
+$grp SCR_AIGroup : "{E71CAFF0C1F1CB6C}Prefabs/Groups/BLUFOR/US/Regular/Group_US_Regular_Motorized.et" {
+ crewUS1 {
+  components {
+   PS_GroupCallsignAssigner "{68C296C0889BBE2B}" {
+    m_iCompanyCallsign 1
+    m_iSquadCallsign 1
+   }
+  }
+  coords 7057.051 6 2512.539
+  angles 0 143.29 0
+ }
+ crewUS2 {
+  components {
+   PS_GroupCallsignAssigner "{68C296C0889BBE2B}" {
+    m_iCompanyCallsign 1
+   }
+  }
+  coords 7071.516 6 2522.999
+  angles 0 145.434 0
+ }
+}
+SCR_AIGroup RifleUS1 : "{EE2BCF5671083A76}Prefabs/Groups/BLUFOR/US/Regular/Group_US_Regular_Squad.et" {
+ components {
+  PS_GroupCallsignAssigner "{68C296C0889BBE2B}" {
+   m_iSquadCallsign 1
+  }
+ }
+ coords 7083.31 6 2531.958
+ angles 0 144.785 0
+}

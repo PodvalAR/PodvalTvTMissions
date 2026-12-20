@@ -1,0 +1,53 @@
+$grp PS_MissionDescription : "{3136BE42592F3B1B}PrefabsEditable/MissionDescription/EditableMissionDescription.et" {
+ _1_RULES {
+  coords -112.057 0 2075.741
+  m_sTitle "Условности Миссии"
+  m_sTextData "ВС РФ:"\
+  ""\
+  "Запрещено вывозить бензовозы из красного маркера"\
+  ""\
+  "США:"\
+  ""\
+  "..."
+  m_aVisibleForFactions {
+   "" "RHS_USAF" "RHS_AFRF"
+  }
+  m_bEmptyFactionVisibility 1
+   m_sDescriptionLayout "{B6DE04F7CF7A95DA}UI/MissionDescription/DescriptionEditableScrollable.layout"
+  m_iOrder 0
+  m_bShowForAnyFaction 1
+}
+ _2_OBJECTIVES {
+  coords -121.035 0 1985.597
+  m_sTitle "Цель Миссии"
+  m_sTextData "ВС РФ:"\
+  ""\
+  "Нужно защитить 3 бензовоза."\
+  ""\
+  "США:"\
+  ""\
+  "Нужно уничтожить 3 бензовоза."
+  m_aVisibleForFactions {
+   "" "RHS_USAF" "RHS_AFRF"
+  }
+  m_bEmptyFactionVisibility 1
+   m_sDescriptionLayout "{B6DE04F7CF7A95DA}UI/MissionDescription/DescriptionEditableScrollable.layout"
+  m_iOrder 1
+  m_bShowForAnyFaction 1
+}
+ _0_ABOUT {
+  coords 3241.678 0 149.999
+  angleX -6.695
+  angleY -23.945
+  angleZ -1.897
+  m_sTitle "Описание Миссии"
+  m_sTextData "ВС РФ закрепились в городе Суркула, они у них осталось мало топлива для отступления. США нужно уничтожить бензовозы, чтобы ВС РФ не смогли покинуть остров."
+  m_aVisibleForFactions {
+   "" "RHS_USAF" "RHS_AFRF"
+  }
+  m_bEmptyFactionVisibility 1
+   m_sDescriptionLayout "{B6DE04F7CF7A95DA}UI/MissionDescription/DescriptionEditableScrollable.layout"
+  m_iOrder 2
+  m_bShowForAnyFaction 1
+}
+}

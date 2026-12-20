@@ -1,0 +1,109 @@
+$grp SCR_AIGroup : "{38A12F484DA06BCE}Worlds/DimOchka/Kunar/TvT_Journalist_Kunar/dim_stk3.et" {
+ {
+  components {
+   PS_GroupCallsignAssigner "{68B17A477EB020B5}" {
+    m_iPlatoonCallsign 0
+    m_iSquadCallsign 2
+   }
+  }
+  coords 1445.982 300 2225.845
+  angles 0 -102.466 0
+ }
+ stk3 {
+  components {
+   PS_GroupCallsignAssigner "{68B17A477EB020B5}" {
+    m_iCompanyCallsign 4
+    m_iPlatoonCallsign 0
+   }
+  }
+  coords 1495.878 300 2187.588
+  angles 0 128.088 0
+  m_sCustomNameSet "ION STK на M1151"
+ }
+}
+$grp Vehicle : "{6CF1EEE92139A849}Prefabs/Vehicles/Wheeled/M998/M1151_armed_M2HB_ION_AP.et" {
+ M1151_armed_M2HB_ION_AP1 {
+  coords 1493.897 300.096 2180.222
+  angles -1.262 -139.367 0.096
+  m_sAttachmentGroupName "stk3"
+ }
+ M1151_armed_M2HB_ION_AP2 {
+  coords 1498.612 300.094 2185.798
+  angles 0 -139.367 0
+  m_sAttachmentGroupName "stk3"
+ }
+}
+SCR_AIGroup : "{963AB6930837A26F}Prefabs/Groups/INDFOR/RHS_ION/dim_ION_HQ.et" {
+ coords 1441.12 300 2257.41
+ angles 0 -94.764 0
+}
+$grp SCR_AIGroup : "{B1695751FD81738B}Worlds/DimOchka/Kunar/TvT_Journalist_Kunar/dim_stk1.et" {
+ {
+  coords 1442.497 300 2246.776
+  angles 0 -96.367 0
+ }
+ {
+  components {
+   PS_GroupCallsignAssigner "{68B17A4778D2B8BD}" {
+    m_iCompanyCallsign 3
+   }
+  }
+  coords 1474.009 300 2172.262
+  angles 0 173.633 0
+ }
+ stk2 {
+  components {
+   PS_GroupCallsignAssigner "{68B17A4778D2B8BD}" {
+    m_iCompanyCallsign 2
+    m_iSquadCallsign 1
+   }
+  }
+  coords 1492.469 300 2142.285
+  angles 0 -90.686 0
+  m_aUnitPrefabSlots {
+   "{DA5C3C91B94EB0E4}Prefabs/Characters/Factions/INDFOR/RHS_ION/Semi-Elite/4x/dim_ION_STK_SL_3_4x.et"
+   "{222957B2ACBAC293}Prefabs/Characters/Factions/INDFOR/RHS_ION/Semi-Elite/4x/dim_ION_STK_Rifleman_1_NoSD.et"
+  }
+  m_sCustomNameSet "ION STK на ЗУ-23"
+ }
+ stk {
+  components {
+   PS_GroupCallsignAssigner "{68B17A4778D2B8BD}" {
+    m_iCompanyCallsign 2
+   }
+  }
+  coords 1425.86 300.026 2214.349
+  angles 0 179.314 0
+  m_aUnitPrefabSlots {
+   "{1735FC41FA08006F}Prefabs/Characters/Factions/INDFOR/RHS_ION/Semi-Elite/4x/dim_ION_STK_SL_1_4x.et"
+   "{29C2D03D7A1F37FF}Prefabs/Characters/Factions/INDFOR/RHS_ION/Semi-Elite/4x/dim_ION_STK_Rifleman_3_NoSD.et"
+  }
+  m_sCustomNameSet "ION STK на ЗУ-23"
+ }
+}
+$grp SCR_AIGroup : "{DD3D63B14145FCA5}Worlds/DimOchka/Kunar/TvT_Journalist_Kunar/dim_stk2.et" {
+ {
+  coords 1443.624 300 2236.449
+  angles 0 -97.904 0
+ }
+ {
+  components {
+   PS_GroupCallsignAssigner "{68B17A477EB020B5}" {
+    m_iCompanyCallsign 3
+   }
+  }
+  coords 1484.336 300 2173.389
+  angles 0 172.096 0
+ }
+}
+$grp Vehicle : "{FD109F3702AAB393}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_ZU23.et" {
+ Ural4320_ZU1 {
+  coords 1425.458 300.023 2210.236
+  angles 0 90 0
+  m_sAttachmentGroupName "stk"
+ }
+ Ural4320_ZU2 {
+  coords 1488.346 300 2145.164
+  m_sAttachmentGroupName "stk2"
+ }
+}

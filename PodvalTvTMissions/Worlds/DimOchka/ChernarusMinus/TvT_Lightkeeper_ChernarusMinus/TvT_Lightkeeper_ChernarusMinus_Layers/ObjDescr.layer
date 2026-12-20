@@ -1,0 +1,64 @@
+$grp PS_MissionDescription : "{3136BE42592F3B1B}PrefabsEditable/MissionDescription/EditableMissionDescription.et" {
+ {
+  coords 6876.31 5.565 6301.583
+  m_sTitle "Правила и доп. информация"
+  m_sTextData "<h>ПРАВИЛА</h><hr/>"\
+  "1. Смотрителю запрещено покидать территорию острова.<hr/>"\
+  "<color=#9aa3b2><b>Дополнительно:</b> смерть надо подтвердить.</color>"
+  m_aVisibleForFactions {
+   "RHS_AFRF"
+   "RHS_USAF"
+   "RHS_ION"
+   ""
+  }
+  m_bEmptyFactionVisibility 1
+ }
+ {
+  coords 6876.31 5.565 6301.583
+  m_sTitle "Обстановка и задачи"
+  m_sDescriptionLayout "{B6DE04F7CF7A95DA}UI/MissionDescription/DescriptionEditableScrollable.layout"
+  m_sTextData "<h>Сюжет</h><hr/>"\
+  "<color=#00bc63><b>Чернорусь</b></color><gap/>"\
+  "После начала конфликта в Черноруси <link=vip:3>остров</link>, соединённый с материком единственным мостом, превратился в убежище влиятельного человека, известного как Смотритель. Сам мост представляет собой настоящее кладбище техники ООН - уничтоженные бронеавтомобили \"Тигр\", БТР \"Бумеранг\" и остатки миротворческих укреплений напоминают о боях, которые здесь проходили ранее."\
+  ""\
+  "<link=HQ:3>Российский миротворческий контингент</link> заинтересовался деятельностью Смотрителя, подозревая его в причастности к утечке секретных документов о происходящем в регионе. Приняв решение захватить или ликвидировать его, ВС РФ начинают подготовку операции."\
+  ""\
+  "Предупреждённый о готовящемся нападении, Смотритель задействует свои связи и нанимает элитное подразделение ЧВК \"ИОН\". Теперь им совместно с личной охраной предстоит защитить остров и не допустить захвата своего нанимателя.<hr/>"\
+  "<h>Задачи РФ</h><gap/>"\
+  "1. Ликвидировать <link=vip:3>смотрителя</link>.<br/><hr/>"\
+  "<h>Задачи ИОН и Свиты</h><gap/>"\
+  "1. Недопустить ликвидацию <link=vip:3>смотрителя</link>.<hr/>"
+  m_aVisibleForFactions {
+   "RHS_AFRF"
+   "RHS_USAF"
+   "RHS_ION"
+   ""
+  }
+  m_bEmptyFactionVisibility 1
+ }
+}
+$grp PS_Objective : "{A4F0B4846EF850C4}Prefabs/Objective/Objective.et" {
+ AFRF_WIN {
+  coords 6927.594 8.248 6204.361
+  m_sTitle "Смотритель маяка ликвидирован"
+  m_sFactionKey "RHS_AFRF"
+ }
+ ION_WIN {
+  coords 6927.594 8.248 6204.361
+  m_sTitle "Смотритель маяка жив"
+  m_sFactionKey "RHS_ION"
+ }
+ USAF_WIN {
+  coords 6927.594 8.248 6204.361
+  m_sTitle "Смотритель маяка жив"
+  m_sFactionKey "RHS_USAF"
+ }
+}
+GenericEntity : "{E6FC6DD69FA3479F}Prefabs/System/DRG_MissionEndTimerPrefab.et" {
+ components {
+  DRG_MissionEndTimerComponent "{651B0839B21B3BBF}" {
+   m_iMissionTime 2700
+  }
+ }
+ coords 5547.709 15.194 4020.56
+}

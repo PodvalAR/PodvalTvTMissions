@@ -1,24 +1,13 @@
 $grp PS_MissionDescription : "{3136BE42592F3B1B}PrefabsEditable/MissionDescription/EditableMissionDescription.et" {
  {
   coords 6876.31 5.565 6301.583
-  m_sTitle "Правила и задачи"
-  m_sDescriptionLayout "{41DAF7B7061DC0BC}UI/MissionDescription/DescriptionEditable.layout"
-  m_sTextData "ПРАВИЛА:"\
-  "1. Правила проекта."\
-  ""\
-  "ЗАДАЧИ:"\
-  "• РФ: "\
-  " 1. Захватить северную часть Гачево;"\
-  " 2. Захватить южную часть Гачево."\
-  ""\
-  "• Бандиты:"\
-  " 1. Удержать северную часть Гачево;"\
-  " 2. Удержать южную часть Гачево."\
-  ""\
-  "ДОПОЛНИТЕЛЬНО:"\
+  m_sTitle "Правила и доп. информация"
+  m_sTextData "<h>ПРАВИЛА</h><hr/>"\
+  "1. Запрещено залазить на деревья и крыши домов.<hr/>"\
+  "<color=#9aa3b2><b>Дополнительно:</b>"\
   "1. Для захвата надо поменять флаг в двух точках;"\
   "2. По желанию КС Банды (Жорик Толстый) может сдаться в плен;"\
-  "3. Смена флага 15 секунд."
+  "3. Смена флага 15 секунд.</color>"
   m_aVisibleForFactions {
    "RHS_AFRF"
    "Ses_NAPA"
@@ -29,12 +18,19 @@ $grp PS_MissionDescription : "{3136BE42592F3B1B}PrefabsEditable/MissionDescripti
  }
  {
   coords 6876.31 5.565 6301.583
-  m_sTitle "Обстановка"
+  m_sTitle "Обстановка и задачи"
   m_sDescriptionLayout "{B6DE04F7CF7A95DA}UI/MissionDescription/DescriptionEditableScrollable.layout"
-  m_sTextData "2014 г."\
+  m_sTextData "<h>Сюжет</h><hr/>"\
+  "<color=#00bc63><b>2014 г.</b></color><gap/>"\
   "Небольшое село Гачево оказалось под контролем вооружённой банды под руководством криминального авторитета Жорика Толстого. Вооружённые люди захватили административные здания, установили контроль над основными улицами и фактически вытеснили местную полицию. Попытки правоохранительных органов восстановить порядок не увенчались успехом, а ситуация продолжила стремительно ухудшаться."\
   ""\
-  "В связи с невозможностью силами местной полиции подавить вооружённый мятеж к операции привлекли спецподразделение ФСБ \"Альфа\". Перед бойцами поставлена задача взять село под контроль, нейтрализовать вооружённые формирования и задержать Жорика Толстого."
+  "В связи с невозможностью силами местной полиции подавить вооружённый мятеж к операции привлекли спецподразделение ФСБ \"Альфа\". Перед бойцами поставлена задача взять село под контроль, нейтрализовать вооружённые формирования и задержать Жорика Толстого.<hr/>"\
+  "<h>Задачи РФ</h><gap/>"\
+  " 1. Захватить <link=flag1:3>северную часть Гачево</link>;"\
+  " 2. Захватить <link=flag2:3>южную часть Гачево</link>.<hr/>"\
+  "<h>Задачи НАПА</h><gap/>"\
+  " 1. Удержать <link=flag1:3>северную часть Гачево</link>;"\
+  " 2. Удержать <link=flag2:3>южную часть Гачево</link>.<gap/><hr/>"
   m_aVisibleForFactions {
    "RHS_AFRF"
    "Ses_NAPA"
@@ -45,7 +41,7 @@ $grp PS_MissionDescription : "{3136BE42592F3B1B}PrefabsEditable/MissionDescripti
  }
 }
 $grp GenericEntity : "{41CA4A143FE5433E}PrefabsEditable/Auto/Structures/Military/Flags/FlagPole_02_V1_NAPA_Editable.et" {
- {
+ flag1 {
   components {
    SCR_FlagComponent "{5E3C95A1E1EE9681}" {
     m_aObjectiveNames {
@@ -66,7 +62,7 @@ $grp GenericEntity : "{41CA4A143FE5433E}PrefabsEditable/Auto/Structures/Military
   coords 7973.599 16.1 1993.085
   angles 0 45 -45
  }
- {
+ flag2 {
   components {
    SCR_FlagComponent "{5E3C95A1E1EE9681}" {
     m_aObjectiveNames {

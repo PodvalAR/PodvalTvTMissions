@@ -1,0 +1,349 @@
+GenericEntity : "{043E79FFEA4DF170}Prefabs/Custom/Static_Vechicle/fordik_jeepek/ford_pickup1.et" {
+ coords 13308.224 32.945 12962.805
+ angles 0 6.176 0
+}
+GenericEntity : "{28B3993DEB389D10}Prefabs/Custom/Static_Vechicle/SARKA_dead_qwerty/SARKA_dead_qwerty2.et" {
+ coords 13332.827 32.875 12998.745
+ angles 0 28.964 0
+}
+Vehicle LAVKA : "{3312ADBF53A16DD9}Prefabs/Vehicles/Wheeled/LAV25/LAV25_RHS.et" {
+ components {
+  SCR_FuelManagerComponent "{5622A70CD78A9E2C}" {
+   FuelNodes {
+    SCR_FuelNode "{5622A70CD4036C5A}" {
+     m_fInitialFuelTankState 0
+    }
+   }
+  }
+ }
+ coords 16061.961 25.541 3111.188
+}
+GenericEntity : "{3B080CE48118AA31}Prefabs/Custom/Static_Vechicle/UAZIK_dead_popa/UAZIK_dead_popa1.et" {
+ coords 13343.22 32.936 13030.826
+ angles 0 -150.615 0
+}
+$grp GenericEntity : "{3D78D7D606FF9818}PrefabsEditable/Auto/Structures/Military/Flags/E_FlagPole_NoCapture.et" {
+ flag1 {
+  coords 15534.914 75.223 1387.115
+ }
+ flag2 {
+  coords 15705.042 76.119 1219.175
+ }
+ flag3 {
+  coords 15780.316 76.056 1465.446
+ }
+ flag4 {
+  coords 15671.792 76.145 1464.526
+ }
+}
+GenericEntity : "{44E7ADDD57FC123E}Prefabs/Custom/Static_Vechicle/SARKA_dead_qwerty/SARKA_dead_qwerty1.et" {
+ coords 13316.784 32.931 12954.486
+ angles 0.206 -152.527 -0.397
+}
+GenericEntity : "{575C38043DDC251F}Prefabs/Custom/Static_Vechicle/UAZIK_dead_popa/UAZIK_dead_popa2.et" {
+ coords 13356.623 32.875 13007.235
+ angles 0 -159.603 0
+}
+GenericEntity : "{592E8C59C778A189}Prefabs/System/GUB_ZoneControlBetweenFactionsPrefab.et" {
+ components {
+  GUB_ZoneControlComponent "{66E34DFE0E54C4B7}" {
+   m_aControlLogics {
+    GUB_ZoneControlLogic "{69F4ABD0C13CC2CA}" {
+     m_bAdvanceGameStage 1
+     m_sSuccessObjectiveNames {
+      "AFRF_WIN"
+     }
+     m_sFailedObjectiveNames {
+      "USAF_WIN"
+     }
+     m_sMessage "Логистический пункт \"Мотыка\" захвачен"
+     m_Timer GUB_ZoneControlTimer "{69F4ABD0C2942D8E}" {
+      timeToComplete 150
+     }
+     m_ZoneController GUB_ZoneController "{69F4ABD0CD09E009}" {
+      m_sZoneEntityName "capture"
+     }
+     m_FlagController GUB_FlagController "{69F4ABD0CE2CC267}" {
+      m_aFlagNames {
+       "flag1"
+       "flag2"
+       "flag3"
+       "flag4"
+      }
+      m_fStartFactionKey "RHS_USAF"
+      m_fEndFactionKey "RHS_AFRF"
+     }
+     m_aConditions {
+      GUB_ZoneControlBetweenFactionsCondition "{69F4ABD0CB823B14}" {
+       m_sFirstFactionKey "RHS_AFRF"
+       m_sSecondFactionKey "RHS_USAF"
+       m_fComparisonMultiplier 2
+       m_iOperator GREATER
+      }
+     }
+    }
+   }
+  }
+ }
+ coords 403.473 54.19 6769.772
+}
+$grp GenericEntity : "{73A46049FBF50671}Prefabs/Custom/Static_Vechicle/HMMWV_US_STATIC/hmmwv_wreck.et" {
+ {
+  coords 13317.085 32.906 12976.301
+  angles 0 -1.351 0
+ }
+ {
+  coords 13312.817 32.906 12968.231
+  angles 0 43.338 0
+ }
+}
+GenericEntity : "{91991AEB147C0F3B}Prefabs/System/DRG_RandomSpawnPrefab.et" {
+ components {
+  DRG_RandomSpawnComponent "{66295E1A338BA9CE}" {
+   m_TargetEntity "LAVKA"
+   m_MarkerEntities {
+    "ONE"
+    "TWO"
+    "THREE"
+   }
+   m_PrefabResources {
+    ""
+   }
+  }
+ }
+ coords 16088.684 22.717 3108.255
+}
+$grp PolylineShapeEntity : "{BD11B8FAA469D169}Prefabs/PolyZone/PolyZone.et" {
+ capture {
+  components {
+   PS_PolyZone "{60E90266F25533F6}" {
+    m_cPolygonColor 0.875 0.655 0.655 1
+    m_fPolygonUVScale 0.44
+    m_cPolygonBorderColor 0.561 0.071 0.071 1
+    m_aVisibleForFactions {
+     "RHS_USAF"
+     "RHS_AFRF"
+     ""
+    }
+   }
+  }
+  coords 15744.048 64.156 1470.661
+  Points {
+   ShapePoint "{6B0D39C3750CA18D}" {
+    Position 36.855 -0.781 -4.511
+   }
+   ShapePoint "{6B0D39C377CC38AE}" {
+    Position 34.047 0.375 -28.434
+   }
+   ShapePoint "{6B0D39C3764A644E}" {
+    Position 23.594 0.375 -98.33
+   }
+   ShapePoint "{6B0D39C370873236}" {
+    Position 12.08 0.375 -173.365
+   }
+   ShapePoint "{6B0D39C3739FB4D0}" {
+    Position 3.791 0.375 -230.48
+   }
+   ShapePoint "{6B0D39C372298F18}" {
+    Position -6.655 0 -286.715
+   }
+   ShapePoint "{6B0D39C37C21FD22}" {
+    Position -114.08 0.32 -209.481
+   }
+   ShapePoint "{6B0D39C37EF2C540}" {
+    Position -182.762 0.138 -158.057
+   }
+   ShapePoint "{6B0D39C37914894D}" {
+    Position -220.597 0.02 -129.294
+   }
+   ShapePoint "{6B0D39C37860C40B}" {
+    Position -246.203 -0.046 -108.286
+   }
+   ShapePoint "{6B0D39C3865EBBB6}" {
+    Position -187.303 2.131 -60.537
+   }
+   ShapePoint "{6B0D39C381432708}" {
+    Position -165.865 3.251 -42.749
+   }
+   ShapePoint "{6B0D39C38068F068}" {
+    Position -148.792 2.987 -28.311
+   }
+   ShapePoint "{6B0D39C383B19328}" {
+    Position -141.55 2.749 -22.348
+   }
+   ShapePoint "{6B0D39C38340A249}" {
+    Position -132.014 2.419 -16.682
+   }
+   ShapePoint "{6B0D39C382949315}" {
+    Position -121.694 1.887 -12.908
+   }
+   ShapePoint "{6B0D39C382540F4B}" {
+    Position -104.806 1.085 -8.288
+   }
+   ShapePoint "{6B0D39C38D07DFFA}" {
+    Position -69.622 0.387 -0.199
+   }
+   ShapePoint "{6B0D39C38CEF088E}" {
+    Position -52.615 0.193 1.805
+   }
+   ShapePoint "{6B0D39C38FE3D195}" {
+    Position -34.147 0.062 4.098
+   }
+  }
+ }
+ {
+  components {
+   PS_PolyZone "{60E90266F25533F6}" {
+    m_cPolygonColor 0.376 0.471 0.749 1
+    m_fPolygonUVScale 0.44
+    m_cPolygonBorderColor 0 0.125 0.502 1
+    m_aVisibleForFactions {
+     "RHS_USAF"
+     "RHS_AFRF"
+     ""
+    }
+   }
+  }
+  coords 12560.611 3.994 2292.637
+  Points {
+   ShapePoint "{6B0D39EEF92467A3}" {
+    Position -55.717 4.576 13.57
+   }
+   ShapePoint "{6B0D39EEF9171BA4}" {
+    Position -76.78 3.63 53.432
+   }
+   ShapePoint "{6B0D39EEF8A54FD3}" {
+    Position -64.253 3.167 88.02
+   }
+   ShapePoint "{6B0D39EEF804FF9E}" {
+    Position -31.844 2.486 118.607
+   }
+   ShapePoint "{6B0D39EEF87FCFB1}" {
+    Position 16.888 3.069 133.342
+   }
+   ShapePoint "{6B0D39EEFB8BA559}" {
+    Position 41.226 -2.553 100.697
+   }
+   ShapePoint "{6B0D39EEFBCE5758}" {
+    Position 55.645 -1.846 77.065
+   }
+   ShapePoint "{6B0D39EEFB02D54B}" {
+    Position 54.281 -0.107 41.85
+   }
+   ShapePoint "{6B0D39EEFB5FDD88}" {
+    Position 43.467 -1.734 14.571
+   }
+  }
+ }
+ {
+  components {
+   PS_PolyZone "{60E90266F25533F6}" {
+    m_cPolygonColor 0.376 0.471 0.749 1
+    m_fPolygonUVScale 0.44
+    m_cPolygonBorderColor 0 0.125 0.502 1
+    m_aVisibleForFactions {
+     "RHS_USAF"
+     "RHS_AFRF"
+     ""
+    }
+   }
+  }
+  coords 14399.854 52.194 3363.665
+  Points {
+   ShapePoint "{6B0D39E908B8D5A0}" {
+    Position -45.028 -3.921 32.667
+   }
+   ShapePoint "{6B0D39E908ED4A2A}" {
+    Position -81.462 -7.816 97.132
+   }
+   ShapePoint "{6B0D39E908D92229}" {
+    Position -60.651 -5.43 125.89
+   }
+   ShapePoint "{6B0D39E90BB2E219}" {
+    Position 5.77 -0.575 128.104
+   }
+   ShapePoint "{6B0D39E90BE5390D}" {
+    Position 45.981 1.116 127.497
+   }
+   ShapePoint "{6B0D39E90BD1D963}" {
+    Position 60.424 1.132 81.408
+   }
+   ShapePoint "{6B0D39E90AB64478}" {
+    Position 70.239 1.182 42.663
+   }
+   ShapePoint "{6B0D39E90AFE1ABD}" {
+    Position 43.964 0.73 -9.273
+   }
+   ShapePoint "{6B0D39E90A6A9A5F}" {
+    Position 35.207 0.744 -20.379
+   }
+  }
+ }
+ {
+  components {
+   PS_PolyZone "{60E90266F25533F6}" {
+    m_cPolygonColor 0.376 0.471 0.749 1
+    m_fPolygonUVScale 0.44
+    m_cPolygonBorderColor 0 0.125 0.502 1
+    m_aVisibleForFactions {
+     "RHS_USAF"
+     "RHS_AFRF"
+     ""
+    }
+   }
+  }
+  coords 13016.479 17.212 2967.422
+  Points {
+   ShapePoint "{6B0D39E9196BD3F7}" {
+    Position -29.003 0.083 -18.087
+   }
+   ShapePoint "{6B0D39E918A4CC2C}" {
+    Position -74.901 2.232 -38.501
+   }
+   ShapePoint "{6B0D39E9187EDEA0}" {
+    Position -110.72 -1.415 -36.463
+   }
+   ShapePoint "{6B0D39E91BB4A4E5}" {
+    Position -119.747 4.791 12.587
+   }
+   ShapePoint "{6B0D39E91BEA7062}" {
+    Position -140.887 -0.003 73.037
+   }
+   ShapePoint "{6B0D39E91BD017C5}" {
+    Position -97.675 -2.785 102.064
+   }
+   ShapePoint "{6B0D39E91B3C3D22}" {
+    Position -46.748 -2.545 79.207
+   }
+   ShapePoint "{6B0D39E91A8690D5}" {
+    Position -12.847 0.031 47.952
+   }
+  }
+ }
+}
+$grp PS_ManualMarker : "{CD85ADE9E0F54679}PrefabsEditable/Markers/EditableMarker.et" {
+ ONE {
+  coords 14435.869 53.028 3393.866
+  angles 0 0 0
+ }
+ TWO {
+  coords 12993.477 15.851 2988.455
+  angles 0 -63.985 0
+ }
+ THREE {
+  coords 12592.252 2.371 2314.011
+  angles 1.096 -75.012 -0.633
+ }
+}
+GenericEntity : "{D3084912ACDF7390}Prefabs/Custom/Static_Vechicle/UAZ452_dead_emae/UAZ452_dead_green.et" {
+ coords 13358.194 32.889 13041.271
+ angles 0 32.409 0
+}
+GenericEntity : "{F0A7D02A152C90E1}Prefabs/Custom/m923a1BOOOM.et" {
+ coords 13305.194 33.022 12954.535
+ angles 0 29.689 0
+}
+GenericEntity : "{F625F74BCD8C697E}Prefabs/Custom/Static_Vechicle/kopinka/kopinka_wreck.et" {
+ coords 13359.113 32.706 13025.956
+ angles 0 120.233 0
+}

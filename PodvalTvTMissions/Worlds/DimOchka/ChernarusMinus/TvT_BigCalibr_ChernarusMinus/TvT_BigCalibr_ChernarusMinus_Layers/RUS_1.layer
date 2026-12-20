@@ -1,0 +1,271 @@
+$grp Vehicle : "{3B899AC9449C35F0}Prefabs/Vehicles/Wheeled/K17/APC_K17_unarmed.et" {
+ APC_K17_unarmed2 {
+  coords 8534.08 357.72 6664.224
+  angles 1.946 -49.948 0.467
+  m_sAttachmentGroupName "rusik4"
+ }
+ APC_K17_unarmed3 {
+  coords 8520.531 358.156 6677.224
+  angles 0 -42.672 0
+  m_sAttachmentGroupName "rusik3"
+ }
+}
+$grp Vehicle : "{7D2E5A1C9B3F4E61}Prefabs/Vehicles/Wheeled/Malva_EA/Malva_EA.et" {
+ Malva_EA1 {
+  components {
+   SCR_UniversalInventoryStorageComponent "{59168B38F20DFF74}" {
+    MultiSlots {
+     MultiSlotConfiguration "{5A60D38E3CF4827A}" {
+      SlotTemplate InventoryStorageSlot Bandages {
+       Prefab "{C7CDE1D7E0EEC5D8}Prefabs/Items/Stuff/SecretDocuments_Community.et"
+      }
+      NumSlots 1
+     }
+    }
+   }
+  }
+  coords 8572.697 353.643 6618.414
+  angles -3.535 34.394 5.147
+ }
+ Malva_EA2 {
+  components {
+   SCR_UniversalInventoryStorageComponent "{59168B38F20DFF74}" {
+    MultiSlots {
+     MultiSlotConfiguration "{5A60D38E3CF4827A}" {
+      SlotTemplate InventoryStorageSlot Bandages {
+       Prefab "{C7CDE1D7E0EEC5D8}Prefabs/Items/Stuff/SecretDocuments_Community.et"
+      }
+      NumSlots 1
+     }
+    }
+   }
+  }
+  coords 8580.85 352.751 6612.767
+  angles -3.535 34.394 5.147
+ }
+}
+Vehicle GAZ_TIGR_v2_KORD_SPP_Green1 : "{9FC44F13DA051AF1}Prefabs/Vehicles/Wheeled/TIGR/KORD/GAZ_TIGR_v2_KORD_SPP_Green.et" {
+ coords 8508.988 357.77 6690.171
+ angles -3.934 -36.796 0.709
+}
+$grp Vehicle : "{A61E5C16E9A2161A}Prefabs/Vehicles/Wheeled/K4386/K4386.et" {
+ K1 {
+  coords 5236.217 305.441 5500.249
+  angles -0.876 -78.02 -0.186
+  m_sAttachmentGroupName "rusik"
+ }
+ K2 {
+  coords 5247.133 305.5 5497.569
+  angles 0 -76.549 0
+  m_sAttachmentGroupName "RUS"
+ }
+}
+$grp Vehicle : "{E5FE9FFC9ED44048}Prefabs/Vehicles/Wheeled/K17/APC_K17_nopt.et" {
+ APC_K17_nopt2 {
+  coords 8546.198 357.063 6653.612
+  angles 4.455 -48.896 0.329
+  m_sAttachmentGroupName "RUS1"
+ }
+ APC_K17_nopt3 {
+  coords 5219.048 305.464 5505.724
+  angles 0.253 -73.559 -0.859
+  m_sAttachmentGroupName "RUS3"
+ }
+}
+$grp SCR_AIGroup : "{EB131DDF464F90FD}Prefabs/Groups/OPFOR/RHS_AFRF/Regular/Group_RHS_AFRF_Regular_Squad.et" {
+ rusik3 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 2
+   }
+  }
+  coords 8502.988 357.668 6688.447
+  angles -2.06 51.853 -4.064
+  m_aUnitPrefabSlots {
+   "{0D176DE17DEA15F2}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_SL.et"
+   "{700F81191879296B}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_SR.et"
+   "{B837F53F36E7A9BD}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_AT.et"
+   "{AD8A207768A10E5A}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_MG_Opt.et"
+   "{980CEB82B8461BD2}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Rfl4.et"
+   "{52B1F2B87C2D3467}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Medic.et"
+   "{5C20752326431FCD}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Sniper.et"
+  }
+  m_sCustomNameSet "Отделение ВС РФ на К17 \"Бумеранг\" (Невооруженный)"
+ }
+ RUS3 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 3
+   }
+  }
+  coords 5214.8 305.499 5502.44
+  angles 0 17.335 0
+  m_aUnitPrefabSlots {
+   "{0D176DE17DEA15F2}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_SL.et"
+   "{700F81191879296B}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_SR.et"
+   "{B837F53F36E7A9BD}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_AT.et"
+   "{9287D086DA9BC5FC}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_AAT.et"
+   "{AD8A207768A10E5A}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_MG_Opt.et"
+   "{2CF0B6A37D0B8AA0}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Rfl1.et"
+   "{A538CEBACD2A92E5}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Rfl3.et"
+   "{F8F5DF9F36B961A6}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/Char_RHS_AFRF_Regular_CC.et"
+   "{C71B7D7DEAD5B6F3}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/Char_RHS_AFRF_Regular_Crew.et"
+  }
+  m_sCustomNameSet "Отделение ВС РФ на К17 \"Бумеранг\""
+ }
+ rusik4 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 2
+    m_iPlatoonCallsign 1
+    m_iSquadCallsign 1
+   }
+  }
+  coords 8527.631 357.854 6663.02
+  angles 0 43.723 0
+  m_aUnitPrefabSlots {
+   "{0D176DE17DEA15F2}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_SL.et"
+   "{700F81191879296B}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_SR.et"
+   "{B837F53F36E7A9BD}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_AT.et"
+   "{9287D086DA9BC5FC}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_AAT.et"
+   "{AD8A207768A10E5A}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_MG_Opt.et"
+   "{40A48243C1CF058E}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Rfl2.et"
+   "{A538CEBACD2A92E5}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Rfl3.et"
+   "{52B1F2B87C2D3467}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Medic.et"
+   "{5C20752326431FCD}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Sniper.et"
+  }
+  m_sCustomNameSet "Отделение ВС РФ на К17 \"Бумеранг\" (Невооруженный)"
+ }
+ RUS2 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 1
+   }
+  }
+  coords 8503.529 358.91 6678.835
+  angles 0 128.566 0
+  m_aUnitPrefabSlots {
+   "{F8F5DF9F36B961A6}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/Char_RHS_AFRF_Regular_CC.et"
+   "{C71B7D7DEAD5B6F3}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/Char_RHS_AFRF_Regular_Crew.et"
+   "{C71B7D7DEAD5B6F3}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/Char_RHS_AFRF_Regular_Crew.et"
+  }
+  m_sCustomNameSet "Экипаж Т-90М2"
+ }
+ hq {
+  coords 8587.281 352.187 6611.641
+  angles 0 -51.862 0
+  m_aUnitPrefabSlots {
+   "{7551E181CE4C6845}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/dim_VDV_Officer.et"
+   "{0D176DE17DEA15F2}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_SL.et"
+   "{A538CEBACD2A92E5}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Rfl3.et"
+   "{980CEB82B8461BD2}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Rfl4.et"
+  }
+  m_sCustomNameSet "Командир роты с экипажем 2С43 \"Мальва\""
+ }
+ rusik5 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 2
+    m_iPlatoonCallsign 1
+   }
+  }
+  coords 8514.122 358.274 6676.375
+  angles 0 47.588 0
+  m_aUnitPrefabSlots {
+   "{0D176DE17DEA15F2}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_SL.et"
+   "{700F81191879296B}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_SR.et"
+   "{B837F53F36E7A9BD}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_AT.et"
+   "{9287D086DA9BC5FC}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_AAT.et"
+   "{AD8A207768A10E5A}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_MG_Opt.et"
+   "{980CEB82B8461BD2}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Rfl4.et"
+   "{7D90A77BB4A38CB9}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Rfl5.et"
+   "{52B1F2B87C2D3467}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Medic.et"
+   "{5C20752326431FCD}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Sniper.et"
+  }
+  m_sCustomNameSet "Отделение ВС РФ на К17 \"Бумеранг\" (Невооруженный)"
+ }
+ RUS {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 3
+    m_iPlatoonCallsign 1
+   }
+  }
+  coords 5232.973 305.386 5496.75
+  angles 0 12.896 0
+  m_aUnitPrefabSlots {
+   "{0D176DE17DEA15F2}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_SL.et"
+   "{700F81191879296B}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_SR.et"
+   "{B837F53F36E7A9BD}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_AT.et"
+   "{9287D086DA9BC5FC}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_AAT.et"
+   "{AD8A207768A10E5A}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_MG_Opt.et"
+   "{2CF0B6A37D0B8AA0}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Rfl1.et"
+   "{A538CEBACD2A92E5}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Rfl3.et"
+   "{52B1F2B87C2D3467}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Medic.et"
+  }
+  m_sCustomNameSet "Отделение ВС РФ на К4386 \"Тайфун-ВДВ\""
+ }
+ RUS1 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 2
+    m_iPlatoonCallsign 2
+   }
+  }
+  coords 8540.21 357.278 6651.308
+  angles -1.01 41.176 3.868
+  m_aUnitPrefabSlots {
+   "{0D176DE17DEA15F2}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_SL.et"
+   "{700F81191879296B}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_SR.et"
+   "{B837F53F36E7A9BD}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_AT.et"
+   "{9287D086DA9BC5FC}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_AAT.et"
+   "{AD8A207768A10E5A}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_MG_Opt.et"
+   "{980CEB82B8461BD2}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Rfl4.et"
+   "{2CF0B6A37D0B8AA0}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Rfl1.et"
+   "{F8F5DF9F36B961A6}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/Char_RHS_AFRF_Regular_CC.et"
+   "{C71B7D7DEAD5B6F3}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/Char_RHS_AFRF_Regular_Crew.et"
+  }
+  m_sCustomNameSet "Отделение ВС РФ на К17 \"Бумеранг\""
+ }
+ rusik2 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iSquadCallsign 1
+   }
+  }
+  coords 8571.495 353.926 6627.122
+  angles -5.43 124.295 -1.54
+  m_aUnitPrefabSlots {
+   "{0D176DE17DEA15F2}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_SL.et"
+   "{40A48243C1CF058E}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Rfl2.et"
+   "{980CEB82B8461BD2}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Rfl4.et"
+  }
+  m_sCustomNameSet "Экипаж 2С43 \"Мальва\""
+ }
+ rusik {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 3
+    m_iPlatoonCallsign 1
+    m_iSquadCallsign 1
+   }
+  }
+  coords 5251.839 305.527 5500.019
+  angles 0 -165.609 0
+  m_aUnitPrefabSlots {
+   "{0D176DE17DEA15F2}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_SL.et"
+   "{700F81191879296B}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_SR.et"
+   "{B837F53F36E7A9BD}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_AT.et"
+   "{9287D086DA9BC5FC}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_AAT.et"
+   "{980CEB82B8461BD2}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Rfl4.et"
+   "{7D90A77BB4A38CB9}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Rfl5.et"
+   "{52B1F2B87C2D3467}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Medic.et"
+   "{5C20752326431FCD}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Regular/dim_Regular/dim_VDV_R_Sniper.et"
+  }
+  m_sCustomNameSet "Отделение ВС РФ на К4386 \"Тайфун-ВДВ\""
+ }
+}
+RHS_Tank T90M2_base1 : "{F9137C80D7F169FF}Prefabs/Vehicles/Tracked/T90M2/T90M2_base.et" {
+ coords 8506.796 358.656 6674.834
+ angles -3.019 40.903 2.116
+}

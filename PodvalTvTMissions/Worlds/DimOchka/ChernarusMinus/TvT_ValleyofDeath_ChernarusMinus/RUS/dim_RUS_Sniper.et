@@ -1,0 +1,33 @@
+SCR_ChimeraCharacter : "{521E2A1EFF0ACB29}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_Sniper.et" {
+ ID "520EC961A090B1EE"
+ components {
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Jacket {
+     Prefab "{D16546D63B70C432}Prefabs/Characters/Uniforms/VKPO/dim_Field_Jacket_VKPO_VDV.et"
+    }
+    LoadoutSlotInfo ArmoredVest {
+     Prefab "{5240300F9A34BDD5}Prefabs/Characters/Vests/Vest_Ratnik_6B45/dim_Vest_Ratnik_6B45.et"
+    }
+    LoadoutSlotInfo Pants {
+     Prefab "{8EF93CC5575CFD4B}Prefabs/Characters/Uniforms/VKPO/Field_Pants_VKPO.et"
+    }
+    LoadoutSlotInfo Boots {
+     Prefab "{7C828AB80ED1D9B0}Prefabs/Characters/Footwear/Boots_Faradey_906/Footware_Faradey_906.et"
+    }
+   }
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{68A2CC320EE0CC0E}" {
+     TargetStorage "Pants/Field_Pants_VKPO.et"
+    }
+    ItemsInitConfigurationItem "{68A2CC320EF5FDA1}" {
+     TargetStorage "Pants/Field_Pants_VKPO.et"
+    }
+   }
+  }
+ }
+ coords 2471.848 193.943 5094.718
+ angles 0 0 0
+}
