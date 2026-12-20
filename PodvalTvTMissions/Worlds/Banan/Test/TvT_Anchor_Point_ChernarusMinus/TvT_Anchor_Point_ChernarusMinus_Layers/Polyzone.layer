@@ -1,3 +1,23 @@
+$grp GenericEntity {
+ Flag1 {
+  coords 13376.581 13.786 6267.802
+  angles -1.789 -0.028 0.896
+ }
+ Flag2 {
+  coords 13414.527 14.082 6309.777
+  angles -1.789 -0.028 0.896
+ }
+ Flag3 {
+  coords 13411.309 11.466 6274.472
+  angles -1.789 -0.028 0.896
+ }
+ {
+  coords 14113.291 177.314 6272.763
+ }
+ {
+  coords 13811.375 538.226 5852.314
+ }
+}
 PolylineShapeEntity Trigger {
  components {
   PS_PolyZone "{6B2083D96F681E22}" {
@@ -8,7 +28,6 @@ PolylineShapeEntity Trigger {
    m_cPolygonBorderColor 0 0.125 0.502 1
    m_fPolygonBorderWidth 5
    m_aVisibleForFactions {
-    "US"
     "Ses_CDF"
     "USSR"
     ""
@@ -43,59 +62,4 @@ PolylineShapeEntity Trigger {
   }
  }
  IsClosed 1
-}
-$grp GenericEntity : "{3D78D7D606FF9818}PrefabsEditable/Auto/Structures/Military/Flags/E_FlagPole_NoCapture.et" {
- Flag1 {
-  coords 13376.581 13.786 6267.802
-  angles -1.789 -0.028 0.896
- }
- Flag2 {
-  coords 13414.527 14.082 6309.777
-  angles -1.789 -0.028 0.896
- }
- Flag3 {
-  coords 13411.309 11.466 6274.472
-  angles -1.789 -0.028 0.896
- }
-}
-GenericEntity : "{592E8C59C778A189}Prefabs/System/GUB_ZoneControlBetweenFactionsPrefab.et" {
- components {
-  GUB_ZoneControlComponent "{66E34DFE0E54C4B7}" {
-   m_aControlLogics {
-    GUB_ZoneControlLogic "{6B2083D8FF171660}" {
-     m_Timer GUB_ZoneControlTimer "{6B2083D8C8C494F2}" {
-      timeToComplete 300
-     }
-     m_ZoneController GUB_ZoneController "{6B2083D8D345A231}" {
-      m_sZoneEntityName "Trigger"
-     }
-     m_FlagController GUB_FlagController "{6B2083DF21757D50}" {
-      m_aFlagNames {
-       "Flag1"
-       "Flag2"
-       "Flag3"
-      }
-      m_fStartFactionKey "Ses_CDF"
-      m_fEndFactionKey "USSR"
-     }
-     m_aConditions {
-      GUB_ZoneControlBetweenFactionsCondition "{6B2083DF502DF519}" {
-       m_sSecondFactionKey "Ses_CDF"
-       m_fComparisonMultiplier 2
-       m_iOperator GREATER
-      }
-     }
-    }
-   }
-  }
- }
- coords 14113.291 177.314 6272.763
-}
-GenericEntity : "{E6FC6DD69FA3479F}Prefabs/System/DRG_MissionEndTimerPrefab.et" {
- components {
-  DRG_MissionEndTimerComponent "{651B0839B21B3BBF}" {
-   m_iMissionTime 2700
-  }
- }
- coords 13811.375 538.226 5852.314
 }

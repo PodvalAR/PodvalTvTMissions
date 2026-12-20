@@ -1,6 +1,6 @@
 Vehicle dim_UAZ1 : "{0ACA2ED6AD52D641}Prefabs/Vehicles/Wheeled/UAZ469/dim_UAZ469.et" {
- coords 14529.648 48.312 13971.854
- angles 0 -109.756 0
+ coords 14170.795 4.884 12994.725
+ angles 1.75 167.955 -0.373
  m_sAttachmentGroupName "PLUSSR"
 }
 $grp SCR_AIGroup : "{1041E60A9AB94408}Prefabs/Groups/OPFOR/USSR/Group_USSR_Rifle_BTR_SQ.et" {
@@ -10,8 +10,8 @@ $grp SCR_AIGroup : "{1041E60A9AB94408}Prefabs/Groups/OPFOR/USSR/Group_USSR_Rifle
     m_iSquadCallsign 2
    }
   }
-  coords 14554.822 48.344 13978.628
-  angles 0 -25.023 0
+  coords 14165.964 4.352 13021.457
+  angles 0.347 -112.817 0.825
  }
  crewUSSR2 {
   components {
@@ -19,16 +19,15 @@ $grp SCR_AIGroup : "{1041E60A9AB94408}Prefabs/Groups/OPFOR/USSR/Group_USSR_Rifle
     m_iSquadCallsign 1
    }
   }
-  coords 14538.989 48.344 13971.356
-  angles 0 -23.621 0
+  coords 14171.587 4.666 13004.97
+  angles -0.613 -106.026 1.107
  }
 }
 SCR_AIGroup PLUSSR : "{706340F7481FF22F}Prefabs/Groups/OPFOR/USSR/Group_USSR_PL.et" {
- coords 14529.4 48.313 13968.25
- angles 0 -15.756 0
+ coords 14173.25 4.905 12995.044
+ angles 0.156 -94.986 1.783
  m_aUnitPrefabSlots {
   "{426F7FAAC77A2A6E}Prefabs/Characters/Factions/OPFOR/USSR_Army/USSR_ARMY_REGULAR/Char_USSR_PL.et"
-  "{CDE7F53CAD55EAE4}Prefabs/Characters/Factions/OPFOR/USSR_Army/USSR_ARMY_REGULAR/Radnom/Char_USSR_SR_RANDOM.et"
  }
 }
 $grp SCR_AIGroup : "{84AF92E239A71FCE}Prefabs/Groups/OPFOR/USSR/Group_USSR_Rifle_SQ.et" {
@@ -38,8 +37,8 @@ $grp SCR_AIGroup : "{84AF92E239A71FCE}Prefabs/Groups/OPFOR/USSR/Group_USSR_Rifle
     m_iCompanyCallsign 3
    }
   }
-  coords 12130.838 39.224 6277.837
-  angles 0 17.675 0
+  coords 11283.218 72.832 6554.909
+  angles -7.813 175.505 -9.728
  }
  {
   components {
@@ -48,8 +47,8 @@ $grp SCR_AIGroup : "{84AF92E239A71FCE}Prefabs/Groups/OPFOR/USSR/Group_USSR_Rifle
     m_iSquadCallsign 1
    }
   }
-  coords 12155.917 39.213 6269.888
-  angles 0 16.895 0
+  coords 11256.956 74.7 6552.54
+  angles -9.193 174.907 -8.171
  }
  {
   components {
@@ -57,8 +56,8 @@ $grp SCR_AIGroup : "{84AF92E239A71FCE}Prefabs/Groups/OPFOR/USSR/Group_USSR_Rifle
     m_iCompanyCallsign 1
    }
   }
-  coords 12949.757 8.555 8038.342
-  angles 9.175 -174.508 -2.671
+  coords 12745.722 5.999 9435.366
+  angles 0 -170.926 0
  }
  {
   components {
@@ -66,8 +65,8 @@ $grp SCR_AIGroup : "{84AF92E239A71FCE}Prefabs/Groups/OPFOR/USSR/Group_USSR_Rifle
     m_iCompanyCallsign 2
    }
   }
-  coords 12097.051 191.001 7278.064
-  angles 0 -178.737 0
+  coords 11507.693 217.936 7542.475
+  angles 0.726 38.409 6.263
  }
  {
   components {
@@ -76,8 +75,8 @@ $grp SCR_AIGroup : "{84AF92E239A71FCE}Prefabs/Groups/OPFOR/USSR/Group_USSR_Rifle
     m_iSquadCallsign 1
    }
   }
-  coords 12077.693 191.001 7277.855
-  angles 0 167.357 0
+  coords 11522.801 215.976 7530.614
+  angles 0.745 31.196 5.665
  }
  {
   components {
@@ -94,8 +93,8 @@ $grp SCR_AIGroup : "{84AF92E239A71FCE}Prefabs/Groups/OPFOR/USSR/Group_USSR_Rifle
     m_iCompanyCallsign 5
    }
   }
-  coords 12851.511 174 4460.83
-  angles 0 -14.812 0
+  coords 12322.589 227.446 4487.538
+  angles 0.285 -174.449 6.298
   m_aUnitPrefabSlots {
    "{8A7E668F5E102151}Prefabs/Characters/Factions/OPFOR/USSR_Army/USSR_ARMY_REGULAR/Radnom/Char_USSR_SL_RANDOM.et"
    "{CDE7F53CAD55EAE4}Prefabs/Characters/Factions/OPFOR/USSR_Army/USSR_ARMY_REGULAR/Radnom/Char_USSR_SR_RANDOM.et"
@@ -110,13 +109,27 @@ $grp SCR_AIGroup : "{84AF92E239A71FCE}Prefabs/Groups/OPFOR/USSR/Group_USSR_Rifle
 }
 $grp Vehicle : "{C012BB3488BEA0C2}Prefabs/Vehicles/Wheeled/BTR70/BTR70.et" {
  BTR1 {
-  coords 14556.072 48.375 13983.836
-  angles 0 -113.287 0
+  coords 14162.37 4.343 13023.843
+  angles 0 157.09 0
   m_sAttachmentGroupName "crewUSSR1"
+  {
+   GameEnvironmentProbeEntity {
+    ID "654E652E0CEAC5BD"
+    coords -0.002 0.001 1.16
+    angles 0 -0.57 0
+   }
+  }
  }
  BTR2 {
-  coords 14541.085 48.344 13976.643
-  angles 0 -113.76 0
+  coords 14167.684 4.588 13008.092
+  angles 1.115 163.307 0.6
   m_sAttachmentGroupName "crewUSSR2"
+  {
+   GameEnvironmentProbeEntity {
+    ID "654E652E0CEAC5BD"
+    coords -0.006 0.012 1.158
+    angles 0.6 -0.015 -1.114
+   }
+  }
  }
 }
