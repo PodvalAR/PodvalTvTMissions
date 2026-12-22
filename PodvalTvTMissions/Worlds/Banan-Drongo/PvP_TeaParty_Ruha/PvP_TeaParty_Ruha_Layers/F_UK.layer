@@ -37,6 +37,16 @@ $grp SCR_AIGroup : "{3BA74FCF31321498}Prefabs/Groups/BLUFOR/British Forces/Regul
   }
   coords 6924.032 63.991 4961.362
   angles 0 111.359 0
+  m_aUnitPrefabSlots {
+   "{8C0E2360B1A28335}Prefabs/Characters/Factions/BLUFOR/UK/UK1/UK1_SL_random.et"
+   "{938C56AD78FB775C}Prefabs/Characters/Factions/BLUFOR/UK/UK1/UK1_AT.et"
+   "{14F2419E7AAB36E5}Prefabs/Characters/Factions/BLUFOR/UK/UK1/UK1_ATA.et"
+   "{938C56AD78FB775C}Prefabs/Characters/Factions/BLUFOR/UK/UK1/UK1_AT.et"
+   "{14F2419E7AAB36E5}Prefabs/Characters/Factions/BLUFOR/UK/UK1/UK1_ATA.et"
+   "{938C56AD78FB775C}Prefabs/Characters/Factions/BLUFOR/UK/UK1/UK1_AT.et"
+   "{14F2419E7AAB36E5}Prefabs/Characters/Factions/BLUFOR/UK/UK1/UK1_ATA.et"
+  }
+  m_sCustomNameSet "Противотанковый отряд"
  }
  UK_200 {
   components {
@@ -76,23 +86,16 @@ $grp SCR_AIGroup : "{3BA74FCF31321498}Prefabs/Groups/BLUFOR/British Forces/Regul
   }
   coords 6958.342 63.991 5046.258
   angles 0 111.359 0
- }
-}
-$grp Vehicle : "{57FE9BCA625CA0E3}Prefabs/Vehicles/Wheeled/LR_3Series/3Series_LWB_Recce_M2HB.et" {
- _Series_LWB_Recce_M2HB1 {
-  coords 7003.149 62.594 5146.039
-  angles 0 -159.505 0
-  m_sAttachmentGroupName "UK_302"
- }
- _Series_LWB_Recce_M2HB2 {
-  coords 6997.481 62.594 5131.453
-  angles 0 -159.505 0
-  m_sAttachmentGroupName "UK_301"
- }
- _Series_LWB_Recce_M2HB3 {
-  coords 6992.23 62.594 5117.973
-  angles 0 -159.505 0
-  m_sAttachmentGroupName "UK_300"
+  m_aUnitPrefabSlots {
+   "{8C0E2360B1A28335}Prefabs/Characters/Factions/BLUFOR/UK/UK1/UK1_SL_random.et"
+   "{938C56AD78FB775C}Prefabs/Characters/Factions/BLUFOR/UK/UK1/UK1_AT.et"
+   "{14F2419E7AAB36E5}Prefabs/Characters/Factions/BLUFOR/UK/UK1/UK1_ATA.et"
+   "{938C56AD78FB775C}Prefabs/Characters/Factions/BLUFOR/UK/UK1/UK1_AT.et"
+   "{14F2419E7AAB36E5}Prefabs/Characters/Factions/BLUFOR/UK/UK1/UK1_ATA.et"
+   "{938C56AD78FB775C}Prefabs/Characters/Factions/BLUFOR/UK/UK1/UK1_AT.et"
+   "{14F2419E7AAB36E5}Prefabs/Characters/Factions/BLUFOR/UK/UK1/UK1_ATA.et"
+  }
+  m_sCustomNameSet "Противотанковый отряд"
  }
 }
 $grp SCR_AIGroup : "{7D1381826F03799C}Prefabs/Groups/BLUFOR/British Forces/Regular/1980/dim_UK_Squad_86_recon_random.et" {
@@ -107,7 +110,8 @@ $grp SCR_AIGroup : "{7D1381826F03799C}Prefabs/Groups/BLUFOR/British Forces/Regul
   m_aUnitPrefabSlots {
    "{68C639FAAE3398A3}Prefabs/Characters/Factions/BLUFOR/UK_Army/1989/SpecialForces/Character_UK_1989_SpecialForces_Officer_random.et"
    "{F95A0CE45FF8D209}Prefabs/Characters/Factions/BLUFOR/UK_Army/1989/SpecialForces/Character_UK_1989_SpecialForces_GL_random.et"
-   "{0B986FA165E099B5}Prefabs/Characters/Factions/BLUFOR/UK_Army/1989/SpecialForces/Character_UK_1989_SpecialForces_CharlieG_random.et"
+   "{A449C967FAE4D6F3}Prefabs/Characters/Factions/BLUFOR/UK_Army/1989/SpecialForces/Character_UK_1989_SpecialForces_Trooper_random.et"
+   "{C092817591891FC7}Prefabs/Characters/Factions/BLUFOR/UK_Army/1989/SpecialForces/Character_UK_1989_SpecialForces_Sapper_random.et"
   }
  }
  UK_301 {
@@ -117,12 +121,13 @@ $grp SCR_AIGroup : "{7D1381826F03799C}Prefabs/Groups/BLUFOR/British Forces/Regul
     m_iSquadCallsign 1
    }
   }
-  coords 6992.108 62.562 5134.569
-  angles 0 113.303 0
+  coords 6992.5 62.531 5135.802
+  angles 0 110.999 0
   m_aUnitPrefabSlots {
    "{68C639FAAE3398A3}Prefabs/Characters/Factions/BLUFOR/UK_Army/1989/SpecialForces/Character_UK_1989_SpecialForces_Officer_random.et"
-   "{AE66412838700F88}Prefabs/Characters/Factions/BLUFOR/UK_Army/1989/SpecialForces/Character_UK_1989_SpecialForces_Sniper_random.et"
+   "{F95A0CE45FF8D209}Prefabs/Characters/Factions/BLUFOR/UK_Army/1989/SpecialForces/Character_UK_1989_SpecialForces_GL_random.et"
    "{A449C967FAE4D6F3}Prefabs/Characters/Factions/BLUFOR/UK_Army/1989/SpecialForces/Character_UK_1989_SpecialForces_Trooper_random.et"
+   "{C092817591891FC7}Prefabs/Characters/Factions/BLUFOR/UK_Army/1989/SpecialForces/Character_UK_1989_SpecialForces_Sapper_random.et"
   }
  }
  UK_302 {
@@ -132,12 +137,13 @@ $grp SCR_AIGroup : "{7D1381826F03799C}Prefabs/Groups/BLUFOR/British Forces/Regul
     m_iSquadCallsign 2
    }
   }
-  coords 6997.447 62.594 5148.986
-  angles 0 108.417 0
+  coords 6997.817 62.531 5150.187
+  angles 0 110.999 0
   m_aUnitPrefabSlots {
    "{68C639FAAE3398A3}Prefabs/Characters/Factions/BLUFOR/UK_Army/1989/SpecialForces/Character_UK_1989_SpecialForces_Officer_random.et"
    "{F95A0CE45FF8D209}Prefabs/Characters/Factions/BLUFOR/UK_Army/1989/SpecialForces/Character_UK_1989_SpecialForces_GL_random.et"
    "{A449C967FAE4D6F3}Prefabs/Characters/Factions/BLUFOR/UK_Army/1989/SpecialForces/Character_UK_1989_SpecialForces_Trooper_random.et"
+   "{C092817591891FC7}Prefabs/Characters/Factions/BLUFOR/UK_Army/1989/SpecialForces/Character_UK_1989_SpecialForces_Sapper_random.et"
   }
  }
 }
@@ -186,9 +192,6 @@ $grp Vehicle : "{81FDAD5EB644CC3D}Prefabs/Vehicles/Wheeled/M923A1/M923A1_transpo
 SCR_AIGroup UK_000 : "{A60FF8CE38F632CC}Prefabs/Groups/BLUFOR/British Forces/Regular/1980/dim_UK_Squad_86_random_PL_1.et" {
  coords 6905.957 62.125 4917.233
  angles 0 112.997 0
- m_aUnitPrefabSlots +{
-  "{2A23533F417F2531}Prefabs/Characters/Factions/BLUFOR/UK/UK1/UK1_Medic.et"
- }
 }
 Vehicle M923A1_command_UK2 : "{B9540BEB76268B95}Prefabs/Vehicles/Wheeled/M923A1/M923A1_command_UK.et" {
  coords 6909.043 62.125 4914.415
@@ -259,5 +262,22 @@ $grp GenericEntity : "{C1B83AC7D67F42C6}Prefabs/Props/Military/AmmoBoxes/drg_Amm
  {
   coords 6911.635 62.156 4928.365
   angles 0 113.013 0
+ }
+}
+$grp Vehicle : "{F677356F331CA946}Prefabs/Vehicles/Wheeled/LR_3Series/3Series_LWB_Recce_CommandoOps.et" {
+ _Series_LWB_Recce_CommandoOps1 {
+  coords 7003.592 62.594 5146.191
+  angles 0 -159.035 0
+  m_sAttachmentGroupName "UK_302"
+ }
+ _Series_LWB_Recce_CommandoOps2 {
+  coords 6997.747 62.563 5132.667
+  angles 0 -159.035 0
+  m_sAttachmentGroupName "UK_301"
+ }
+ _Series_LWB_Recce_CommandoOps3 {
+  coords 6991.925 62.531 5117.432
+  angles 0 -159.035 0
+  m_sAttachmentGroupName "UK_300"
  }
 }
