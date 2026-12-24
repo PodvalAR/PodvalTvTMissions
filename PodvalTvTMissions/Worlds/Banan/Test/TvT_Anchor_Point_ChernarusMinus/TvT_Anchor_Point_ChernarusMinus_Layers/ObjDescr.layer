@@ -13,45 +13,33 @@ $grp PS_MissionDescription : "{3136BE42592F3B1B}PrefabsEditable/MissionDescripti
  }
  {
   coords 14127.19 692.169 5942.371
-  m_sTitle "Праваила и зачади"
+  m_sTitle "Правила и задачи"
   m_sDescriptionLayout "{41DAF7B7061DC0BC}UI/MissionDescription/DescriptionEditable.layout"
   m_sTextData "Правила:"\
-  "1. КСу ЧСО запрщенно покидать тригер"\
-  "2. Прятаться КСу ЧСО можно только в домах"\
+  "1. КС ЧСО запрещено покидать триггер"\
+  "2. КС ЧСО разрешено прятаться только в домах"\
+  "3. запрещено снимать что-либо с мёртвого КС ЧСО"\
   ""\
-  "Задачи ЧСО:"\
-  "1. Удержать ключевые позиции в городе"\
-  "2. Не допустить убийство КСа ЧСО"\
-  "Задачи СССР:"\
-  "1. Убить КСа ЧСО"\
-  "2. Захватить город"
+  "Задача ЧСО:"\
+  "1. Не допустить убийства КС ЧСО"\
+  "Задача СССР:"\
+  "1. Убить КС ЧСО"\
+  ""\
+  "Дополнительно: "\
+  "Смерть КС ЧСо надо подтвердить"
   m_bEmptyFactionVisibility 1
   m_bShowForAnyFaction 1
  }
 }
 $grp PS_Objective : "{A4F0B4846EF850C4}Prefabs/Objective/Objective.et" {
- {
-  coords 14066.572 603.71 5617.808
-  m_sTitle "Город захвачен"
-  m_iScore 75
-  m_sFactionKey "USSR"
- }
- {
+ USSR_WIN {
   coords 14066.572 603.71 5617.808
   m_sTitle "Командир убит"
-  m_iScore 25
   m_sFactionKey "USSR"
  }
- {
-  coords 14066.572 603.71 5617.808
-  m_sTitle "Город удержан"
-  m_iScore 75
-  m_sFactionKey "Ses_CDF"
- }
- {
+ CDF_WIN {
   coords 14066.572 603.71 5617.808
   m_sTitle "Командир выжил"
-  m_iScore 25
   m_sFactionKey "Ses_CDF"
  }
 }
