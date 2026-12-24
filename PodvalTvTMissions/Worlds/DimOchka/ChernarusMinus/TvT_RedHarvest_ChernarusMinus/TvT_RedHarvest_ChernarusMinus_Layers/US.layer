@@ -1,0 +1,175 @@
+SCR_AIGroup OF : "{09F6CBFB9260D79C}Prefabs/Groups/BLUFOR/RHS_USAF/USMC/Desert/dim_USMC_D_HQ.et" {
+ coords 7941.989 15.885 198.96
+ angles 0 61.673 0
+ m_aUnitPrefabSlots {
+  "{9E7BA14AF9113409}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/USMC/Summer/Regular/dim_USMC_Officer.et"
+ }
+ m_bSnapToTerrain 0
+ m_sCustomNameSet "Командующий операцией"
+}
+$grp SCR_AIGroup : "{3298D6DA95D73EAD}Prefabs/Groups/BLUFOR/RHS_USAF/USMC/Desert/dim_USMC_D_Rifle_Squad.et" {
+ AMER4 {
+  components {
+   PS_GroupCallsignAssigner "{68B17A4774E5470E}" {
+    m_iCompanyCallsign 2
+   }
+  }
+  coords 7955.12 15.885 176.031
+  angles 0 59.146 0
+  m_aUnitPrefabSlots {
+   "{B79FA8178D2B432D}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/USMC/Summer/Regular/dim_USMC_SL.et"
+   "{DA175908BFAFE13E}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/USMC/Summer/Regular/dim_USMC_AR.et"
+   "{D7C2272948188814}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/USMC/Summer/Regular/dim_USMC_GL.et"
+   "{9C204696C28D3243}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/USMC/Summer/Regular/dim_USMC_LAT.et"
+   "{B0585246EBADF9EE}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/USMC/Summer/Regular/dim_USMC_TL.et"
+   "{DA175908BFAFE13E}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/USMC/Summer/Regular/dim_USMC_AR.et"
+   "{0FB61A23ADDE1DBA}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/USMC/Summer/Regular/dim_USMC_GL_2.et"
+   "{4010906113D9F545}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/USMC/Summer/Regular/dim_USMC_Rifleman.et"
+  }
+  m_bSnapToTerrain 0
+ }
+ AMER2 {
+  components {
+   PS_GroupCallsignAssigner "{68B17A4774E5470E}" {
+    m_iCompanyCallsign 2
+    m_iSquadCallsign 1
+   }
+  }
+  coords 7968.178 15.89 152.778
+  angles 0 61.6 0
+  m_aUnitPrefabSlots {
+   "{B79FA8178D2B432D}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/USMC/Summer/Regular/dim_USMC_SL.et"
+   "{DA175908BFAFE13E}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/USMC/Summer/Regular/dim_USMC_AR.et"
+   "{D7C2272948188814}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/USMC/Summer/Regular/dim_USMC_GL.et"
+   "{9C204696C28D3243}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/USMC/Summer/Regular/dim_USMC_LAT.et"
+   "{9B5009EEC8DCED99}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/USMC/Summer/Regular/dim_USMC_TF.et"
+   "{DA175908BFAFE13E}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/USMC/Summer/Regular/dim_USMC_AR.et"
+   "{0FB61A23ADDE1DBA}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/USMC/Summer/Regular/dim_USMC_GL_2.et"
+   "{4010906113D9F545}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/USMC/Summer/Regular/dim_USMC_Rifleman.et"
+  }
+  m_bSnapToTerrain 0
+ }
+}
+$grp SCR_AIGroup : "{6981CA4A67B1A730}Prefabs/Groups/BLUFOR/RHS_USAF/Regular/Group_RHS_USAF_Regular_Heli.et" {
+ HELI {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 1
+   }
+  }
+  coords 7981.206 15.89 153.968
+  angles 0 -120 0
+  m_aUnitPrefabSlots {
+   "{9954121045CD84B5}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/MARSOC/New/dim_USMC_HeliPilot.et"
+   "{FCEC57426C3422FF}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/MARSOC/New/dim_USMC_HeliCoPilot.et"
+  }
+  m_bSnapToTerrain 0
+  m_sCustomNameSet "Экипаж UH1H"
+ }
+ HELI2 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 1
+    m_iSquadCallsign 1
+   }
+  }
+  coords 7969.399 15.89 174.417
+  angles 0 -120 0
+  m_aUnitPrefabSlots {
+   "{9954121045CD84B5}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/MARSOC/New/dim_USMC_HeliPilot.et"
+   "{FCEC57426C3422FF}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/MARSOC/New/dim_USMC_HeliCoPilot.et"
+  }
+  m_bSnapToTerrain 0
+  m_sCustomNameSet "Экипаж UH1H"
+ }
+ HELI3 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 1
+    m_iSquadCallsign 2
+   }
+  }
+  coords 7955.971 15.89 197.676
+  angles 0 -120 0
+  m_aUnitPrefabSlots {
+   "{9954121045CD84B5}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/MARSOC/New/dim_USMC_HeliPilot.et"
+   "{FCEC57426C3422FF}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/MARSOC/New/dim_USMC_HeliCoPilot.et"
+  }
+  m_bSnapToTerrain 0
+  m_sCustomNameSet "Экипаж UH1H"
+ }
+}
+$grp Vehicle : "{999FC99369291EA4}Prefabs/Vehicles/Helicopters/UH1H/UH1H_armed_AP.et" {
+ UH1H_armed_AP1 {
+  coords 7961.754 15.885 205.477
+  angles 0 -30 0
+ }
+ UH1H_armed_AP2 {
+  coords 7976.483 15.885 180.99
+  angles 0 -30 0
+ }
+ UH1H_armed_AP3 {
+  coords 7988.751 15.885 159.86
+  angles 0 -30 0
+ }
+}
+$grp GenericEntity : "{9E91534DD244B27C}Prefabs/Vehicles/Naval/Type 36 Frigate/Type 36 Frigate.et" {
+ {
+  coords 7863.849 0 682.829
+  angles 0 -27.881 0
+ }
+ {
+  coords 7563.529 0 491.284
+  angles 0 -27.881 0
+ }
+ {
+  coords 7615.207 0 52.588
+  angles 0 -27.881 0
+ }
+ {
+  coords 8232.824 0 397.062
+  angles 0 -27.881 0
+ }
+}
+GenericEntity : "{D5A13F922E3AFEC3}PrefabsEditable/Auto/Props/Military/LHD/E_LHD_Khe_Sahn_No_Spawn.et" {
+ components {
+  SlotManagerComponent "{68DE490272E650FE}" {
+   Slots {
+    RegisteringComponentSlotInfo Spawn_US {
+     Prefab ""
+    }
+    RegisteringComponentSlotInfo Spawn_WellDeck {
+     Prefab ""
+    }
+    RegisteringComponentSlotInfo Welldeck {
+    }
+    RegisteringComponentSlotInfo LHD_Pad {
+    }
+   }
+  }
+ }
+ coords 8011.152 0 104.616
+ angles 0 -30 0
+}
+SCR_AIGroup : "{F77D5F8E4E2A70A7}Prefabs/Groups/BLUFOR/RHS_USAF/Group_RHS_USAF_Base.et" {
+ components {
+  PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+   m_iCompanyCallsign 2
+   m_iPlatoonCallsign 1
+  }
+ }
+ coords 7944.166 15.885 195.087
+ angles 0 60.572 0
+ m_aUnitPrefabSlots {
+  "{884EDB9A2C748C33}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/USMC/Summer/Force_Recon/New/dim_USMC_FR_SL.et"
+  "{8F8921CB4AF236F0}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/USMC/Summer/Force_Recon/New/dim_USMC_FR_TL.et"
+  "{E81354A4E947470A}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/USMC/Summer/Force_Recon/New/dim_USMC_FR_GL.et"
+  "{FB50CAC4C499CCA6}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/USMC/Summer/Force_Recon/New/dim_USMC_FR_LAT.et"
+  "{96576EE16EA655E0}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/USMC/Summer/Force_Recon/New/dim_USMC_FR_RFL.et"
+  "{EA9347E685754444}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/USMC/Summer/Force_Recon/New/dim_USMC_FR_RTO.et"
+  "{5FAF67AEF194D0FD}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/USMC/Summer/Force_Recon/New/dim_USMC_FR_Scout.et"
+  "{F44014675D61C174}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/USMC/Summer/Force_Recon/New/dim_USMC_FR_Sniper.et"
+ }
+ m_bSnapToTerrain 0
+ m_sCustomNameSet "Force Recon"
+}

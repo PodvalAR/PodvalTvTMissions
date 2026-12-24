@@ -1,0 +1,25 @@
+SCR_AIWorld : "{66048E60E9D7AB77}Prefabs/AI/SCR_AIWorld_Zarichne.et" {
+ coords 2670.232 17.791 4557.382
+}
+GenericWorldFogEntity : "{F647028D78A8B701}Prefabs/World/Game/Zarichne/FogHaze_Zarichne.et" {
+ coords 1983.107 -47.311 3105.723
+ FogHeightStart entity
+}
+PerceptionManager PerceptionManager1 : "{028DAEAD63E056BE}Prefabs/World/Game/PerceptionManager.et" {
+ coords 2676.806 17.881 4554.428
+}
+TimeAndWeatherManagerEntity : "{81F1F45CD3EB7AEA}Worlds/DimOchka/ChernarusMinus/TvT_LostCountry_ChernarusMinus/dim_weather_test.et" {
+ coords 1982.307 7.286 3101.903
+ WeatherStateMachine "{04DA67DEAD3336AC}Terrains/Common/WeatherPresets/StateMachine_old_cinema/WeatherBagheeraDesert_cinema.conf"
+ "Internal variant transition" 0
+ "Internal subvariant 0" 0
+ "Internal subvariant 1" 0
+}
+PS_GameModeCoop PS_GameMode_Lobby1 : "{9C2001FE7A2F2281}Prefabs/MP/Modes/PS_GameMode_Lobby.et" {
+ components {
+  SCR_InitWeatherComponent "{61B68227C35BFE9A}" {
+   m_sInitialStartingWeatherId "81F1F45CD3EB7AEA"
+  }
+ }
+ coords 2680.412 17.85 4562.698
+}

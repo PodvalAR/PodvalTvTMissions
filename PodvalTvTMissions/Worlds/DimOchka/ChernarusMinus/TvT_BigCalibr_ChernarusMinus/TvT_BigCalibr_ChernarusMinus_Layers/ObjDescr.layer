@@ -1,0 +1,197 @@
+$grp PS_MissionDescription : "{3136BE42592F3B1B}PrefabsEditable/MissionDescription/EditableMissionDescription.et" {
+ {
+  coords 6876.31 5.565 6301.583
+  m_sTitle "Правила и доп. информация"
+  m_sTextData "<h>ПРАВИЛА</h><hr/>"\
+  "1. Спецназу ГРУ разрешено десантироваться из самолетов за 2 минуты до конца фриз-тайма;"\
+  "2. <link=vip:3>Дамиру Комарову (КС НАПА)</link> разрешено прятаться только в домах. Покидать город <link=trig:1>(зеленый триггер)</link> запрещено;"\
+  "3. КС НАПА всегда должен носить с собой чемодан. Запрещено класть его в инвентарь и прятать в труднодоступных местах. Прятать чемодан можно в том доме, в котором сидит КС.<hr/>"\
+  "<color=#9aa3b2><b>Дополнительно:</b>"\
+  "1. Смерть надо подтвердить;"\
+  "2. Чемодан надо вскрыть (кнопка взаимодействия).</color>"
+  m_aVisibleForFactions {
+   "RHS_AFRF"
+   "Ses_NAPA"
+   "CCA"
+   ""
+  }
+  m_bEmptyFactionVisibility 1
+ }
+ {
+  coords 6876.31 5.565 6301.583
+  m_sTitle "Обстановка и задачи"
+  m_sDescriptionLayout "{B6DE04F7CF7A95DA}UI/MissionDescription/DescriptionEditableScrollable.layout"
+  m_sTextData "<h>Сюжет</h><hr/>"\
+  "<color=#00bc63><b>Чернорусь</b></color><gap/>"\
+  "На фоне продолжающейся гражданской войны в Черноруси местный бизнесмен Дамир Комаров, заручившись поддержкой влиятельных лиц, организовал незаконное производство ядерной боеголовки на территории РФ и впоследствии вывез её в Чернорусь. Используя хаос гражданской войны, Комаров установил контроль над местной группировкой НАПА, превратив её в собственную частную армию и личную охрану."\
+  ""\
+  "ГРУ удаётся установить местонахождение Комарова и боеголовки. Опасаясь утечки ядерного оружия и возможных катастрофических последствий, российское командование санкционирует специальную операцию по возвращению боеголовки."\
+  ""\
+  "Для выполнения задачи подразделение спецназа ГРУ десантируется в Чернорусь с Ил-76, используя HALO-прыжок. Одновременно небольшая <link=RL1:3>рота спецназа ВДВ</link> пройдя через Чёрные горы, готова к поддержки основной группы. Их задача - ликвидировать <link=vip:3>Дамира Комарова</link>, вернуть ядерную боеголовку и не допустить её попадания в чужие руки.<hr/>"\
+  "<h>Задачи РФ</h><gap/>"\
+  " 1. Ликвидировать <link=vip:3>цель</link>;"\
+  " 2. Найти чемодан с боеголовкой.<hr/>"\
+  "<h>Задачи НАПА</h><gap/>"\
+  " 1. Недопустить ликвидацию <link=vip:3>командира</link>;"\
+  " 2. Не дать найти чемодан.</br><hr/>"
+  m_aVisibleForFactions {
+   "RHS_AFRF"
+   "Ses_NAPA"
+   "CCA"
+   ""
+  }
+  m_bEmptyFactionVisibility 1
+ }
+ {
+  coords 6876.31 5.565 6301.583
+  m_sTitle "ГАЙД - HALO Jump"
+  m_sDescriptionLayout "{41DAF7B7061DC0BC}UI/MissionDescription/DescriptionEditable.layout"
+  m_sTextData "Убрать за спину оружие (Tab + Z), Выпрыгиваете, после чего персонаж начинает свободное падение. Для управления полетом используйте WASD, Парашют открывается на клавишу \"Пробел\". Управлять парашютом тоже на WASD. "\
+  "!!!!ВНИМАТЕЛЬНО!!!!"\
+  "ЧТОБЫ НЕ УМЕРЕТЬ, ОБЯЗАТЕЛЬНО СБАВЬТЕ СКОРОСТЬ ПЕРЕД ПРИЗЕМЛЕНИЕМ (НАЖИМАЙТЕ НА КЛАВИШУ \"S\" ЧТОБЫ ПОГАСИТЬ СКОРОСТЬ) "\
+  "После приземления надо снять парашют."
+  m_aVisibleForFactions {
+   "RHS_AFRF"
+   "Ses_NAPA"
+   "CCA"
+   ""
+  }
+  m_bEmptyFactionVisibility 1
+ }
+}
+GenericEntity : "{62337DED23EF14B6}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/case.et" {
+ coords 12112.019 95.722 13753.848
+ angles 0 30 0
+}
+$grp PS_Objective : "{A4F0B4846EF850C4}Prefabs/Objective/Objective.et" {
+ AFRF_WIN {
+  coords 6927.594 8.248 6204.361
+  m_sTitle "Цель ликвидирована"
+  m_iScore 50
+  m_sFactionKey "RHS_AFRF"
+ }
+ NAPA_WIN {
+  coords 6927.594 8.248 6204.361
+  m_sTitle "Глава ячейки жив"
+  m_iScore 50
+  m_sFactionKey "Ses_NAPA"
+ }
+ AFRF_WIN2 {
+  coords 6927.594 8.248 6204.361
+  m_sTitle "Чемодан с боеголовкой найден"
+  m_iScore 50
+  m_sFactionKey "RHS_AFRF"
+ }
+ NAPA_WIN2 {
+  coords 6927.594 8.248 6204.361
+  m_sTitle "Чемодан с боеголовкой не найден"
+  m_iScore 50
+  m_sFactionKey "Ses_NAPA"
+ }
+}
+PolylineShapeEntity trig : "{BD11B8FAA469D169}Prefabs/PolyZone/PolyZone.et" {
+ components {
+  PS_PolyZone "{60E90266F25533F6}" {
+   m_cPolygonColor 0.376 0.749 0.471 1
+   m_fPolygonUVScale 0.44
+   m_cPolygonBorderColor 0 0.502 0.125 1
+   m_aVisibleForFactions {
+    "RHS_AFRF"
+    "Ses_NAPA"
+    ""
+   }
+  }
+ }
+ coords 12099.249 99.075 13500.451
+ Points {
+  ShapePoint "{6B0E05D64A8D4F93}" {
+   Position -19.92 -3.152 67.879
+  }
+  ShapePoint "{6B0E05D64AC730BB}" {
+   Position -35.765 -2.412 102.521
+  }
+  ShapePoint "{6B0E05D6558A2022}" {
+   Position -72.075 1.274 180.106
+  }
+  ShapePoint "{6B0E05D655CF97BB}" {
+   Position -92.383 -1.356 223.855
+  }
+  ShapePoint "{6B0E05D654C3AA6B}" {
+   Position -109.781 -3.21 246.593
+  }
+  ShapePoint "{6B0E05D65438B652}" {
+   Position -126.592 -4.127 287.021
+  }
+  ShapePoint "{6B0E05D657DAE982}" {
+   Position -144.045 -10.852 365.553
+  }
+  ShapePoint "{6B0E05D65634FFDD}" {
+   Position -140.382 -10.282 394.059
+  }
+  ShapePoint "{6B0E05D65675FFD8}" {
+   Position -88.121 -6.688 395.547
+  }
+  ShapePoint "{6B0E05D65DF4236B}" {
+   Position -80.085 -6.248 400.252
+  }
+  ShapePoint "{6B0E05D65CD88B8D}" {
+   Position -15.574 -7.826 425.046
+  }
+  ShapePoint "{6B0E05D65FFB9670}" {
+   Position 70.392 -9.183 415.616
+  }
+  ShapePoint "{6B0E05D65F029376}" {
+   Position 131.343 -11.851 400.966
+  }
+  ShapePoint "{6B0E05D65F4D188E}" {
+   Position 169.8 -12.795 383.047
+  }
+  ShapePoint "{6B0E05D65ECBBD76}" {
+   Position 196.194 -11.024 341.026
+  }
+  ShapePoint "{6B0E05D6582D369A}" {
+   Position 172.422 -6.734 315.423
+  }
+  ShapePoint "{6B0E05D6587EBC68}" {
+   Position 183.104 -7.058 294.354
+  }
+  ShapePoint "{6B0E05D65B1E921F}" {
+   Position 142.617 -3.772 238.726
+  }
+  ShapePoint "{6B0E05D65A84B2E9}" {
+   Position 115.149 -6.243 187.428
+  }
+  ShapePoint "{6B0E05D665B222AA}" {
+   Position 45.126 -3.187 -12.079
+  }
+  ShapePoint "{6B0E05D664ACECD9}" {
+   Position 17.801 -1.419 3.552
+  }
+ }
+}
+PS_ManualMarker : "{CD85ADE9E0F54679}PrefabsEditable/Markers/EditableMarker.et" {
+ coords 12278.069 38.086 8756.006
+ angles 0 90 0
+ m_sImageSet "{D730F2AC1E2819CF}Worlds/DimOchka/ChernarusMinus/TvT_ValleyofDeath_ChernarusMinus/gru.edds"
+ m_sImageSetGlow ""
+ m_MarkerColor 0.502 0 0 1
+ m_sQuadName ""
+ m_fWorldSize 200
+ m_sDescription "ГРУ"
+ m_bUseWorldScale 0
+ m_aVisibleForFactions {
+  "RHS_AFRF"
+  "Ses_NAPA"
+  ""
+ }
+ m_bVisibleForEmptyFaction 1
+ m_bShowForAnyFaction 1
+}
+GenericEntity : "{E6FC6DD69FA3479F}Prefabs/System/DRG_MissionEndTimerPrefab.et" {
+ components {
+  DRG_MissionEndTimerComponent "{651B0839B21B3BBF}" {
+   m_iMissionTime 2700
+  }
+ }
+ coords 5547.709 15.194 4020.56
+}

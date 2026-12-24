@@ -1,0 +1,90 @@
+Vehicle BTR70_Ses_ChDKZ1 : "{160E1EDDBFFF8CFE}Prefabs/Vehicles/Wheeled/BTR70/BTR70_Ses_ChDKZ.et" {
+ coords 4466.439 18.6 4840.032
+ angles 0 -19.922 0
+ m_sAttachmentGroupName "CHD5"
+}
+Vehicle V2101_darkRed1 : "{1B416443AC87C8C2}Prefabs/Vehicles/Wheeled/V2101/V2101_darkRed.et" {
+ coords 4481.562 20.201 4784.76
+ angles -0.729 9.858 -1.035
+ m_sAttachmentGroupName "CHD4"
+}
+Vehicle UAZ452_cargo_ChDKZ1 : "{26702C2E32AD1218}Prefabs/Vehicles/Wheeled/UAZ452/UAZ452_cargo_ChDKZ.et" {
+ coords 4485.879 20.166 4787.632
+ angles -1.983 -18.86 -0.268
+ m_sAttachmentGroupName "CHD4"
+}
+SCR_AIGroup CHD5 : "{45C4A9C03900631E}Prefabs/Groups/OPFOR/Ses_ChDKZ/Group_ChDKZ_Motorized.et" {
+ components {
+  PS_GroupCallsignAssigner "{68A3601C92B4A58B}" {
+   m_iCompanyCallsign 1
+  }
+ }
+ coords 4470.553 18.719 4837.279
+ angles 0 -106.565 0
+ m_sCustomNameSet "Отряд \"Чедаков\" на БТР-70"
+}
+Vehicle V2101_beige1 : "{5E696DD4888CE406}Prefabs/Vehicles/Wheeled/V2101/V2101_beige.et" {
+ coords 4484.258 19.974 4793.964
+ angles -1.996 -22.64 -0.137
+ m_sAttachmentGroupName "CHD4"
+}
+$grp SCR_AIGroup : "{68FC03D21BDA0859}Prefabs/Groups/OPFOR/Ses_ChDKZ/Group_ChDKZ_RifleSquad.et" {
+ CHD6 {
+  components {
+   PS_GroupCallsignAssigner "{68A3601C92B4A58B}" {
+    m_iCompanyCallsign 2
+   }
+  }
+  coords 4418.645 18.344 5004.804
+  angles 0 -107.819 0
+  m_sCustomNameSet "Отряд \"Чедаков\""
+ }
+ CHD7 {
+  components {
+   PS_GroupCallsignAssigner "{68A3601C92B4A58B}" {
+    m_iCompanyCallsign 2
+    m_iSquadCallsign 2
+   }
+  }
+  coords 4397.202 18.375 5042.837
+  angles 0 72.181 0
+  m_sCustomNameSet "Отряд \"Чедаков\""
+ }
+ CHD8 {
+  coords 4455.026 18.261 4858.037
+  angles 0 72.181 0
+  m_sCustomNameSet "Отряд \"Чедаков\""
+ }
+ CHD4 {
+  components {
+   PS_GroupCallsignAssigner "{68A3601C92B4A58B}" {
+    m_iCompanyCallsign 1
+    m_iPlatoonCallsign 1
+    m_iSquadCallsign 0
+   }
+  }
+  coords 4476.504 19.914 4793.997
+  angles 0 70.697 0
+  m_bSnapToTerrain 0
+  m_sCustomNameSet "Отряд \"Чедаков\" с 9К135 \"Корнет\""
+ }
+ CHD2 {
+  components {
+   PS_GroupCallsignAssigner "{68A3601C92B4A58B}" {
+    m_iCompanyCallsign 2
+    m_iSquadCallsign 0
+   }
+  }
+  coords 4442.525 18.261 4896.927
+  angles 0 72.181 0
+  m_sCustomNameSet "Отряд \"Чедаков\""
+ }
+}
+SCR_AIGroup HQ : "{BF97ECB4D954314C}Prefabs/Groups/OPFOR/Ses_ChDKZ/Group_ChDKZ_HQ_PL.et" {
+ coords 4452.718 18.129 4865.267
+ angles 0 75 0
+ m_aUnitPrefabSlots {
+  "{43164CE31BC0207B}Worlds/DimOchka/Prostokvashino/TvT_DomikyBabyshki_Prostokvashino/dim_VIP_CHDKZ_Domik.et"
+ }
+ m_sCustomNameSet "Андрей \"Акула\" Лопаткин"
+}

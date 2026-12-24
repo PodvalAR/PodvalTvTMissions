@@ -1,0 +1,305 @@
+Vehicle BTR70_AFRF1 : "{447CFE8D73F95C3E}Prefabs/Vehicles/Wheeled/BTR70/BTR70_AFRF.et" {
+ components {
+  SCR_UniversalInventoryStorageComponent "{59168B38F20DFF74}" {
+   MultiSlots {
+    MultiSlotConfiguration "{663B62A053FFD007}" {
+     SlotTemplate InventoryStorageSlot pkmt {
+      Prefab ""
+     }
+    }
+    MultiSlotConfiguration "{64D4DE0BB6902C5F}" {
+     SlotTemplate InventoryStorageSlot RPG22 {
+      Prefab ""
+     }
+    }
+   }
+  }
+ }
+ coords 3654.297 20 3828.761
+ angles 0 -103.422 0
+ m_sAttachmentGroupName "afrf7"
+}
+$grp SCR_AIGroup : "{8403DA6F9500E9FA}Prefabs/Groups/OPFOR/RHS_AFRF/Regular/Desert/Group_RHS_AFRF_Desert_Base.et" {
+ afrf5 {
+  coords 3093.956 17 2849.527
+  angles 0 -171.454 0
+  m_aUnitPrefabSlots {
+   "{3B656DE0801D683B}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_Officer.et"
+  }
+  m_sCustomNameSet "Командир ВС РФ"
+ }
+ {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 1
+    m_iPlatoonCallsign 1
+   }
+  }
+  coords 3101.848 16.132 2837.086
+  angles 0 104.783 0
+  m_aUnitPrefabSlots {
+   "{3511C83EDC9E6C04}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/MP/dim_MP_SL.et"
+   "{480924C6B90D509D}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/MP/dim_MP_SR.et"
+   "{926B4E225AF67A98}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/MP/dim_MP_MG_OPT.et"
+   "{C1AB80F1B76E8065}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/MP/dim_MP_MGAB.et"
+   "{5C997D62539BD3D6}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/MP/dim_MP_Rfl1.et"
+   "{30CD4982EF5F5CF8}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/MP/dim_MP_Rfl2.et"
+   "{4B38B883B73AED79}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/MP/dim_MP_Medic.et"
+   "{63C11B7614146B0F}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/MP/dim_MP_Sniper.et"
+  }
+  m_sCustomNameSet "Военная полиция - охрана больницы"
+ }
+ {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 2
+    m_iPlatoonCallsign 1
+   }
+  }
+  coords 3091.144 16.83 2782.599
+  angles 0 -79.843 0
+  m_aUnitPrefabSlots {
+   "{64E712375F1C25D1}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_SL.et"
+   "{19FFFECF3A8F1948}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_SR.et"
+   "{D1C78AE91411999E}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_AT.et"
+   "{A411D82F526B2320}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_AAT.et"
+   "{A3B47F4AB1E8DABE}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_MG_Opt.et"
+   "{B0390759DD9DD646}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_Rfl2.et"
+   "{8D0D2261A8F15F71}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_Rfl5.et"
+   "{498C8671088227B4}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_Medic.et"
+   "{521E2A1EFF0ACB29}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_Sniper.et"
+  }
+  m_bSnapToTerrain 0
+  m_sCustomNameSet "Отделение ВДВ"
+ }
+ afrf {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 3
+   }
+  }
+  coords 3654.628 20 3832.882
+  angles 0 168.008 0
+  m_aUnitPrefabSlots {
+   "{64E712375F1C25D1}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_SL.et"
+   "{9E144517081D7C3F}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/dim_VDV_D_Crew.et"
+   "{AB0B61BFF057783E}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/dim_VDV_D_Crew_Gunner.et"
+  }
+  m_sCustomNameSet "Экипаж БТР-70"
+ }
+ afrf8 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 1
+   }
+  }
+  coords 3100.795 17 2855.792
+  angles 0 -170.61 0
+  m_aUnitPrefabSlots {
+   "{049E8A60F1DD720D}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/TAK/dim_CB_PL.et"
+   "{9D8033F9EC3A439D}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/TAK/dim_CB_SL.et"
+   "{FDDDBCC7290988A4}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/TAK/dim_CB_GL.et"
+   "{3B575CE70CE91FCA}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/TAK/dim_CB_Rfl1.et"
+   "{57036807B02D90E4}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/TAK/dim_CB_Rfl2.et"
+   "{6F1908432C8ED536}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/TAK/dim_CB_Sniper.et"
+  }
+  m_sCustomNameSet "Агенты СБ"
+ }
+ {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 1
+    m_iPlatoonCallsign 1
+    m_iSquadCallsign 1
+   }
+  }
+  coords 3073.975 16.844 2834.423
+  angles 0 -78.018 0
+  m_aUnitPrefabSlots {
+   "{3511C83EDC9E6C04}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/MP/dim_MP_SL.et"
+   "{480924C6B90D509D}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/MP/dim_MP_SR.et"
+   "{926B4E225AF67A98}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/MP/dim_MP_MG_OPT.et"
+   "{C1AB80F1B76E8065}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/MP/dim_MP_MGAB.et"
+   "{D551057BE3BACB93}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/MP/dim_MP_Rfl3.et"
+   "{E865204396D642A4}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/MP/dim_MP_Rfl4.et"
+   "{4B38B883B73AED79}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/MP/dim_MP_Medic.et"
+   "{63C11B7614146B0F}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/MP/dim_MP_Sniper.et"
+  }
+  m_sCustomNameSet "Военная полиция - охрана больницы"
+ }
+ {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 2
+    m_iSquadCallsign 1
+   }
+  }
+  coords 2960.134 12.81 2853.827
+  angles 0 -75.217 0
+  m_aUnitPrefabSlots {
+   "{3511C83EDC9E6C04}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/MP/dim_MP_SL.et"
+   "{480924C6B90D509D}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/MP/dim_MP_SR.et"
+   "{926B4E225AF67A98}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/MP/dim_MP_MG_OPT.et"
+   "{C1AB80F1B76E8065}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/MP/dim_MP_MGAB.et"
+   "{5C997D62539BD3D6}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/MP/dim_MP_Rfl1.et"
+   "{30CD4982EF5F5CF8}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/MP/dim_MP_Rfl2.et"
+   "{D551057BE3BACB93}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/MP/dim_MP_Rfl3.et"
+   "{E865204396D642A4}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/MP/dim_MP_Rfl4.et"
+   "{4B38B883B73AED79}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/MP/dim_MP_Medic.et"
+   "{63C11B7614146B0F}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/MP/dim_MP_Sniper.et"
+  }
+  m_sCustomNameSet "Военная полиция - Западное КПП"
+ }
+ {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 2
+   }
+  }
+  coords 3312.063 7.277 2691.81
+  angles 0 80.572 0
+  m_aUnitPrefabSlots {
+   "{3511C83EDC9E6C04}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/MP/dim_MP_SL.et"
+   "{480924C6B90D509D}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/MP/dim_MP_SR.et"
+   "{926B4E225AF67A98}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/MP/dim_MP_MG_OPT.et"
+   "{C1AB80F1B76E8065}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/MP/dim_MP_MGAB.et"
+   "{D551057BE3BACB93}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/MP/dim_MP_Rfl3.et"
+   "{E865204396D642A4}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/MP/dim_MP_Rfl4.et"
+   "{4B38B883B73AED79}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/MP/dim_MP_Medic.et"
+   "{63C11B7614146B0F}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/MP/dim_MP_Sniper.et"
+  }
+  m_sCustomNameSet "Военная полиция - Восточное КПП"
+ }
+}
+$grp Vehicle : "{A8C29171A841172A}Worlds/DimOchka/Kunar/TvT_DischargeTime_Kunar/GAZ_TIGR_v2_Unarmed_Green_MP.et" {
+ GAZ_TIGR_v2_Unarmed_Green_MP1 {
+  components {
+   SCR_FuelManagerComponent "{5622A70CD78A9E2C}" {
+    FuelNodes {
+     SCR_FuelNode "{5622A70CD4036C5A}" {
+      m_fInitialFuelTankState 0
+     }
+     SCR_FuelNode "{62B233ED7C26145B}" {
+      m_fInitialFuelTankState 0
+     }
+    }
+   }
+  }
+  coords 3312.982 7.213 2694.173
+  angles 0.895 119.976 -1.55
+ }
+ GAZ_TIGR_v2_Unarmed_Green_MP2 {
+  components {
+   SCR_FuelManagerComponent "{5622A70CD78A9E2C}" {
+    FuelNodes {
+     SCR_FuelNode "{5622A70CD4036C5A}" {
+      m_fInitialFuelTankState 0
+     }
+     SCR_FuelNode "{62B233ED7C26145B}" {
+      m_fInitialFuelTankState 0
+     }
+    }
+   }
+  }
+  coords 3316.291 7.214 2684.574
+  angles -0.448 30.015 0.775
+ }
+ GAZ_TIGR_v2_Unarmed_Green_MP3 {
+  components {
+   SCR_FuelManagerComponent "{5622A70CD78A9E2C}" {
+    FuelNodes {
+     SCR_FuelNode "{5622A70CD4036C5A}" {
+      m_fInitialFuelTankState 0
+     }
+     SCR_FuelNode "{62B233ED7C26145B}" {
+      m_fInitialFuelTankState 0
+     }
+    }
+   }
+  }
+  coords 2950.141 12.512 2864.87
+  angles 7.055 -149.804 2.038
+ }
+ GAZ_TIGR_v2_Unarmed_Green_MP4 {
+  components {
+   SCR_FuelManagerComponent "{5622A70CD78A9E2C}" {
+    FuelNodes {
+     SCR_FuelNode "{5622A70CD4036C5A}" {
+      m_fInitialFuelTankState 0
+     }
+     SCR_FuelNode "{62B233ED7C26145B}" {
+      m_fInitialFuelTankState 0
+     }
+    }
+   }
+  }
+  coords 2969.928 13.153 2860.491
+  angles -1.098 -24.126 -2.449
+ }
+}
+$grp Vehicle : "{C97BD310208285CF}Prefabs/Vehicle/GAZ_Retexture/Military Police/Prefabs/GD_GAZ_TIGR_v2_KORD1_MP.et" {
+ GD_GAZ_TIGR_v2_KORD1_MP1 {
+  components {
+   SCR_FuelManagerComponent "{5622A70CD78A9E2C}" {
+    FuelNodes {
+     SCR_FuelNode "{5622A70CD4036C5A}" {
+      m_fInitialFuelTankState 0
+     }
+     SCR_FuelNode "{62B233ED7C26145B}" {
+      m_fInitialFuelTankState 0
+     }
+    }
+   }
+  }
+  coords 3069.743 16.902 2845.086
+  angles 0 -135 0
+ }
+ GD_GAZ_TIGR_v2_KORD1_MP2 {
+  components {
+   SCR_FuelManagerComponent "{5622A70CD78A9E2C}" {
+    FuelNodes {
+     SCR_FuelNode "{5622A70CD4036C5A}" {
+      m_fInitialFuelTankState 0
+     }
+     SCR_FuelNode "{62B233ED7C26145B}" {
+      m_fInitialFuelTankState 0
+     }
+    }
+   }
+  }
+  coords 3070.025 16.875 2839.541
+  angles 0 -45 0
+ }
+ GD_GAZ_TIGR_v2_KORD1_MP3 {
+  components {
+   SCR_FuelManagerComponent "{5622A70CD78A9E2C}" {
+    FuelNodes {
+     SCR_FuelNode "{5622A70CD4036C5A}" {
+      m_fInitialFuelTankState 0
+     }
+     SCR_FuelNode "{62B233ED7C26145B}" {
+      m_fInitialFuelTankState 0
+     }
+    }
+   }
+  }
+  coords 3107.989 15.857 2836.837
+  angles -2.829 108.812 -0.019
+ }
+}
+Vehicle GD_GAZ_TIGR_v2_KORD1_MP_FLAG1 : "{CBF41167C0DDF01C}Prefabs/Vehicle/GAZ_Retexture/Military Police/Prefabs/GD_GAZ_TIGR_v2_KORD1_MP_FLAG.et" {
+ components {
+  SCR_FuelManagerComponent "{5622A70CD78A9E2C}" {
+   FuelNodes {
+    SCR_FuelNode "{5622A70CD4036C5A}" {
+     m_fInitialFuelTankState 0
+    }
+    SCR_FuelNode "{62B233ED7C26145B}" {
+     m_fInitialFuelTankState 0
+    }
+   }
+  }
+ }
+ coords 3106.201 15.838 2828.202
+ angles -1.263 44.923 2.532
+}

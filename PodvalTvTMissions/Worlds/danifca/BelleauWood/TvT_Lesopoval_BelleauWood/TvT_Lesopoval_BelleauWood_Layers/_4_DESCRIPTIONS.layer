@@ -1,0 +1,39 @@
+$grp PS_MissionDescription : "{3136BE42592F3B1B}PrefabsEditable/MissionDescription/EditableMissionDescription.et" {
+ "_0_ABOUT" {
+  coords 5781.41 109.312 11405.117
+  m_sTitle "Описание Миссии"
+  m_sTextData "<h>Операция «Лесоповал»</h>"\
+  "По данным разведки, в населённом пункте <link=Time_Prefab:1.0>Mothiers</link> развёрнут командный пункт <color=#5599FF><b>ВС США</b></color>. "\
+  ""\
+  "Оборону сектора держат подразделения противника, используя плотную застройку для обороны. Штурмовой группе <color=#EB5A5A><b>ВС РФ</b></color> приказано провести налёт и захватить флаги."\
+  "<hr/>"\
+  ""
+  m_bEmptyFactionVisibility 1
+  m_bShowForAnyFaction 1
+ }
+ "_1_RULES2" {
+  coords 9783.326 142.937 9539.748
+  m_sTitle "Правила и Задачи"
+  m_sDescriptionLayout "{B6DE04F7CF7A95DA}UI/MissionDescription/DescriptionEditableScrollable.layout"
+  m_sTextData "<h>ОБЩИЕ ПРАВИЛА</h>"\
+  "— Действуют правила для игры на проекте."\
+  "<hr/>"\
+  "<h>ПРАВИЛА ВС США</h>"\
+  "<color=#5599FF><b>ВС США (Оборона):</b></color>"\
+  "— <b>Запрещено</b> взаимодействовать с флагами."\
+  "<hr/>"\
+  "<h>СПОСОБЫ ПОБЕДЫ ДЛЯ ВС США</h>"\
+  "Для победы необходимо выполнить следующие задачи:"\
+  "— Не дать захватить <link=Flag_1:4.0>Монтье</link> и <link=Flag_2:4.0>Двор</link>."\
+  "<hr/>"\
+  "<h>СПОСОБЫ ПОБЕДЫ ДЛЯ РФ</h>"\
+  "<color=#EB5A5A><b>ВС РФ (Атака):</b></color>"\
+  "— Захватить <link=Flag_1:4.0>Моньте</link> и <link=Flag_2:4.0>Двор</link>."\
+  "<hr/>"\
+  ""\
+  ""
+  m_bEmptyFactionVisibility 1
+  m_bShowForAnyFaction 1
+  m_iOrder 1
+ }
+}

@@ -1,0 +1,47 @@
+SCR_ChimeraCharacter : "{38A22DCB7128BE18}Worlds/DimOchka/EveronWinter/TvT_SpyGame_Eden/KS_SPY.et" {
+ ID "520EC961A090BBD5"
+ components {
+  SCR_CharacterIdentityComponent "{5584CBC63E092DBC}" {
+   Identity Identity "{5584CBC6363C648B}" {
+    VisualIdentity VisualIdentity "{56E6D9456009D1C4}" {
+     Head "{E6EB7626C0DA49B1}Prefabs/Characters/Heads/Wound/Head_White_03_Wound.et"
+     Body "{89BB0C282E193FE7}Worlds/DimOchka/Zimnitrita/TvT_Crash_Zimnitrita/body_wound.et"
+    }
+   }
+  }
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Hat {
+     Prefab "{72B5B5E8976C4FA9}Prefabs/Characters/HeadGear/Disguise/Hair/3/Hair_3_1.et"
+    }
+    LoadoutSlotInfo Jacket {
+     Prefab "{52AB6EC3FE535303}Prefabs/Characters/Uniforms/Jacket_Suit_01/Jacket_Suit_01_Brown_V1.et"
+    }
+    LoadoutSlotInfo ArmoredVest {
+     Prefab "{BC4F7C7396DE0981}Prefabs/Characters/Vests/SpecOps_Vest/dim_SpecOps_Vest_UN.et"
+    }
+    LoadoutSlotInfo Pants {
+     Prefab "{6925E6C63EBCF623}Prefabs/Characters/Uniforms/Pants_Trousers_01/Pants_Trousers_01_DarkBrown.et"
+    }
+    LoadoutSlotInfo Back {
+     Offset 0 0.0222 0.0331
+     Prefab ""
+    }
+   }
+  }
+  ActionsManagerComponent "{520EA1D2F659CE02}" {
+   additionalActions {
+    TvT_InterrogationRescueAction "{660CD133E7321DD6}" {
+     UIInfo UIInfo "{660CD13389672F99}" {
+      Name "Осмотреть журналиста"
+     }
+     ActionTitle "Осмотреть журналиста"
+     m_sTargetFaction "RHS_AFRF"
+     m_sActionTitle "Осмотреть журналиста"
+    }
+   }
+  }
+ }
+ coords 0.619 -0.002 0.216
+ angles 0 -160.328 0
+}

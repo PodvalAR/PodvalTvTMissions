@@ -1,0 +1,126 @@
+SCR_ChimeraCharacter : "{32CE4FE15263F37C}Prefabs/Characters/Factions/OPFOR/USSR_Army/USSR_SPN_KZS/dim_USSR_SPN_Rifleman_VAL.et" {
+ ID "520EC961A090BE1E"
+ components {
+  SCR_CharacterFactionAffiliationComponent "{520EC9618276DF23}" {
+   "faction affiliation" "RHS_AFRF"
+  }
+  SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    m_sFaction "RHS_AFRF"
+    m_aAuthoredLabels {
+     GROUPSIZE_SMALL ENTITYTYPE_CHARACTER FACTION_RHS_AFRF
+    }
+   }
+  }
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Hat {
+     Prefab "{A645559627E24BD2}Prefabs/Characters/HeadGear/Helmet_LShZ/variants/Vkpo3.0/dim_Helmet_LShZ_new_OD_HC_VKPO3_4.et"
+    }
+    LoadoutSlotInfo Jacket {
+     Prefab "{E9B03B5655F5A020}Prefabs/Characters/Uniforms/Shirt_CP_G3/MOH_camo/CP_G3_Shirt_ColA_BaseT_FullS_MOH.et"
+    }
+    LoadoutSlotInfo ArmoredVest {
+     Offset 0 0 0.01
+     Prefab "{5240300F9A34BDD5}Prefabs/Characters/Vests/Vest_Ratnik_6B45/dim_Vest_Ratnik_6B45.et"
+    }
+    LoadoutSlotInfo Pants {
+     Prefab "{70B29E72AE6C9059}Prefabs/Characters/Uniforms/Pants_CP_G3/MOH_camo/CP_G3_Pants_no_kpads_MOH.et"
+    }
+    LoadoutSlotInfo Boots {
+     Prefab "{AB116B8D9F8E374F}Prefabs/Characters/Footwear/Solomon_midtops.et"
+    }
+    LoadoutSlotInfo Back {
+     Prefab "{C47F5D977AC94514}Prefabs/Items/Equipment/Backpacks/6TP_Parachute.et"
+    }
+    LoadoutSlotInfo Vest {
+     Prefab "{2A8F19DAE1FECF83}Prefabs/Characters/Vests/Vest_6Sh117/variants/6B45_Pouches_EMR_Small/GD_6B45_6Sh117_EMR_Rfl.et"
+    }
+    LoadoutSlotInfo HandWear {
+     Prefab "{E9BD1B8888B6F37D}Prefabs/Characters/Handwear/Ratnik_gloves/Ratnik_gloves.et"
+    }
+   }
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{68CD44C47E69EF1F}" {
+     TargetStorage "Pants/CP_G3_Pants_no_kpads_MOH.et"
+    }
+    ItemsInitConfigurationItem "{68CD44C479BA9399}" {
+     TargetStorage "Jacket/CP_G3_Shirt_ColA_BaseT_FullS_MOH.et"
+     PrefabsToSpawn {
+      "{9BF41F7DE84B7219}Prefabs/Items/Equipment/Radios/Radio_R187P1_RF_Singl.et" "{F849217AB3BA88BE}Prefabs/Items/Equipment/Maps/Map_Paper_01/PaperMap_01_folded_USSR.et" "{7CEF68E2BC68CE71}Prefabs/Items/Equipment/Compass/Compass_Adrianov.et"
+     }
+    }
+    ItemsInitConfigurationItem "{68CD44CFD845D974}" {
+     TargetStorage "Vest/GD_6B45_6Sh117_EMR_Rfl.et/slot/Pouch_Ratnik_ak_pouch_new_1.et"
+     PrefabsToSpawn {
+      "{5B0EC4D381A00605}Prefabs/Weapons/Magazines/VSS/Magazine_9x39mm_VSS_30Rnd.et" "{5B0EC4D381A00605}Prefabs/Weapons/Magazines/VSS/Magazine_9x39mm_VSS_30Rnd.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6B0CE0777FC87959}" {
+     TargetStorage "Vest/GD_6B45_6Sh117_EMR_Rfl.et/slot2/Pouch_Ratnik_ak_pouch_new_2.et"
+     PrefabsToSpawn {
+      "{5B0EC4D381A00605}Prefabs/Weapons/Magazines/VSS/Magazine_9x39mm_VSS_30Rnd.et" "{5B0EC4D381A00605}Prefabs/Weapons/Magazines/VSS/Magazine_9x39mm_VSS_30Rnd.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6B0CE077797829C2}" {
+     TargetStorage "Vest/GD_6B45_6Sh117_EMR_Rfl.et/slot3/Pouch_Ratnik_ak_pouch_new_3.et"
+     PrefabsToSpawn {
+      "{5B0EC4D381A00605}Prefabs/Weapons/Magazines/VSS/Magazine_9x39mm_VSS_30Rnd.et" "{5B0EC4D381A00605}Prefabs/Weapons/Magazines/VSS/Magazine_9x39mm_VSS_30Rnd.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6B0CE0779E09BC5C}" {
+     TargetStorage "Vest/GD_6B45_6Sh117_EMR_Rfl.et/radio/Backpack_Suharka_Type1_Pouch.et"
+     PrefabsToSpawn {
+      "{5B0EC4D381A00605}Prefabs/Weapons/Magazines/VSS/Magazine_9x39mm_VSS_30Rnd.et" "{5B0EC4D381A00605}Prefabs/Weapons/Magazines/VSS/Magazine_9x39mm_VSS_30Rnd.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6B0CE0777B566F1A}" {
+     TargetStorage "Vest/GD_6B45_6Sh117_EMR_Rfl.et/slot4/Pouch_Ratnik_ak_pouch_new_1.et"
+     PrefabsToSpawn {
+      "{5B0EC4D381A00605}Prefabs/Weapons/Magazines/VSS/Magazine_9x39mm_VSS_30Rnd.et" "{5B0EC4D381A00605}Prefabs/Weapons/Magazines/VSS/Magazine_9x39mm_VSS_30Rnd.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6B0CE07786A9D074}" {
+     TargetStorage "Vest/GD_6B45_6Sh117_EMR_Rfl.et/arsbelt/Pouch_Ratnik_GND_Pouch_2.et"
+     PrefabsToSpawn {
+      "{645C73791ECA1698}Prefabs/Weapons/Grenades/Grenade_RGD5.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6B0CE07786845F0D}" {
+     TargetStorage "Vest/GD_6B45_6Sh117_EMR_Rfl.et/arsbelt2/Pouch_Ratnik_GND_Pouch_3.et"
+     PrefabsToSpawn {
+      "{645C73791ECA1698}Prefabs/Weapons/Grenades/Grenade_RGD5.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6B0CE07786E0C64C}" {
+     TargetStorage "Vest/GD_6B45_6Sh117_EMR_Rfl.et/arsbelt_pistol2/Pouch_Ratnik_GND_Pouch_1.et"
+     PrefabsToSpawn {
+      "{645C73791ECA1698}Prefabs/Weapons/Grenades/Grenade_RGD5.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6B0CE07786FA7729}" {
+     TargetStorage "Vest/GD_6B45_6Sh117_EMR_Rfl.et/appi/Pouch_Ratnik_GND_Pouch_2.et"
+     PrefabsToSpawn {
+      "{77EAE5E07DC4678A}Prefabs/Weapons/Grenades/Smoke_RDG2.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6B0CE07786D1A8A0}" {
+     TargetStorage "Vest/GD_6B45_6Sh117_EMR_Rfl.et/uni1/Pouch_Ratnik_Uni_Pouch_1.et"
+     PrefabsToSpawn {
+      "{77EAE5E07DC4678A}Prefabs/Weapons/Grenades/Smoke_RDG2.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6B0CE0779288FD3D}" {
+     TargetStorage "Vest/GD_6B45_6Sh117_EMR_Rfl.et/uni2/Pouch_Ratnik_Uni_Pouch_2.et"
+     PrefabsToSpawn {
+      "{77EAE5E07DC4678A}Prefabs/Weapons/Grenades/Smoke_RDG2.et"
+     }
+    }
+   }
+  }
+ }
+ coords 13099.051 6 10074.039
+ angles 0 120 0
+}

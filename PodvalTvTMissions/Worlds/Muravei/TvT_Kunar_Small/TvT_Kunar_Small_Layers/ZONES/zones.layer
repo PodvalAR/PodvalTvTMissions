@@ -1,0 +1,135 @@
+PolylineShapeEntity CAPTURE {
+ components {
+  PS_PolyZone "{6A3236AB0081B233}" {
+   m_mPolygonTexture "{928B4092981F27CB}UI/layouts/Textures/Zone.edds"
+   m_cPolygonColor 0.376 0.471 0.749 1
+   m_fPolygonUVScale 0.8
+   m_mPolygonTextureBorder "{CA01D453D39FB430}UI/layouts/Textures/ZoneBorder.edds"
+   m_cPolygonBorderColor 0 0.125 0.502 1
+   m_fPolygonBorderWidth 10
+   m_aVisibleForFactions {
+    "RHS_AFRF"
+    "Ses_TKR"
+    ""
+   }
+  }
+ }
+ coords 2089.516 16.095 3573.938
+ Points {
+  ShapePoint "{6A3236ABB35710D2}" {
+   Position -0.291 -0.088 -0.844
+  }
+  ShapePoint "{6A3236ABB3577919}" {
+   Position 22.799 3.005 50.391
+  }
+  ShapePoint "{6A3236AB45021EF6}" {
+   Position 4.114 3.638 61.303
+  }
+  ShapePoint "{6A3236AB45F9E2F1}" {
+   Position -5.798 3.624 73.246
+  }
+  ShapePoint "{6A3236AB4233DA99}" {
+   Position -9.208 3.526 83.818
+  }
+  ShapePoint "{6A3236AB42E6BDF4}" {
+   Position -10.891 3.521 94.585
+  }
+  ShapePoint "{6A3236AB5E2214E7}" {
+   Position -13.375 3.68 110.628
+  }
+  ShapePoint "{6A3236AB5A19E1AF}" {
+   Position -37.338 2.915 109.146
+  }
+  ShapePoint "{6A3236AB581E8933}" {
+   Position -57.131 3.437 104.463
+  }
+  ShapePoint "{6A3236AB576C4974}" {
+   Position -74.956 1.995 95.448
+  }
+  ShapePoint "{6A3236AB558CC288}" {
+   Position -68.571 3.098 71.484
+  }
+  ShapePoint "{6A3236AB6FC7B65E}" {
+   Position -57.773 2.472 55.019
+  }
+  ShapePoint "{6A3236AB6C554029}" {
+   Position -38.537 2.383 27.383
+  }
+  ShapePoint "{6A3236AB6BA47DA3}" {
+   Position -7.741 0.607 4.427
+  }
+ }
+ IsClosed 1
+}
+$grp GenericEntity : "{3D78D7D606FF9818}PrefabsEditable/Auto/Structures/Military/Flags/E_FlagPole_NoCapture.et" {
+ FLAG1 {
+  coords 2073.616 29.202 3619.133
+  angles -3.097 128.623 -36.075
+ }
+ FLAG2 {
+  coords 2053.146 28.911 3668.931
+  angles 16.442 -21.358 -48.497
+ }
+}
+GenericEntity : "{592E8C59C778A189}Prefabs/System/GUB_ZoneControlBetweenFactionsPrefab.et" {
+ components {
+  GUB_ZoneControlComponent "{66E34DFE0E54C4B7}" {
+   m_aControlLogics {
+    GUB_ZoneControlLogic "{6A324346E889F1A3}" {
+     m_bAdvanceGameStage 1
+     m_sSuccessObjectiveNames {
+      "TKR_WIN"
+     }
+     m_sFailedObjectiveNames {
+      "AFRF_WIN"
+     }
+     m_sMessage "Город захвачен!"
+     m_Timer GUB_ZoneControlTimer "{6A324346FEC3943B}" {
+      timeToComplete 180
+     }
+     m_ZoneController GUB_ZoneController "{6A324346F542153F}" {
+      m_sZoneEntityName "CAPTURE"
+     }
+     m_FlagController GUB_FlagController "{6A3243468C26C6AE}" {
+      m_aFlagNames {
+       "FLAG1"
+       "FLAG2"
+      }
+      m_fStartFactionKey "RHS_AFRF"
+      m_fEndFactionKey "Ses_TKR"
+     }
+     m_aConditions {
+      GUB_ZoneControlBetweenFactionsCondition "{6A3245E9D2FF5627}" {
+       m_sFirstFactionKey "Ses_TKR"
+       m_sSecondFactionKey "RHS_AFRF"
+       m_fComparisonMultiplier 2
+       m_iOperator GREATER
+      }
+     }
+    }
+   }
+  }
+ }
+ coords 1748.894 249.232 2854.843
+}
+$grp SCR_EditorRestrictionZoneEntity : "{6144B0BE2EAC6897}PrefabsEditable/RestrictionZone/E_EditorRestrictionZoneMedium.et" {
+ {
+  coords 2877.539 40.212 3730.7
+ }
+ {
+  coords 3850.326 3.566 2538.438
+  angles -7.626 0.046 0.521
+ }
+}
+$grp SCR_EditorRestrictionZoneEntity : "{B2A519402E9AC209}PrefabsEditable/RestrictionZone/E_EditorRestrictionZoneLarge.et" {
+ {
+  coords 2087.612 21.199 3654.281
+ }
+ {
+  coords 657.157 42.763 3247.276
+  angles -3.702 -0.217 1.637
+ }
+}
+SCR_EditorRestrictionZoneEntity : "{EF72FA7CD87618D5}PrefabsEditable/RestrictionZone/E_EditorRestrictionZoneSmall.et" {
+ coords 1653.235 222.973 2429.573
+}

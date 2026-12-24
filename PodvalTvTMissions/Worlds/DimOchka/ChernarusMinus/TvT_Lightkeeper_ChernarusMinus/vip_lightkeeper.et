@@ -1,0 +1,55 @@
+SCR_ChimeraCharacter : "{D6B3F96C6E3A897A}Worlds/DimOchka/Bystrany/TvT_PeacekeepersSecrets_Bystrany/UN/dim_USAF_UN_HQ.et" {
+ ID "520EC961A090B1EE"
+ components {
+  SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    Name "Смотритель маяка"
+    Icon "{2BD9E70092B5A918}UI/Icons/anatolik.edds"
+   }
+  }
+  SCR_CharacterIdentityComponent "{5584CBC63E092DBC}" {
+   Identity Identity "{5584CBC6363C648B}" {
+    VisualIdentity VisualIdentity "{56E6D9456009D1C4}" {
+     Head "{5793DF10BF10B857}Prefabs/Characters/Heads/Head_White_03_Old.et"
+    }
+   }
+  }
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Hat {
+     Prefab "{0B9BE1F20D044E54}Worlds/DimOchka/ChernarusMinus/TvT_Lightkeeper_ChernarusMinus/peakedandbeard.et"
+    }
+    LoadoutSlotInfo ArmoredVest {
+     Prefab ""
+    }
+    LoadoutSlotInfo Back {
+     Offset 0.002 0 0.002
+    }
+   }
+  }
+  ActionsManagerComponent "{520EA1D2F659CE02}" {
+   additionalActions {
+    DRG_DeathConfirmAction "{6B0E05CE0C615203}" {
+     ParentContextList {
+      "LowerTorso"
+     }
+     UIInfo UIInfo "{685EA7C38E96F29B}" {
+      Name "Подтвердить смерть"
+     }
+     ActionTitle "#drg_ConfirmDeathAction"
+     Duration 3
+     m_sEventMessage "Смотритель убит"
+     m_aObjectivesToDone {
+      "AFRF_WIN"
+     }
+     m_aObjectivesToFail {
+      "ION_WIN"
+     }
+     m_vFactionKey "RHS_AFRF"
+    }
+   }
+  }
+ }
+ coords 2755.803 17.156 1272.702
+ angles 0 0 0
+}

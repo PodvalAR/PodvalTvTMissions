@@ -1,14 +1,74 @@
-GenericEntity : "{52327EA0926E4EC7}PrefabsEditable/Auto/Structures/Military/Flags/E_FlagPole_02_V1_USAF.et" {
- components {
-  SCR_FlagComponent "{5E3C95A1E1EE9681}" {
-   m_aObjectiveNames {
+$grp GenericEntity : "{52327EA0926E4EC7}PrefabsEditable/Auto/Structures/Military/Flags/E_FlagPole_02_V1_USAF.et" {
+ Flag1 {
+  components {
+   SCR_FlagComponent "{5E3C95A1E1EE9681}" {
+    m_aObjectiveNames {
+    }
+    m_aFlagData {
+     PS_FlagData "{6578E944D5ED2B05}" {
+      m_iCaptureCounter 0
+     }
+    }
    }
-   m_aFlagData {
-    PS_FlagData "{6578E944D5ED2B05}" {
-     m_iCaptureCounter 0
+   BaseActionsManagerComponent "{6202D4E6F133BF4A}" {
+    additionalActions {
+     PS_FlagChangeAction "{6202D4E6A53D4B3C}" {
+      Duration 10
+      m_bUseAnimation 1
+      m_fAnimationFPS 60
+     }
     }
    }
   }
+  coords 2265.859 64.151 916.691
+  angles 6.987 -30.522 -22.493
  }
- coords 2265.739 64.791 916.52
+ Flag2 {
+  components {
+   SCR_FlagComponent "{5E3C95A1E1EE9681}" {
+    m_aObjectiveNames {
+    }
+    m_aFlagData {
+     PS_FlagData "{6578E944D5ED2B05}" {
+      m_iCaptureCounter 0
+     }
+    }
+   }
+   BaseActionsManagerComponent "{6202D4E6F133BF4A}" {
+    additionalActions {
+     PS_FlagChangeAction "{6202D4E6A53D4B3C}" {
+      Duration 10
+      m_bUseAnimation 1
+      m_fAnimationFPS 60
+     }
+    }
+   }
+  }
+  coords 2264.66 69.858 870.915
+  angles 12.687 -65.762 -24.909
+ }
+ Flag3 {
+  components {
+   SCR_FlagComponent "{5E3C95A1E1EE9681}" {
+    m_aObjectiveNames {
+    }
+    m_aFlagData {
+     PS_FlagData "{6578E944D5ED2B05}" {
+      m_iCaptureCounter 0
+     }
+    }
+   }
+   BaseActionsManagerComponent "{6202D4E6F133BF4A}" {
+    additionalActions {
+     PS_FlagChangeAction "{6202D4E6A53D4B3C}" {
+      Duration 10
+      m_bUseAnimation 1
+      m_fAnimationFPS 60
+     }
+    }
+   }
+  }
+  coords 2329.742 64.61 879.81
+  angles 6.535 -144.546 -20.451
+ }
 }

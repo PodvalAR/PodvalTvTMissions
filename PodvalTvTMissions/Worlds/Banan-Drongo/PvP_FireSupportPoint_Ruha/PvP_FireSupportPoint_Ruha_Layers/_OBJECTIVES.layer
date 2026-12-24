@@ -1,50 +1,22 @@
-$grp PS_Objective {
- ZONE_USAF {
-  components {
-   RplComponent "{6238766729F75615}" {
-   }
-   Hierarchy "{623876676AE494C1}" {
-   }
-  }
-  coords 2951.533 279.693 11464.642
-  m_sTitle "Опорный пункт удержан"
-  m_iScore 100
-  m_sFactionKey "RHS_USAF"
+$grp StaticModelEntity : "{5B0B219709C92035}PrefabsEditable/Auto/Structures/Military/Camps/TentUSSR_01/E_TentUSSR_01_foundation.et" {
+ {
+  coords 2297.93 60.682 898.326
+  angles 0 69.02 0
  }
+ {
+  coords 2310.005 60.612 891.64
+  angles 0 -50.255 0
+ }
+}
+$grp PS_Objective : "{A4F0B4846EF850C4}Prefabs/Objective/Objective.et" {
  ZONE_AFRF {
-  components {
-   RplComponent "{623876672489E83A}" {
-   }
-   Hierarchy "{623876676FF82BEB}" {
-   }
-  }
-  coords 3205.411 355.615 10891.354
+  coords 2220.226 63.111 1417.172
   m_sTitle "Опорный пункт захвачен"
-  m_iScore 100
   m_sFactionKey "RHS_AFRF"
  }
- KILL_AFRF {
-  components {
-   RplComponent "{623876672489E83A}" {
-   }
-   Hierarchy "{623876676FF82BEB}" {
-   }
-  }
-  coords 3205.411 355.615 10891.354
-  m_sTitle "Разромить противника"
-  m_iScore 100
+ ZONE_USAF {
+  coords 2206.509 63.211 1409.04
+  m_sTitle "Опорный пункт удержан"
   m_sFactionKey "RHS_USAF"
- }
- KILL_USAF {
-  components {
-   RplComponent "{6238766729F75615}" {
-   }
-   Hierarchy "{623876676AE494C1}" {
-   }
-  }
-  coords 2951.533 279.693 11464.642
-  m_sTitle "Разромить противника"
-  m_iScore 100
-  m_sFactionKey "RHS_AFRF"
  }
 }

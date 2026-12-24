@@ -1,0 +1,220 @@
+Vehicle SP01_UAZ469_USSR1 : "{208FEE0BF258449B}Prefabs/Scenarios/SP01/SP01_UAZ469_USSR.et" {
+ coords 6786.257 129.347 8352.738
+ angles -2.323 149.945 1.344
+ m_sAttachmentGroupName "afrf5"
+}
+$grp Vehicle : "{447CFE8D73F95C3E}Prefabs/Vehicles/Wheeled/BTR70/BTR70_AFRF.et" {
+ BTR70_AFRF2 {
+  coords 6699.465 132.797 8336.978
+  angles 0.08 -133.184 -2.529
+  m_sAttachmentGroupName "afrf6"
+ }
+ BTR70_AFRF1 {
+  coords 6691.708 132.807 8336.928
+  angles -3.584 -163.569 2.668
+  m_sAttachmentGroupName "afrf7"
+ }
+ BTR70_AFRF3 {
+  coords 9267.695 92.858 9641.53
+  angles 1.773 -172.243 0.242
+  m_sAttachmentGroupName "afrf"
+ }
+}
+$grp SCR_AIGroup : "{8403DA6F9500E9FA}Prefabs/Groups/OPFOR/RHS_AFRF/Regular/Desert/Group_RHS_AFRF_Desert_Base.et" {
+ afrf5 {
+  coords 6789.033 129.309 8352.268
+  angles 0 58.207 0
+  m_aUnitPrefabSlots {
+   "{3B656DE0801D683B}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_Officer.et"
+  }
+  m_sCustomNameSet "Командир 3 батальона 142-го ОДШБР"
+ }
+ {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 1
+   }
+  }
+  coords 6804.613 128.963 8345.793
+  angles 0 -120.217 0
+  m_aUnitPrefabSlots {
+   "{64E712375F1C25D1}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_SL.et"
+   "{19FFFECF3A8F1948}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_SR.et"
+   "{D1C78AE91411999E}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_AT.et"
+   "{A411D82F526B2320}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_AAT.et"
+   "{A3B47F4AB1E8DABE}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_MG_Opt.et"
+   "{DC6D33B961595968}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_Rfl1.et"
+   "{B0390759DD9DD646}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_Rfl2.et"
+   "{498C8671088227B4}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_Medic.et"
+   "{521E2A1EFF0ACB29}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_Sniper.et"
+  }
+  m_sCustomNameSet "Отделение ВДВ"
+ }
+ afrf7 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 1
+    m_iPlatoonCallsign 1
+    m_iSquadCallsign 1
+   }
+  }
+  coords 6689.629 131.99 8306.248
+  angles 0 -33.401 0
+  m_aUnitPrefabSlots {
+   "{64E712375F1C25D1}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_SL.et"
+   "{19FFFECF3A8F1948}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_SR.et"
+   "{A3B47F4AB1E8DABE}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_MG_Opt.et"
+   "{415FCE2A85AC0ADB}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_MGAB.et"
+   "{DC6D33B961595968}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_Rfl1.et"
+   "{B0390759DD9DD646}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_Rfl2.et"
+   "{498C8671088227B4}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_Medic.et"
+   "{9E144517081D7C3F}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/dim_VDV_D_Crew.et"
+   "{AB0B61BFF057783E}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/dim_VDV_D_Crew_Gunner.et"
+  }
+  m_sCustomNameSet "Отделение ВДВ на БТР-70"
+ }
+ afrf6 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 1
+    m_iPlatoonCallsign 1
+   }
+  }
+  coords 6703.617 132.404 8315.472
+  angles 0 -33.401 0
+  m_aUnitPrefabSlots {
+   "{64E712375F1C25D1}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_SL.et"
+   "{19FFFECF3A8F1948}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_SR.et"
+   "{A3B47F4AB1E8DABE}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_MG_Opt.et"
+   "{415FCE2A85AC0ADB}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_MGAB.et"
+   "{55A54BA0D178412D}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_Rfl3.et"
+   "{68916E98A414C81A}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_Rfl4.et"
+   "{498C8671088227B4}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_Medic.et"
+   "{9E144517081D7C3F}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/dim_VDV_D_Crew.et"
+   "{AB0B61BFF057783E}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/dim_VDV_D_Crew_Gunner.et"
+  }
+  m_sCustomNameSet "Отделение ВДВ на БТР-70"
+ }
+ {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 1
+    m_iSquadCallsign 1
+   }
+  }
+  coords 6757.57 132.045 8260.568
+  angles 0 -79.843 0
+  m_aUnitPrefabSlots {
+   "{64E712375F1C25D1}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_SL.et"
+   "{19FFFECF3A8F1948}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_SR.et"
+   "{D1C78AE91411999E}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_AT.et"
+   "{A411D82F526B2320}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_AAT.et"
+   "{A3B47F4AB1E8DABE}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_MG_Opt.et"
+   "{B0390759DD9DD646}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_Rfl2.et"
+   "{8D0D2261A8F15F71}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_Rfl5.et"
+   "{498C8671088227B4}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_Medic.et"
+   "{521E2A1EFF0ACB29}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_Sniper.et"
+  }
+  m_sCustomNameSet "Отделение ВДВ"
+ }
+ afrf {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 2
+   }
+  }
+  coords 9273.249 92.499 9636.79
+  angles 0 -80.61 0
+  m_aUnitPrefabSlots {
+   "{64E712375F1C25D1}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_SL.et"
+   "{19FFFECF3A8F1948}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_SR.et"
+   "{A3B47F4AB1E8DABE}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_MG_Opt.et"
+   "{415FCE2A85AC0ADB}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_MGAB.et"
+   "{55A54BA0D178412D}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_Rfl3.et"
+   "{8D0D2261A8F15F71}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_Rfl5.et"
+   "{498C8671088227B4}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_Medic.et"
+   "{9E144517081D7C3F}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/dim_VDV_D_Crew.et"
+   "{AB0B61BFF057783E}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/dim_VDV_D_Crew_Gunner.et"
+  }
+  m_sCustomNameSet "Отделение ВДВ на БТР-70"
+ }
+ afrf2 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 2
+    m_iPlatoonCallsign 1
+   }
+  }
+  coords 9272.384 92.574 9655.938
+  angles 0 -103.651 0
+  m_aUnitPrefabSlots {
+   "{64E712375F1C25D1}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_SL.et"
+   "{19FFFECF3A8F1948}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_SR.et"
+   "{D1C78AE91411999E}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_AT.et"
+   "{A411D82F526B2320}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_AAT.et"
+   "{DC6D33B961595968}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_Rfl1.et"
+   "{55A54BA0D178412D}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_Rfl3.et"
+   "{498C8671088227B4}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_Medic.et"
+  }
+  m_sCustomNameSet "Отделение ВДВ на К4386 \"Тайфун-ВДВ\""
+ }
+ afrf3 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 2
+    m_iPlatoonCallsign 1
+    m_iSquadCallsign 1
+   }
+  }
+  coords 9269.453 92.452 9668.007
+  angles 0 -103.651 0
+  m_aUnitPrefabSlots {
+   "{64E712375F1C25D1}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_SL.et"
+   "{19FFFECF3A8F1948}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_SR.et"
+   "{D1C78AE91411999E}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_AT.et"
+   "{A411D82F526B2320}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_AAT.et"
+   "{68916E98A414C81A}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_Rfl4.et"
+   "{8D0D2261A8F15F71}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_Rfl5.et"
+  }
+  m_sCustomNameSet "Отделение ВДВ на К4386 \"Тайфун-ВДВ\""
+ }
+ afrf4 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 2
+    m_iPlatoonCallsign 2
+   }
+  }
+  coords 9266.548 92.024 9679.968
+  angles 0 -103.651 0
+  m_aUnitPrefabSlots {
+   "{64E712375F1C25D1}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_SL.et"
+   "{68916E98A414C81A}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/VDV/Desert/New/dim_VDV_D_Rfl4.et"
+  }
+  m_sCustomNameSet "Экипаж ЗУ-23"
+ }
+}
+Vehicle Ural4320_transport_covered1 : "{D9B91FAB817A6033}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_transport_covered.et" {
+ coords 6817.349 128.985 8357.469
+ angles 0.698 -134.154 -4.412
+}
+$grp Vehicle : "{E836092AB606CE4A}Prefabs/Vehicles/Wheeled/K4386/K4386_Armed_Tan.et" {
+ K4386_Armed_Tan1 {
+  coords 9267.017 92.873 9657.843
+  angles 0 168.724 0
+  m_sAttachmentGroupName "afrf2"
+ }
+ K4386_Armed_Tan2 {
+  coords 9263.919 92.572 9669.719
+  angles 1.728 164.884 -0.467
+  m_sAttachmentGroupName "afrf3"
+ }
+}
+GenericEntity : "{F5EF4223ACA6169C}PrefabsEditable/Auto/Structures/Military/Flags/E_FlagPole_02_V1_AFRF.et" {
+ coords 6792.607 137.434 8344.941
+}
+Vehicle Ural4320_ZU1 : "{FD109F3702AAB392}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_ZU23.et" {
+ coords 9261.582 92.235 9680.909
+ angles 0 166.562 0
+ m_sAttachmentGroupName "afrf4"
+}

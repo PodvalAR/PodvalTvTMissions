@@ -1,0 +1,42 @@
+SCR_ChimeraCharacter : "{DC38405EA6ECA687}Worlds/DimOchka/Zimnitrita/TvT_SNebaPrivet_Zimnitrita/RUS/HALO/dim_HALO_VDV_SL.et" {
+ ID "520EC961A090B1EE"
+ components {
+  CharacterWeaponSlotComponent "{520EA1D2F659CFAB}" {
+   WeaponTemplate "{88AC71CAC7E05317}Prefabs/Weapons/Rifles/AK200/AK200_SpecOps_3.et"
+  }
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Hat {
+     Prefab "{1DA4D6FD9ED526D8}Prefabs/Characters/HeadGear/Helmet_Spartan3/dim_Helmet_Spartan3_MC.et"
+    }
+    LoadoutSlotInfo Jacket {
+     Prefab "{7F453261721CCE10}Prefabs/Characters/Uniforms/Shirt_CP_G3/CP_G3_Shirt_ColA_BaseT_RollS_MC.et"
+    }
+    LoadoutSlotInfo Pants {
+     Prefab "{5FB97B757511D4AA}Prefabs/Characters/Uniforms/Pants_CP_G3/CP_G3_Pants_no_kpads_MC.et"
+    }
+    LoadoutSlotInfo Boots {
+     Prefab "{09E2F277F5B672E8}Prefabs/Characters/Footwear/Solomon_4dgtx.et"
+    }
+    LoadoutSlotInfo Back {
+     Prefab ""
+    }
+    LoadoutSlotInfo HandWear {
+     Prefab "{B9FA26F5990CDEDD}Prefabs/Characters/Handwear/Gloves_MechanixMpact/Gloves_mpack_MC.et"
+    }
+   }
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{68A2CC320EE0CC0E}" {
+     TargetStorage "Pants/CP_G3_Pants_no_kpads_MC.et"
+    }
+    ItemsInitConfigurationItem "{68A2CC320EF5FDA1}" {
+     TargetStorage "Pants/CP_G3_Pants_no_kpads_MC.et"
+    }
+   }
+  }
+ }
+ coords 5256.898 179.486 3644.439
+ angles 0 120 0
+}

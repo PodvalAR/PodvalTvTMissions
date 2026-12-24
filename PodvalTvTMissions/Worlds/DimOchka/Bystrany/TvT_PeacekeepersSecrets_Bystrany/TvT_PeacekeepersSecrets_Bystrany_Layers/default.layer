@@ -1,0 +1,142 @@
+SCR_MapEntity MapEntity_Bystrany1 : "{EDFC9BFB5D9F2241}Prefabs/Props/MapEntity_Bystrany.et" {
+ coords 5503.174 212.741 7268.459
+}
+SCR_AIWorld : "{E0A05C76552E7F58}Prefabs/AI/SCR_AIWorld.et" {
+ coords 13071.883 6 10120.916
+}
+PerceptionManager PerceptionManager1 : "{028DAEAD63E056BE}Prefabs/World/Game/PerceptionManager.et" {
+ coords 13075.575 6 10116.745
+}
+PS_GameModeCoop PS_GameMode_Lobby1 : "{9C2001FE7A2F2281}Prefabs/MP/Modes/PS_GameMode_Lobby.et" {
+ components {
+  SCR_TimeAndWeatherHandlerComponent "{5EE3229927D4D2F5}" {
+   m_bUsePredefineStartingTimeAndWeather 1
+   m_aStartingWeatherAndTime {
+    SCR_TimeAndWeatherState "{6AFABB2F523DE977}" {
+     m_sWeatherPresetName "Cloudy"
+     m_iStartingHour 14
+     m_iStartingMinutes 54
+    }
+   }
+  }
+ }
+ coords 13072.121 6 10118.174
+ m_iFreezeTime 360000
+ m_iHardFreezeTime 10000
+ {
+  SCR_FactionManager "6AD76D181978D5BD" {
+   ID "5ED9088735FF2D8B"
+   Factions {
+    SCR_Faction "{5978B9CE6585BBE8}" {
+     FactionColor 0.016 0.552 0.9047 1
+     UIInfo SCR_FactionUIInfo "{5977478D568C0938}" {
+      Name "Миротворческие силы ООН"
+      Icon "{3BB03F8B0F67652A}Assets/Props/Fabric/Flags/UN_Flag_icon.edds"
+      m_sNameUpper "Миротворческие силы ООН"
+     }
+     m_OutlineFactionColor 0.011 0.324 0.533 1
+     m_NotificationFactionColor 0.016 0.552 0.905 1
+     m_NotificationTextFactionColor 0.011 0.324 0.533 1
+     m_sFactionFlag "{050FD4B166F57D6F}Assets/Props/Fabric/Flags/UN_Flag_big.edds"
+     m_FactionFlagMaterial "{5DB0C2B8BE5D4DA8}Assets/Props/Fabric/Flags/Data/dim_Flag_1_2_UN.emat"
+     m_CallsignInfo SCR_FactionCallsignInfo "{5977478D568C093C}" {
+      m_aCompanyNames {
+       SCR_CallsignInfo "{5977478D568C0922}" {
+        m_sCallsign "UN Альфа"
+       }
+       SCR_CallsignInfo "{5977478D568C0921}" {
+        m_sCallsign "UN Браво"
+       }
+       SCR_CallsignInfo "{5977478D568C0920}" {
+        m_sCallsign "UN Чарли"
+       }
+       SCR_CallsignInfo "{5977478D568C0927}" {
+        m_sCallsign "UN Дельта"
+       }
+       SCR_CallsignInfo "{5977478D568C0926}" {
+        m_sCallsign "UN Эхо"
+       }
+      }
+     }
+    }
+    SCR_Faction "{5CC8DE37E1FF0F7A}" {
+     UIInfo SCR_FactionUIInfo "{5CC8B5EDA0CDBD62}" {
+      Name "Миротворческие силы ООН"
+      Icon "{3BB03F8B0F67652A}Assets/Props/Fabric/Flags/UN_Flag_icon.edds"
+      m_sNameUpper "Миротворческие силы ООН"
+     }
+     m_sFactionFlag "{050FD4B166F57D6F}Assets/Props/Fabric/Flags/UN_Flag_big.edds"
+     m_FactionFlagMaterial "{5DB0C2B8BE5D4DA8}Assets/Props/Fabric/Flags/Data/dim_Flag_1_2_UN.emat"
+     m_CallsignInfo SCR_FactionCallsignInfo "{5CC8BB97E017CDBC}" {
+      m_bIsAssignedRandomly 1
+      m_aCompanyNames {
+       SCR_CallsignInfo "{55CCB792CD021D5C}" {
+        m_sCallsign "UN Альфа"
+       }
+       SCR_CallsignInfo "{55CCB792CCD598D3}" {
+        m_sCallsign "UN Браво"
+       }
+       SCR_CallsignInfo "{55CCB792CC9C7AD6}" {
+        m_sCallsign "UN Чарли"
+       }
+       SCR_CallsignInfo "{55CCB792CCB4D441}" {
+        m_sCallsign "UN Дельта"
+       }
+       SCR_CallsignInfo "{55CCB792CC5F08F3}" {
+        m_sCallsign "UN Эхо"
+       }
+      }
+      m_aPlatoonNames {
+       SCR_CallsignInfo "{5977478D568C092A}" {
+       }
+       SCR_CallsignInfo "{5977478D568C0929}" {
+       }
+       SCR_CallsignInfo "{5977478D568C0928}" {
+       }
+       SCR_CallsignInfo "{5977478D568C092F}" {
+       }
+       SCR_CallsignInfo "{65F2714A76E45904}" {
+       }
+       SCR_CallsignInfo "{65F2714A7709110E}" {
+       }
+       SCR_CallsignInfo "{65F2714A775E9BAB}" {
+       }
+      }
+      m_aSquadNames {
+       SCR_CallsignInfo "{5977478D568C092E}" {
+       }
+       SCR_CallsignInfo "{5977478D568C092D}" {
+       }
+       SCR_CallsignInfo "{5977478D568D935E}" {
+       }
+       SCR_CallsignInfo "{5977478D568D935F}" {
+       }
+       SCR_CallsignInfo "{65F2714A721E080B}" {
+       }
+       SCR_CallsignInfo "{65F2714A7238D57C}" {
+       }
+       SCR_CallsignInfo "{65F2714A7240E0F7}" {
+       }
+      }
+      m_sCallsignCharacterFormat "%1-%2%3%4"
+      m_sCallsignCharacterWithRoleFormat ""
+     }
+    }
+    SCR_Faction "{604D1A678A26714B}" {
+     m_aFriendlyFactionsIds {
+      "USSR"
+      ""
+     }
+    }
+   }
+  }
+ }
+}
+GenericEntity : "{E6FC6DD69FA3479F}Prefabs/System/DRG_MissionEndTimerPrefab.et" {
+ components {
+  DRG_MissionEndTimerComponent "{651B0839B21B3BBF}" {
+   m_iMissionTime 2700
+  }
+ }
+ coords 5303.335 227.4 7247.627
+}

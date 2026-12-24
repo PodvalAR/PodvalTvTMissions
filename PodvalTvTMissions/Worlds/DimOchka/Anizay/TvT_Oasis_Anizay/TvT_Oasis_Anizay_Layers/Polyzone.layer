@@ -1,0 +1,260 @@
+$grp GenericEntity : "{3D78D7D606FF9818}PrefabsEditable/Auto/Structures/Military/Flags/E_FlagPole_NoCapture.et" {
+ flag1 {
+  coords 8379.673 93.191 5216.047
+ }
+ flag2 {
+  coords 8446.918 83.405 4915.869
+ }
+ flag3 {
+  coords 8464.887 86.402 5349.785
+ }
+ flag4 {
+  coords 8309.9 99.842 5020.593
+ }
+}
+GenericEntity : "{592E8C59C778A189}Prefabs/System/GUB_ZoneControlBetweenFactionsPrefab.et" {
+ components {
+  GUB_ZoneControlComponent "{66E34DFE0E54C4B7}" {
+   m_aControlLogics {
+    GUB_ZoneControlLogic "{6AFAD59E773C9AB7}" {
+     m_bAdvanceGameStage 1
+     m_sSuccessObjectiveNames {
+      "NOAK_WIN"
+     }
+     m_sFailedObjectiveNames {
+      "FR_WIN"
+     }
+     m_sMessage "Оазис захвачен"
+     m_Timer GUB_ZoneControlTimer "{6AFAD59E733FE342}" {
+      timeToComplete 180
+     }
+     m_ZoneController GUB_ZoneController "{6AFAD59E7D854A82}" {
+      m_sZoneEntityName "capture"
+     }
+     m_FlagController GUB_FlagController "{6AFAD59E7D0566F9}" {
+      m_aFlagNames {
+       "flag1"
+       "flag2"
+       "flag3"
+       "flag4"
+      }
+      m_fStartFactionKey "FR"
+      m_fEndFactionKey "DIM_PLA"
+     }
+     m_aConditions {
+      GUB_ZoneControlBetweenFactionsCondition "{6AFAD59E86BF7366}" {
+       m_sFirstFactionKey "DIM_PLA"
+       m_sSecondFactionKey "FR"
+       m_fComparisonMultiplier 2
+       m_iOperator GREATER
+      }
+     }
+    }
+   }
+  }
+ }
+ coords 8759.741 94.302 4942.874
+}
+PolylineShapeEntity capture : "{BD11B8FAA469D169}Prefabs/PolyZone/PolyZone.et" {
+ components {
+  PS_PolyZone "{60E90266F25533F6}" {
+   m_cPolygonColor 0.875 0.82 0.655 1
+   m_fPolygonUVScale 0.44
+   m_cPolygonBorderColor 0.502 0.221 0 1
+   m_aVisibleForFactions {
+    "FR"
+    "DIM_PLA"
+    ""
+    ""
+   }
+  }
+ }
+ coords 8522.577 78.872 4941.336
+ Points {
+  ShapePoint "{6AFAD59E449868E2}" {
+   Position -6.074 0.136 -15.345
+  }
+  ShapePoint "{6AFAD59E444E099E}" {
+   Position -14.091 0.256 -31.794
+  }
+  ShapePoint "{6AFAD59E4781CE92}" {
+   Position -19.844 1.511 -37.471
+  }
+  ShapePoint "{6AFAD59E47193244}" {
+   Position -50.684 0.956 -38.454
+  }
+  ShapePoint "{6AFAD59E463147BF}" {
+   Position -73.427 0.677 -33.055
+  }
+  ShapePoint "{6AFAD59E4104EAA7}" {
+   Position -127.912 -0.018 -6.384
+  }
+  ShapePoint "{6AFAD59E40E99B10}" {
+   Position -153.104 -0.19 6.987
+  }
+  ShapePoint "{6AFAD59E405383D4}" {
+   Position -201.097 -0.01 33.139
+  }
+  ShapePoint "{6AFAD59E432861A4}" {
+   Position -242.527 1.121 56.309
+  }
+  ShapePoint "{6AFAD59E437517B4}" {
+   Position -253.687 1.82 62.818
+  }
+  ShapePoint "{6AFAD59E4226F355}" {
+   Position -255.524 2.047 68.25
+  }
+  ShapePoint "{6AFAD59E42664C7E}" {
+   Position -255.334 1.903 80.865
+  }
+  ShapePoint "{6AFAD59E4D352112}" {
+   Position -246.766 0.371 107.467
+  }
+  ShapePoint "{6AFAD59E4D494C3B}" {
+   Position -244.216 -0.224 122.213
+  }
+  ShapePoint "{6AFAD59E4C8E7A4C}" {
+   Position -242.254 -0.659 138.395
+  }
+  ShapePoint "{6AFAD59E4C67AD40}" {
+   Position -242.781 -0.764 147.919
+  }
+  ShapePoint "{6AFAD59E4C583E22}" {
+   Position -242.701 -0.757 161.262
+  }
+  ShapePoint "{6AFAD59E4F901520}" {
+   Position -238.871 -0.851 175.929
+  }
+  ShapePoint "{6AFAD59E4FCC4CAD}" {
+   Position -231.049 -0.765 184.758
+  }
+  ShapePoint "{6AFAD59E4EA12720}" {
+   Position -219.126 -0.764 191.283
+  }
+  ShapePoint "{6AFAD59E4E952DBB}" {
+   Position -208.96 -0.607 205.673
+  }
+  ShapePoint "{6AFAD59E4ED3873F}" {
+   Position -201.727 -0.687 214.238
+  }
+  ShapePoint "{6AFAD59E4E155629}" {
+   Position -201.175 -0.604 227.877
+  }
+  ShapePoint "{6AFAD59E49CAD80F}" {
+   Position -200.854 -0.56 247.356
+  }
+  ShapePoint "{6AFAD59E490A5156}" {
+   Position -198.696 -0.56 261.694
+  }
+  ShapePoint "{6AFAD59E494337C6}" {
+   Position -193.742 -0.455 276.529
+  }
+  ShapePoint "{6AFAD59E48246D6C}" {
+   Position -187.558 -0.431 285.038
+  }
+  ShapePoint "{6AFAD59E486F53E2}" {
+   Position -172.995 -0.812 301.259
+  }
+  ShapePoint "{6AFAD59E4BBDE4F1}" {
+   Position -162.741 -1.118 309.529
+  }
+  ShapePoint "{6AFAD59E4B758CE1}" {
+   Position -147.817 -1.264 322.021
+  }
+  ShapePoint "{6AFAD59E4AAD6561}" {
+   Position -134.461 -1.035 337.302
+  }
+  ShapePoint "{6AFAD59E4AEC602B}" {
+   Position -129.722 -0.746 352.207
+  }
+  ShapePoint "{6AFAD59E4A076E58}" {
+   Position -125.732 -0.632 366.837
+  }
+  ShapePoint "{6AFAD59E55C06167}" {
+   Position -119.983 -0.597 374.02
+  }
+  ShapePoint "{6AFAD59E55720A3B}" {
+   Position -98.322 -0.631 388.197
+  }
+  ShapePoint "{6AFAD59E54B956F5}" {
+   Position -88.935 -0.644 399.337
+  }
+  ShapePoint "{6AFAD59E54C5F4F0}" {
+   Position -82.345 -0.649 412.818
+  }
+  ShapePoint "{6AFAD59E5787EB6C}" {
+   Position -78.158 -0.63 416.189
+  }
+  ShapePoint "{6AFAD59E57C2842F}" {
+   Position -64.593 -0.528 417.021
+  }
+  ShapePoint "{6AFAD59E57446A65}" {
+   Position -44.982 -0.472 414.652
+  }
+  ShapePoint "{6AFAD59E56103BEF}" {
+   Position -42.367 -0.383 407.359
+  }
+  ShapePoint "{6AFAD59E51A092AC}" {
+   Position -42.166 -0.323 389.028
+  }
+  ShapePoint "{6AFAD59E51F00886}" {
+   Position -39.791 -0.374 373.785
+  }
+  ShapePoint "{6AFAD59E50A693B4}" {
+   Position -41.378 -0.557 361.01
+  }
+  ShapePoint "{6AFAD59E50FD291C}" {
+   Position -48.649 -0.655 349.738
+  }
+  ShapePoint "{6AFAD59E5010581D}" {
+   Position -52.755 -0.767 340.32
+  }
+  ShapePoint "{6AFAD59E53A310DA}" {
+   Position -52.617 -1.091 320.821
+  }
+  ShapePoint "{6AFAD59E53084D42}" {
+   Position -51.965 -1.768 293.937
+  }
+  ShapePoint "{6AFAD59E5345D632}" {
+   Position -51.161 -1.608 274.434
+  }
+  ShapePoint "{6AFAD59E529287C6}" {
+   Position -44.87 -1.342 258.677
+  }
+  ShapePoint "{6AFAD59E52411DEC}" {
+   Position -38.867 -0.79 240.476
+  }
+  ShapePoint "{6AFAD59E5D9D9637}" {
+   Position -34.842 -0.615 219.854
+  }
+  ShapePoint "{6AFAD59E5D44174B}" {
+   Position -30.598 -0.561 192.362
+  }
+  ShapePoint "{6AFAD59E5C8D0F2E}" {
+   Position -28.859 -0.689 177.995
+  }
+  ShapePoint "{6AFAD59E5C007024}" {
+   Position -18.752 -0.437 160.96
+  }
+  ShapePoint "{6AFAD59E5C4536AA}" {
+   Position -9.571 -0.164 150.55
+  }
+  ShapePoint "{6AFAD59E5F2C497B}" {
+   Position 2.096 -0.836 142.773
+  }
+  ShapePoint "{6AFAD59E5F63D6C9}" {
+   Position 20.751 -0.886 132.896
+  }
+  ShapePoint "{6AFAD59E5EA2F196}" {
+   Position 32.828 -0.674 128.423
+  }
+ }
+}
+GenericEntity : "{E6FC6DD69FA3479F}Prefabs/System/DRG_MissionEndTimerPrefab.et" {
+ components {
+  DRG_MissionEndTimerComponent "{651B0839B21B3BBF}" {
+   m_iMissionTime 2700
+  }
+ }
+ coords 7389.971 144.146 9343.55
+}

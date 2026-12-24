@@ -1,0 +1,215 @@
+$grp GenericEntity : "{2589F6701A2207A1}PrefabsEditable/Auto/Structures/Military/Radio/RadioStation.et" {
+ {
+  components {
+   SCR_FlagComponent "{5E3C95A1E1EE9681}" {
+    m_aObjectiveNames {
+     "USAF_WIN1"
+    }
+    m_sFactionKey "RHS_AFRF"
+    m_bUseAdvanceGameState 0
+    m_sUseNotification 0
+    m_sNotificationText "Южная часть руин захвачена"
+   }
+  }
+  coords 1996.393 4.223 2899.474
+  angles 0 75 0
+ }
+ {
+  components {
+   SCR_FlagComponent "{5E3C95A1E1EE9681}" {
+    m_aObjectiveNames {
+     "USAF_WIN2"
+    }
+    m_sFactionKey "RHS_AFRF"
+    m_bUseAdvanceGameState 0
+    m_sUseNotification 0
+    m_sNotificationText "Северная часть руин захвачена"
+   }
+  }
+  coords 1986.666 5.765 3139.919
+  angles 0 -105 0
+ }
+}
+$grp PS_MissionDescription : "{3136BE42592F3B1B}PrefabsEditable/MissionDescription/EditableMissionDescription.et" {
+ {
+  coords 6876.31 5.565 6301.583
+  m_sTitle "Правила и задачи"
+  m_sDescriptionLayout "{41DAF7B7061DC0BC}UI/MissionDescription/DescriptionEditable.layout"
+  m_sTextData "ПРАВИЛА:"\
+  "1. Правила проекта."\
+  ""\
+  "ЗАДАЧИ:"\
+  "• РФ: "\
+  " 1. Удержать все руины."\
+  ""\
+  "• США:"\
+  " 1. Захватить все руины (северная и южная части)."\
+  ""\
+  "ДОПОЛНИТЕЛЬНО:"\
+  "1. У ВС РФ имеются стационарные орудия, ПТУРы, мины."
+  m_aVisibleForFactions {
+   "RHS_AFRF"
+   "RHS_USAF"
+   "CCA"
+   ""
+  }
+  m_bEmptyFactionVisibility 1
+ }
+ {
+  coords 6876.31 5.565 6301.583
+  m_sTitle "Обстановка"
+  m_sDescriptionLayout "{41DAF7B7061DC0BC}UI/MissionDescription/DescriptionEditable.layout"
+  m_sTextData "2025 г., начало Декабря"\
+  "После нескольких дней ожесточённых боёв за подступы к Заричному подразделения ВС РФ смогли занять стратегически важный подход к городу. Американские силы отступив, оставивили после себя практически разрушенный населённый пункт. Российские войска закрепились среди руин, однако их продвижение не осталось незамеченным."\
+  ""\
+  "Командование 82-й воздушно-десантной дивизии США готовит контрудар с целью выбить врага с окрестностей Заричного и не допустить дальнейшего продвижения российских сил. Тем временем подразделения ВС РФ спешно оборудуют оборонительные позиции, подтягивают подкрепления и готовятся встретить наступающего противника. Ближайшие часы определят, кто сохранит контроль над населённым пунктом."\
+  ""
+  m_aVisibleForFactions {
+   "RHS_AFRF"
+   "RHS_USAF"
+   "CCA"
+   ""
+  }
+  m_bEmptyFactionVisibility 1
+ }
+}
+GenericEntity : "{37F035D9CDAD9A15}Prefabs/Compositions/Misc/SubCompositions/Furniture/Table_Desk_USSR_01.et" {
+ coords 1996.671 3.313 2898.467
+ angles 0 72.185 0
+}
+GenericEntity : "{942A96E02BC7AFA6}Prefabs/Items/Equipment/Maps/Map_Paper_01/Map_Paper_01_unfolded_table_USSR.et" {
+ coords 1996.391 4.211 2899.408
+ angles 0 -105 0
+}
+$grp PS_Objective : "{A4F0B4846EF850C4}Prefabs/Objective/Objective.et" {
+ AFRF_WIN {
+  coords 6927.594 8.248 6204.361
+  m_sTitle "Северные руины удержаны"
+  m_iScore 50
+  m_sFactionKey "RHS_AFRF"
+ }
+ USAF_WIN1 {
+  coords 6927.594 8.248 6204.361
+  m_sTitle "Южные руины захвачены"
+  m_iScore 50
+  m_sFactionKey "RHS_USAF"
+ }
+ USAF_WIN2 {
+  coords 6927.594 8.248 6204.361
+  m_sTitle "Северные руины захвачены"
+  m_iScore 50
+  m_sFactionKey "RHS_USAF"
+ }
+ AFRF_WIN2 {
+  coords 6927.594 8.248 6204.361
+  m_sTitle "Южные руины удержаны"
+  m_iScore 50
+  m_sFactionKey "RHS_AFRF"
+ }
+}
+$grp PS_ManualMarker : "{CD85ADE9E0F54679}PrefabsEditable/Markers/EditableMarker.et" {
+ {
+  coords 1986.636 5.895 3139.899
+  angles 0 20 0
+  m_sImageSet "{FDD5423E69D007F8}UI/Textures/Icons/icons_wrapperUI-128.imageset"
+  m_sImageSetGlow "{6980E83C053C9B5D}UI/Textures/Icons/icons_wrapperUI-128-glow.imageset"
+  m_MarkerColor 0.871 0.109 0.109 1
+  m_sQuadName "favouriteOff"
+  m_fWorldSize 100
+  m_sDescription "Северные руины"
+  m_bUseWorldScale 0
+  m_aVisibleForFactions {
+   "RHS_AFRF"
+   "RHS_USAF"
+   "RHS_ION"
+   "Ses_CDF"
+   "Ses_ChDKZ"
+   "Ses_TKR"
+   "Ses_TKA"
+   "Drg_IGF"
+   "Drg_PIR"
+   "UK"
+   "USSR"
+   "US"
+   "FIA"
+   "Drg_VCA"
+   ""
+   ""
+  }
+  m_bVisibleForEmptyFaction 1
+  m_bShowForAnyFaction 1
+ }
+ {
+  coords 1996.373 4.218 2899.495
+  angles 0 20 0
+  m_sImageSet "{FDD5423E69D007F8}UI/Textures/Icons/icons_wrapperUI-128.imageset"
+  m_sImageSetGlow "{6980E83C053C9B5D}UI/Textures/Icons/icons_wrapperUI-128-glow.imageset"
+  m_MarkerColor 0.871 0.109 0.109 1
+  m_sQuadName "favouriteOff"
+  m_fWorldSize 100
+  m_sDescription "Южные руины"
+  m_bUseWorldScale 0
+  m_aVisibleForFactions {
+   "RHS_AFRF"
+   "RHS_USAF"
+   "RHS_ION"
+   "Ses_CDF"
+   "Ses_ChDKZ"
+   "Ses_TKR"
+   "Ses_TKA"
+   "Drg_IGF"
+   "Drg_PIR"
+   "UK"
+   "USSR"
+   "US"
+   "FIA"
+   "Drg_VCA"
+   ""
+   ""
+  }
+  m_bVisibleForEmptyFaction 1
+  m_bShowForAnyFaction 1
+ }
+ {
+  coords 1997.293 7.173 2859.016
+  m_sImageSet "{FDD5423E69D007F8}UI/Textures/Icons/icons_wrapperUI-128.imageset"
+  m_sImageSetGlow "{6980E83C053C9B5D}UI/Textures/Icons/icons_wrapperUI-128-glow.imageset"
+  m_MarkerColor 0.502 0 0 1
+  m_sQuadName "exclamationCircle"
+  m_fWorldSize 50
+  m_sDescription "2Б9 Василек"
+  m_bUseWorldScale 0
+  m_aVisibleForFactions {
+   "RHS_AFRF"
+  }
+  m_aHideOnGameModeStates {
+   PREGAME
+   SLOTSELECTION
+  }
+ }
+ {
+  coords 1940.163 7.291 3163.115
+  m_sImageSet "{FDD5423E69D007F8}UI/Textures/Icons/icons_wrapperUI-128.imageset"
+  m_sImageSetGlow "{6980E83C053C9B5D}UI/Textures/Icons/icons_wrapperUI-128-glow.imageset"
+  m_MarkerColor 0.502 0 0 1
+  m_sQuadName "exclamationCircle"
+  m_fWorldSize 50
+  m_sDescription "2Б9 Василек"
+  m_bUseWorldScale 0
+  m_aVisibleForFactions {
+   "RHS_AFRF"
+  }
+  m_aHideOnGameModeStates {
+   PREGAME
+   SLOTSELECTION
+  }
+ }
+}
+GenericEntity : "{E6FC6DD69FA3479F}Prefabs/System/DRG_MissionEndTimerPrefab.et" {
+ components {
+  DRG_MissionEndTimerComponent "{651B0839B21B3BBF}" {
+   m_iMissionTime 2700
+  }
+ }
+ coords 5547.709 15.194 4020.56
+}

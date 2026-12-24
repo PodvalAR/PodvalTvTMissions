@@ -1,0 +1,43 @@
+$grp PS_MissionDescription : "{3136BE42592F3B1B}PrefabsEditable/MissionDescription/EditableMissionDescription.et" {
+ {
+  coords 131.983 114.409 6550.181
+  m_sTitle "Правила и задачи"
+  m_sTextData "НАПА запрещено покидать СИНИЙ триггер"\
+  ""\
+  "Для захвата базы необходимо двукратное преимущество в КРАСНОМ триггере на протяжении ТРЁХ МИНУТ."\
+  ""\
+  "Играйте честно!"\
+  ""
+  m_aVisibleForFactions {
+   "RHS_AFRF"
+   "Ses_NAPA"
+   ""
+  }
+  m_bEmptyFactionVisibility 1
+  m_bShowForAnyFaction 1
+ }
+ {
+  coords 313.171 114.009 6534.125
+  m_sTitle "Дополнительно НАПА"
+  m_sTextData "На башнях установлены стационарные M-60"\
+  ""\
+  "Расположение известно только НАПА"\
+  "(Зелёные метки на башнях)"\
+  ""
+  m_aVisibleForFactions {
+   "Ses_NAPA"
+  }
+ }
+}
+$grp PS_Objective : "{A4F0B4846EF850C4}Prefabs/Objective/Objective.et" {
+ AFRF_WIN {
+  coords 312.21 114.02 6534.283
+  m_sTitle "База Захвачена"
+  m_sFactionKey "RHS_AFRF"
+ }
+ NAPA_WIN {
+  coords 327.73 113.149 6601.041
+  m_sTitle "База Удержана"
+  m_sFactionKey "Ses_NAPA"
+ }
+}

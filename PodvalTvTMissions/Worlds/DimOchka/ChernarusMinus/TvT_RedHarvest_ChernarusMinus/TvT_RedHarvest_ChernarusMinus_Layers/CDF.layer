@@ -1,0 +1,118 @@
+Vehicle M1025_Ses_CDF1 : "{0D07BF4156645F90}Prefabs/Vehicles/Wheeled/M998/M1025_Ses_CDF.et" {
+ coords 3626.573 6.125 2204.511
+ angles 0 16.737 0
+ m_sAttachmentGroupName "cdf2"
+}
+$grp Vehicle : "{35D71FBBC41EF23C}Prefabs/Vehicles/Wheeled/M998/M1025_armed_M2HB_Ses_CDF.et" {
+ M1025_armed_M2HB_Ses_CDF1 {
+  coords 7552.668 214 5166.067
+  angles 0 -105 0
+  m_sAttachmentGroupName "cdf4"
+ }
+ M1025_armed_M2HB_Ses_CDF2 {
+  coords 7559.745 214 5168.091
+  angles 0 -105 0
+  m_sAttachmentGroupName "cdf4"
+ }
+ M1025_armed_M2HB_Ses_CDF3 {
+  coords 4356.592 231.937 4616.693
+  angles 0 -15 0
+  m_sAttachmentGroupName "cdf6"
+ }
+ M1025_armed_M2HB_Ses_CDF4 {
+  coords 4358.881 231.928 4609.359
+  angles 0 -15 0
+  m_sAttachmentGroupName "cdf6"
+ }
+ M1025_armed_M2HB_Ses_CDF5 {
+  coords 5918.804 137.215 4859.146
+  angles -7.82 -74.119 1.47
+  m_sAttachmentGroupName "cdf5"
+ }
+ M1025_armed_M2HB_Ses_CDF6 {
+  coords 5927.639 138.627 4856.75
+  angles -9.264 -74.122 0.132
+  m_sAttachmentGroupName "cdf5"
+ }
+ M1025_armed_M2HB_Ses_CDF7 {
+  coords 10018.165 6 2042.759
+  angles 0 -14.5 0
+  m_sAttachmentGroupName "cdf3"
+ }
+ M1025_armed_M2HB_Ses_CDF8 {
+  coords 3633.377 6.156 2223.676
+  angles 0 18.292 0
+  m_sAttachmentGroupName "cdf"
+ }
+}
+$grp SCR_AIGroup : "{3F29EA2D79388D65}Prefabs/Groups/BLUFOR/Ses_CDF/Group_A2F_CDF_Motorized.et" {
+ cdf {
+  components {
+   PS_GroupCallsignAssigner "{68A30C9A9E8D83F4}" {
+    m_iCompanyCallsign 1
+   }
+  }
+  coords 3628.229 7.984 2219.025
+  angles 0 108.908 0
+  m_sCustomNameSet "Отделение ЧСО на LAV-25"
+ }
+ cdf3 {
+  components {
+   PS_GroupCallsignAssigner "{68A30C9A9E8D83F4}" {
+    m_iCompanyCallsign 5
+   }
+  }
+  coords 10023.653 6 2035.163
+  angles 0 -105.566 0
+  m_sCustomNameSet "Отделение ЧСО на LAV-25"
+ }
+}
+$grp SCR_AIGroup : "{6449AAD99869C0D5}Prefabs/Groups/BLUFOR/Ses_CDF/Group_A2F_CDF_Squad.et" {
+ cdf4 {
+  components {
+   PS_GroupCallsignAssigner "{68A30C9A9E8D83F4}" {
+    m_iCompanyCallsign 4
+   }
+  }
+  coords 7552.218 214 5162.632
+  angles 0 -13.041 0
+  m_sCustomNameSet "Отделение ЧСО на М1025"
+ }
+ cdf5 {
+  components {
+   PS_GroupCallsignAssigner "{68A30C9A9E8D83F4}" {
+    m_iCompanyCallsign 3
+   }
+  }
+  coords 5917.157 137.102 4856.659
+  angles 0 12.005 0
+  m_sCustomNameSet "Отделение ЧСО на М1025"
+ }
+ cdf6 {
+  components {
+   PS_GroupCallsignAssigner "{68A30C9A9E8D83F4}" {
+    m_iCompanyCallsign 2
+   }
+  }
+  coords 4352.179 231.937 4617.028
+  angles 0 72.005 0
+  m_sCustomNameSet "Отделение ЧСО на М1025"
+ }
+}
+$grp Vehicle : "{C9CDC54E051CF8DB}Prefabs/Vehicles/Wheeled/LAV25/LAV25_CDF.et" {
+ LAV25_CDF1 {
+  coords 3630.331 6.152 2214.565
+  angles 0 19.309 0
+  m_sAttachmentGroupName "cdf"
+ }
+ LAV25_CDF2 {
+  coords 10020.329 6 2034.669
+  angles 0 -15 0
+  m_sAttachmentGroupName "cdf3"
+ }
+}
+SCR_AIGroup cdf2 : "{F2ABAC37E4537895}Prefabs/Groups/BLUFOR/Ses_CDF/Group_A2F_CDF_PL.et" {
+ coords 3624.086 7.92 2205.728
+ angles 0 107.82 0
+ m_sCustomNameSet "Командир взвода ЧСО"
+}

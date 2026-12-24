@@ -1,0 +1,40 @@
+SCR_AIWorld : "{E0A05C76552E7F58}Prefabs/AI/SCR_AIWorld.et" {
+ coords 3725.125 48.445 5525.59
+}
+GenericWorldFogEntity : "{78D9BBF0F423FEB4}Prefabs/World/DefaultWorld/FogHaze_Default.et" {
+ coords 329.701 -23.09 3165.013
+ HeightDensity 1
+ DistanceDensity 1
+ HazeDensity 1
+ HeightOffset 1
+ FogHeightStart entity
+}
+PerceptionManager PerceptionManager2 : "{028DAEAD63E056BE}Prefabs/World/Game/PerceptionManager.et" {
+ coords 3879.138 48.445 5608.348
+}
+PS_GameModeCoop PS_GameMode_Lobby1 : "{9C2001FE7A2F2281}Prefabs/MP/Modes/PS_GameMode_Lobby.et" {
+ coords 3852.887 48.445 5502.371
+ m_iHardFreezeTime 0
+ {
+  SCR_FactionManager "6AD4B012DCB9E754" {
+   ID "5ED9088735FF2D8B"
+   Factions {
+    SCR_Faction "{56DEAC40D2DBC8B1}" {
+     UIInfo SCR_FactionUIInfo "{528C961236B7DCD3}" {
+      Name "Армия США"
+      m_sNameUpper "Армия США"
+     }
+    }
+    SCR_Faction "{60753DCAAD475575}" {
+     UIInfo SCR_FactionUIInfo "{607306BB681BD2C7}" {
+      Name "Иракские силы"
+      Icon "{08B0E1923EA58105}Assets/Props/Fabric/Flags/IR_Flag_icon.edds"
+      m_sNameUpper "Иракские силы"
+     }
+     m_sFactionFlag "{45E6D16D6A2ED3AA}Assets/Props/Fabric/Flags/IR_Flag_big.edds"
+     m_FactionFlagMaterial "{B5299508434E612E}Assets/Props/Fabric/Flags/Data/dim_Flag_1_2_IR.emat"
+    }
+   }
+  }
+ }
+}

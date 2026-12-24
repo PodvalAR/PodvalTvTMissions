@@ -1,0 +1,227 @@
+$grp SCR_AIGroup : "{1F713A197E1A3E28}Prefabs/Groups/BLUFOR/RHS_USAF/Regular/MTVT/Group_RHS_USAF_Regular_Heli.et" {
+ PIL {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 3
+   }
+  }
+  coords 15492.045 52.125 4453.159
+  angles 0 175.016 0
+ }
+ PIL2 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 3
+    m_iSquadCallsign 1
+   }
+  }
+  coords 14338.26 52.497 12011.966
+  angles 0 146.349 0
+ }
+ PIL3 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 3
+    m_iSquadCallsign 2
+   }
+  }
+  coords 14381.982 52.509 12034.149
+  angles 0 148.367 0
+ }
+}
+$grp Vehicle : "{3312ADBF53A16DD9}Prefabs/Vehicles/Wheeled/LAV25/LAV25_RHS.et" {
+ LAV25_RHS1 {
+  coords 12005.077 19.787 12557.912
+  angles 0.861 177.718 -2.251
+  m_sAttachmentGroupName "us5"
+ }
+ LAV25_RHS2 {
+  coords 11998.695 19.749 12558.319
+  angles 1.853 177.987 -1.331
+  m_sAttachmentGroupName "us6"
+ }
+}
+$grp Vehicle : "{8797559E53DA0E7B}Prefabs/Vehicles/Helicopters/MH-6J/MH-6J.et" {
+ MH_6J2 {
+  coords 14346.883 51.237 11997.298
+  angles 0 -31.578 0
+  m_sAttachmentGroupName "PIL2"
+ }
+ MH_6J1 {
+  coords 14385.504 51.237 12022.483
+  angles 0 -31.018 0
+  m_sAttachmentGroupName "PIL3"
+ }
+}
+SCR_AIGroup HQ : "{8BE5C4D411C5E59C}Prefabs/Groups/BLUFOR/RHS_USAF/Regular/Group_RHS_USAF_Regular_PL.et" {
+ coords 11983.267 21.146 12542.792
+ angles -7.563 96.492 0.009
+}
+Vehicle M998_covered_USAF1 : "{923F0A979CE79ACD}Prefabs/Vehicles/Wheeled/M998/M998_covered_USAF.et" {
+ coords 11985.672 19.42 12542.771
+ angles -1.885 -176.883 1.689
+ m_sAttachmentGroupName "HQ"
+}
+$grp SCR_AIGroup : "{955623450C88D6F3}Prefabs/Groups/BLUFOR/RHS_USAF/Regular/Group_RHS_USAF_Regular_Squad.et" {
+ us1 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 1
+   }
+  }
+  coords 12018.463 21.602 12543.496
+  angles 0 -23.974 0
+ }
+ us2 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 1
+    m_iSquadCallsign 1
+   }
+  }
+  coords 12033.25 21.602 12550.371
+  angles 0 -36.772 0
+ }
+ us3 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 1
+    m_iSquadCallsign 2
+   }
+  }
+  coords 12045.781 21.613 12563.748
+  angles -8.272 -72.599 0.94
+ }
+ us4 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 1
+    m_iSquadCallsign 3
+   }
+  }
+  coords 12049.807 21.602 12582.08
+  angles 0 -94.166 0
+ }
+}
+$grp Vehicle : "{B286EA56BC348B77}Prefabs/Vehicles/Helicopters/MH-6J/AH-6J_Doors_M261_HE.et" {
+ AH_6J_Doors_M261_HE2 {
+  coords 15492.317 52.127 4444.473
+  angles 0 -4.29 0
+  m_sAttachmentGroupName "PIL"
+ }
+ AH_6J_Doors_M261_HE3 {
+  coords 15513.429 52.127 4428.541
+  angles 0 -4.29 0
+  m_sAttachmentGroupName "PIL2"
+ }
+ AH_6J_Doors_M261_HE4 {
+  coords 15533.025 52.127 4430.524
+  angles 0 -4.29 0
+  m_sAttachmentGroupName "PIL3"
+ }
+}
+$grp Vehicle : "{D574C943C9F8C9DF}Prefabs/Vehicles/Wheeled/M998/M1151_armed_M2HB_AP.et" {
+ M1151_armed_M2HB_AP1 {
+  coords 12045.639 19.781 12584.489
+  angles 0 -177.657 0
+  m_sAttachmentGroupName "us4"
+ }
+ M1151_armed_M2HB_AP2 {
+  coords 12044.762 19.781 12592.889
+  angles 0 166.941 0
+  m_sAttachmentGroupName "us4"
+ }
+ M1151_armed_M2HB_AP3 {
+  coords 12045.084 19.781 12571.457
+  angles 0 -165.641 0
+  m_sAttachmentGroupName "us3"
+ }
+ M1151_armed_M2HB_AP4 {
+  coords 12042.546 19.781 12564.175
+  angles 0 -149.474 0
+  m_sAttachmentGroupName "us3"
+ }
+ M1151_armed_M2HB_AP5 {
+  coords 12037.949 19.781 12558.654
+  angles 0 -132.266 0
+  m_sAttachmentGroupName "us2"
+ }
+ M1151_armed_M2HB_AP6 {
+  coords 12031.867 19.781 12553.945
+  angles 0 -123.286 0
+  m_sAttachmentGroupName "us2"
+ }
+ M1151_armed_M2HB_AP7 {
+  coords 12023.636 19.781 12549.695
+  angles 0 -115.229 0
+  m_sAttachmentGroupName "us1"
+ }
+ M1151_armed_M2HB_AP8 {
+  coords 12016.932 19.781 12546.563
+  angles 0 -114.403 0
+  m_sAttachmentGroupName "us1"
+ }
+}
+$grp SCR_AIGroup : "{F722F19CDE6535BA}Prefabs/Groups/BLUFOR/RHS_USAF/Regular/Group_RHS_USAF_Squad_Motorized.et" {
+ us5 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 2
+   }
+  }
+  coords 12010.612 21.602 12553.146
+  angles 0 -91.832 0
+ }
+ us6 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 2
+    m_iSquadCallsign 1
+   }
+  }
+  coords 11995.608 21.602 12560.396
+  angles 0 87.998 0
+ }
+}
+$grp SCR_AIGroup : "{F77D5F8E4E2A70A7}Prefabs/Groups/BLUFOR/RHS_USAF/Group_RHS_USAF_Base.et" {
+ {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 4
+   }
+  }
+  coords 14370.217 52.509 11996.585
+  angles 0 -33.133 0
+  m_aUnitPrefabSlots {
+   "{A927AF0908AD5841}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/SFOD-D/SOCOM/dim_SOCOM_SL.et"
+   "{AEE055586E2BE282}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/SFOD-D/SOCOM/dim_SOCOM_TL.et"
+   "{C4AF5E163A29FA52}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/SFOD-D/SOCOM/dim_SOCOM_AR.et"
+   "{71A9EDD13F5B1AAD}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/SFOD-D/SOCOM/dim_SOCOM_Rfl.et"
+   "{1C0737D743A0E40E}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/SFOD-D/SOCOM/dim_SOCOM_AT.et"
+   "{2ADC06C0DFBBBABD}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/SFOD-D/SOCOM/dim_SOCOM_Sapper.et"
+   "{11B49773D7F3B1F7}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/SFOD-D/SOCOM/dim_SOCOM_Medic.et"
+   "{8D00BF0D34133D7D}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/SFOD-D/SOCOM/dim_SOCOM_Marksman.et"
+  }
+  m_sCustomNameSet "SFOD-D"
+ }
+ SPN {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 4
+    m_iPlatoonCallsign 1
+    m_iSquadCallsign 1
+   }
+  }
+  coords 15537.973 52.125 4511.84
+  angles 0 -95.633 0
+  m_aUnitPrefabSlots {
+   "{A927AF0908AD5841}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/SFOD-D/SOCOM/dim_SOCOM_SL.et"
+   "{AEE055586E2BE282}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/SFOD-D/SOCOM/dim_SOCOM_TL.et"
+   "{1C0737D743A0E40E}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/SFOD-D/SOCOM/dim_SOCOM_AT.et"
+   "{2ADC06C0DFBBBABD}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/SFOD-D/SOCOM/dim_SOCOM_Sapper.et"
+   "{11B49773D7F3B1F7}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/SFOD-D/SOCOM/dim_SOCOM_Medic.et"
+   "{8D00BF0D34133D7D}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/SFOD-D/SOCOM/dim_SOCOM_Marksman.et"
+  }
+  m_sCustomNameSet "SFOD-D (Возле базы)"
+ }
+}

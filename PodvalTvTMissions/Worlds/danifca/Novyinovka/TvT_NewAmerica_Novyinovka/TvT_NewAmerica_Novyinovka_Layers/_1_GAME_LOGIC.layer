@@ -1,0 +1,48 @@
+GenericEntity : "{592E8C59C778A189}Prefabs/System/GUB_ZoneControlBetweenFactionsPrefab.et" {
+ components {
+  GUB_ZoneControlComponent "{66E34DFE0E54C4B7}" {
+   m_aControlLogics {
+    GUB_ZoneControlLogic "{6B0F07A940D288BE}" {
+     m_sZonePreviewName "Завод"
+     m_bAdvanceGameStage 1
+     m_sSuccessObjectiveNames {
+      "USAF_2"
+     }
+     m_sFailedObjectiveNames {
+      "AFRF_2"
+     }
+     m_Timer GUB_ZoneControlTimer "{6B0F07A9C230ED2A}" {
+      timeToComplete 180
+     }
+     m_ZoneController GUB_ZoneController "{6B0F07A9FE2C7B66}" {
+      m_sZoneEntityName "Trigger_Factory"
+     }
+     m_FlagController GUB_FlagController "{6B0F07A9E7DE844E}" {
+      m_aFlagNames {
+       "Flag_1"
+       "Flag_2"
+      }
+      m_fStartFactionKey "RHS_AFRF"
+      m_fEndFactionKey "RHS_USAF"
+     }
+     m_aConditions {
+      GUB_ZoneControlBetweenFactionsCondition "{6B0F07A9E1C10C6A}" {
+       m_sFirstFactionKey "RHS_USAF"
+       m_sSecondFactionKey "RHS_AFRF"
+       m_fComparisonMultiplier 2
+       m_iOperator GREATER
+      }
+     }
+    }
+   }
+  }
+ }
+ coords 1494.86 140.295 2997.09
+}
+GenericEntity : "{E6FC6DD69FA3479F}Prefabs/System/DRG_MissionEndTimerPrefab.et" {
+ components {
+  DRG_MissionEndTimerComponent "{651B0839B21B3BBF}" {
+   m_iMissionTime 2400
+  }
+ }
+}

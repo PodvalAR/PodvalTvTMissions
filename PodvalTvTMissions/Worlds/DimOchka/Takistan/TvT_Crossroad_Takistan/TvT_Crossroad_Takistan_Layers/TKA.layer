@@ -1,0 +1,207 @@
+SCR_AIGroup : "{0217FB6BBEC0F7E1}Prefabs/Groups/INDFOR/TKR/Group_Ses_TKR_PL_1.et" {
+ coords 5199.41 171.691 6158.536
+ angles 0 90 0
+ m_sCustomNameSet "Полевой командир повстанцев"
+}
+Vehicle YoyotaDJ78_PKM_Tan1 : "{09F9A83F8268866B}Prefabs/Vehicles/Wheeled/YoyotaDJ78/Variants/Tan/YoyotaDJ78_PKM_Tan.et" {
+ coords 819.034 541.876 7842.644
+ angles -4.273 49.063 0.701
+ m_sAttachmentGroupName "car4"
+}
+$grp SCR_AIGroup : "{13DBB5C9728E6DE1}Prefabs/Groups/INDFOR/TKR/Group_Ses_TKR_Random_motor.et" {
+ car1 {
+  components {
+   PS_GroupCallsignAssigner "{68A8820D36201ED9}" {
+    m_iCompanyCallsign 2
+    m_iSquadCallsign 1
+   }
+  }
+  coords 8704.803 277.906 8384.762
+  angles 0 17.572 0
+  m_sCustomNameSet "Отряд повстанцев на машинах"
+ }
+ {
+  components {
+   PS_GroupCallsignAssigner "{68A8820D36201ED9}" {
+    m_iCompanyCallsign 4
+   }
+  }
+  coords 5908.309 131.772 8259.979
+  angles 0 -17.105 0
+  m_aUnitPrefabSlots {
+   "{88886FC274202013}Prefabs/Characters/Factions/INDFOR/TKR/Random/dim_Ses_TKR_SL_Random.et"
+   "{C00096717E140FE4}Prefabs/Characters/Factions/INDFOR/TKR/Random/dim_Ses_TKR_GL_Random.et"
+   "{C00096717E140FE4}Prefabs/Characters/Factions/INDFOR/TKR/Random/dim_Ses_TKR_GL_Random.et"
+   "{8E68A198939D2E8D}Prefabs/Characters/Factions/INDFOR/TKR/Random/dim_Ses_TKR_Rifleman_Random.et"
+   "{3ADD5E802552D24E}Prefabs/Characters/Factions/INDFOR/TKR/Random/dim_Ses_TKR_AR_Random.et"
+   "{3ADD5E802552D24E}Prefabs/Characters/Factions/INDFOR/TKR/Random/dim_Ses_TKR_AR_Random.et"
+   "{8E68A198939D2E8D}Prefabs/Characters/Factions/INDFOR/TKR/Random/dim_Ses_TKR_Rifleman_Random.et"
+   "{8E68A198939D2E8D}Prefabs/Characters/Factions/INDFOR/TKR/Random/dim_Ses_TKR_Rifleman_Random.et"
+   "{C472228F83886D43}Prefabs/Characters/Factions/INDFOR/TKR/Random/dim_Ses_TKR_Sapper_Random.et"
+   "{73C9E814A210268E}Prefabs/Characters/Factions/INDFOR/TKR/Random/dim_Ses_TKR_Marksman_Random.et"
+  }
+  m_sCustomNameSet "Отряд повстанцев"
+ }
+}
+$grp SCR_AIGroup : "{37618FC5134599CE}Prefabs/Groups/INDFOR/TKR/Group_Ses_TKR_Motor.et" {
+ tk {
+  components {
+   PS_GroupCallsignAssigner "{68A8820D36201ED9}" {
+    m_iCompanyCallsign 1
+    m_iSquadCallsign 1
+   }
+  }
+  coords 5207.398 171.558 6132.538
+  angles 0 75 0
+  m_sCustomNameSet "Отряд повстанцев на БТР-70"
+ }
+ tk3 {
+  components {
+   PS_GroupCallsignAssigner "{68A8820D36201ED9}" {
+    m_iCompanyCallsign 1
+    m_iSquadCallsign 2
+   }
+  }
+  coords 5211.33 171.558 6117.865
+  angles 0 75 0
+  m_sCustomNameSet "Отряд повстанцев на БТР-70"
+ }
+ tk2 {
+  components {
+   PS_GroupCallsignAssigner "{68A8820D36201ED9}" {
+    m_iCompanyCallsign 1
+   }
+  }
+  coords 5203.058 171.558 6148.036
+  angles 0 75 0
+  m_sCustomNameSet "Отряд повстанцев на БТР-70"
+ }
+}
+Vehicle YoyotaDJ78_PKM1 : "{52D23EA9EC364F13}Prefabs/Vehicles/Wheeled/YoyotaDJ78/YoyotaDJ78_PKM.et" {
+ coords 831.695 540.564 7851.005
+ angles -5.144 69.301 -0.782
+ m_sAttachmentGroupName "car3"
+}
+$grp Vehicle : "{6F963B40DE04868B}Prefabs/Vehicles/Wheeled/BTR70/BTR70_Ses_TKA.et" {
+ BTR70_Ses_TKA1 {
+  coords 5211.979 171.605 6130.067
+  angles 0 -18.743 0
+  m_sAttachmentGroupName "tk"
+ }
+ BTR70_Ses_TKA2 {
+  coords 5215.381 171.605 6114.694
+  angles 0 -3.095 0
+  m_sAttachmentGroupName "tk3"
+ }
+ BTR70_Ses_TKA3 {
+  coords 5207.731 171.625 6145.847
+  angles 0 -18.743 0
+  m_sAttachmentGroupName "tk2"
+ }
+}
+$grp Vehicle : "{750D6A1E9D52FEB7}Prefabs/Vehicles/Wheeled/YoyotaDJ78/Variants/Desert/YoyotaDJ78_turret_Desert.et" {
+ YoyotaDJ78_turret_Desert1 {
+  coords 8696.016 277.906 8390.037
+  angles 0 -70.344 0
+  m_sAttachmentGroupName "car2"
+ }
+ YoyotaDJ78_turret_Desert2 {
+  coords 8713.808 277.906 8384.67
+  angles 0 -70.344 0
+  m_sAttachmentGroupName "car1"
+ }
+}
+Vehicle YoyotaDJ78_transport1 : "{8348192B26F6C590}Prefabs/Vehicles/Wheeled/YoyotaDJ78/YoyotaDJ78_transport.et" {
+ coords 811.86 542.357 7842.316
+ angles -4.47 50.63 0.365
+ m_sAttachmentGroupName "car4"
+}
+$grp SCR_AIGroup : "{B2829E998DF41555}Prefabs/Groups/OPFOR/Ses_TKA/Group_A2F_TKA_Squad.et" {
+ car2 {
+  components {
+   PS_GroupCallsignAssigner "{690E684CFA37FFC2}" {
+    m_iCompanyCallsign 2
+   }
+  }
+  coords 8687.175 278.054 8389.858
+  angles -1.666 16.964 -0.364
+  m_faction "Ses_TKR"
+  m_aUnitPrefabSlots {
+   "{833007A59429D956}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_SL_4.et"
+   "{2D40C60697EC021A}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_GL_2.et"
+   "{68C608E7EA187C05}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_AT.et"
+   "{29B8977022F1ADF1}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_AAT.et"
+   "{F77ABDD02B6EE454}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_AR_2.et"
+   "{BDBB1F0764260B73}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_GL.et"
+   "{878B3AA80A71C6A6}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_MG_3.et"
+   "{C1A8BFBAB699A563}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_AMG_3.et"
+   "{D0E3CB03406978A3}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_Marksman.et"
+  }
+  m_sCustomNameSet "Отряд повстанцев на машинах"
+ }
+ car3 {
+  components {
+   PS_GroupCallsignAssigner "{690E684CFA37FFC2}" {
+    m_iCompanyCallsign 3
+   }
+  }
+  coords 831.08 541.971 7856.576
+  angles 4.82 159.013 0.94
+  m_faction "Ses_TKR"
+  m_aUnitPrefabSlots {
+   "{3EAB31BD43ECDF10}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_SL_1.et"
+   "{2D40C60697EC021A}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_GL_2.et"
+   "{AF36A3AE58906F21}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_AT_3.et"
+   "{29B8977022F1ADF1}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_AAT.et"
+   "{F77ABDD02B6EE454}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_AR_2.et"
+   "{BDBB1F0764260B73}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_GL.et"
+   "{82583650C8E9B5B4}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_Rifleman.et"
+   "{C9F5A5011FDAD89C}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_Sapper_3.et"
+   "{0280BB939933F116}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_Marksman_3.et"
+  }
+  m_sCustomNameSet "Отряд повстанцев на машинах"
+ }
+ car4 {
+  components {
+   PS_GroupCallsignAssigner "{690E684CFA37FFC2}" {
+    m_iCompanyCallsign 3
+    m_iSquadCallsign 1
+   }
+  }
+  coords 815.342 541.82 7849.302
+  angles -0.314 141.3 -4.473
+  m_faction "Ses_TKR"
+  m_aUnitPrefabSlots {
+   "{3EAB31BD43ECDF10}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_SL_1.et"
+   "{2D40C60697EC021A}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_GL_2.et"
+   "{AF36A3AE58906F21}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_AT_3.et"
+   "{29B8977022F1ADF1}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_AAT.et"
+   "{F77ABDD02B6EE454}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_AR_2.et"
+   "{BDBB1F0764260B73}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_GL.et"
+   "{82583650C8E9B5B4}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_Rifleman.et"
+   "{C9F5A5011FDAD89C}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_Sapper_3.et"
+   "{0280BB939933F116}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_Marksman_3.et"
+  }
+  m_sCustomNameSet "Отряд повстанцев на машинах"
+ }
+}
+$grp Vehicle : "{EA1376958FDDDD7A}Prefabs/Vehicles/Wheeled/YoyotaDJ78/Variants/Desert/YoyotaDJ78_transport_Desert.et" {
+ YoyotaDJ78_transport_Desert1 {
+  coords 825.58 540.984 7852.452
+  angles -5.192 64.406 -0.341
+  m_sAttachmentGroupName "car3"
+ }
+ YoyotaDJ78_transport_Desert2 {
+  coords 8687.84 277.969 8392.659
+  angles -0.339 -73.892 1.671
+  m_sAttachmentGroupName "car2"
+ }
+ YoyotaDJ78_transport_Desert3 {
+  coords 8705.587 277.906 8387.277
+  angles 0 -73.881 0
+  m_sAttachmentGroupName "car1"
+ }
+}
+Vehicle UAZ469_Ses_TKA1 : "{F3C22A3CC0664AB8}Prefabs/Vehicles/Wheeled/UAZ469/UAZ469_Ses_TKA.et" {
+ coords 5204.597 171.625 6157.527
+}

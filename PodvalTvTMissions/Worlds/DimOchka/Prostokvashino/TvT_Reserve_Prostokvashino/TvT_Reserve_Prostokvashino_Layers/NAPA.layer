@@ -1,0 +1,310 @@
+Vehicle V2101_yellow1 : "{02582024FDD52845}Prefabs/Vehicles/Wheeled/V2101/V2101_yellow.et" {
+ coords 6550.917 35.152 8090.839
+ angles 0 180 0
+ m_sAttachmentGroupName "napa5"
+}
+Vehicle V2101_red1 : "{1689340AD95AE7F4}Prefabs/Vehicles/Wheeled/V2101/V2101_red.et" {
+ coords 6549.14 35.051 8084.341
+ angles 0 -170.027 0
+ m_sAttachmentGroupName "napa5"
+}
+Vehicle UAZ469_uncovered1 : "{16A674FE31B0921C}Prefabs/Vehicles/Wheeled/UAZ469/UAZ469_uncovered.et" {
+ coords 6544.762 34.318 8046.54
+ angles -1.497 -164.965 -1.328
+ m_sAttachmentGroupName "napa"
+}
+Vehicle V2101_darkBlue1 : "{1846AF973412368A}Prefabs/Vehicles/Wheeled/V2101/V2101_darkBlue.et" {
+ coords 6557.354 35.874 8132.768
+ angles 0 -165 0
+ m_sAttachmentGroupName "napa6"
+}
+Vehicle V2101_green1 : "{1B416443AC87C8C1}Prefabs/Vehicles/Wheeled/V2101/V2101_green.et" {
+ coords 6546.504 34.646 8063.856
+ angles -0.718 -169.544 -1.043
+ m_sAttachmentGroupName "ks"
+}
+$grp Vehicle : "{1F514A6916B34568}Prefabs/Vehicles/Wheeled/UAZ452/UAZ452_transport_CIV_base.et" {
+ UAZ452_transport_CIV_base1 {
+  coords 3745.273 27.375 8004.583
+  angles 0 -120 0
+  m_sAttachmentGroupName "napa1"
+ }
+ UAZ452_transport_CIV_base2 {
+  coords 3750.902 27.375 8007.966
+  angles 0 -120 0
+  m_sAttachmentGroupName "napa1"
+ }
+ UAZ452_transport_CIV_base3 {
+  coords 3756.394 27.344 7998.454
+  angles 0 -120 0
+  m_sAttachmentGroupName "napa2"
+ }
+ UAZ452_transport_CIV_base4 {
+  coords 3750.765 27.363 7995.071
+  angles 0.775 -120.006 -0.448
+  m_sAttachmentGroupName "napa2"
+ }
+ UAZ452_transport_CIV_base5 {
+  coords 6543.276 34.187 8039.607
+  angles -1.743 -177.124 -0.983
+  m_sAttachmentGroupName "napa"
+ }
+}
+Vehicle UAZ469_uncovered_CIV_base1 : "{26AF1879FBDA37EB}Prefabs/Vehicles/Wheeled/UAZ469/UAZ469_uncovered_CIV_base.et" {
+ coords 6551.917 35.26 8096.631
+ angles -0.633 -164.988 -1.096
+ m_sAttachmentGroupName "napa5"
+}
+SCR_AIGroup napa : "{361713DCE2D136BF}Prefabs/Groups/INDFOR/Ses_NAPA/dim_Group_NAPA_Squad_2.et" {
+ components {
+  PS_GroupCallsignAssigner "{696976B34DD51700}" {
+   m_iCompanyCallsign 1
+  }
+ }
+ coords 6540.752 34.516 8048.946
+ angles 0 95.442 0
+ m_aUnitPrefabSlots {
+  "{CC79897F0D00B78E}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_SL_2.et"
+  "{1EFFB9799477138C}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_TL_2.et"
+  "{D42C6375A65D1FFA}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_AT_2.et"
+  "{4476BC906CBA82EA}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_AAT_2.et"
+  "{B3C64A2465C4E5AA}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_GL_2.et"
+  "{FC91FA73F4BCB67D}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_MG_2.et"
+  "{8AB7274FFF449C2E}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_Rifleman_2.et"
+  "{6F2B6BB6F3A10B45}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_Rifleman_3.et"
+  "{C0B7FCD4E02BA6F7}Prefabs/Characters/Factions/INDFOR/NAPA/dim/Recon/dim_NAPA_Rec_Sapper.et"
+ }
+ m_sCustomNameSet "Отряд Диких"
+}
+$grp SCR_AIGroup : "{3F606D38BEFB9BF1}Prefabs/Groups/INDFOR/Ses_NAPA/dim_Group_NAPA_Recon.et" {
+ {
+  components {
+   PS_GroupCallsignAssigner "{696976B34559C462}" {
+    m_iCompanyCallsign 4
+   }
+  }
+  coords 2872.632 63.036 5621.595
+  angles 0 95.674 0
+  m_sCustomNameSet "Разведка Диких"
+ }
+ {
+  components {
+   PS_GroupCallsignAssigner "{696976B34559C462}" {
+    m_iCompanyCallsign 4
+    m_iSquadCallsign 1
+   }
+  }
+  coords 2588.315 67.32 6327.495
+  angles 0 95.674 0
+  m_aUnitPrefabSlots {
+   "{D139D6C452E41C81}Prefabs/Characters/Factions/INDFOR/NAPA/dim/Guard/dim_NAPA_Guard_SL.et"
+   "{B6495B1DCF27F6CD}Prefabs/Characters/Factions/INDFOR/NAPA/dim/Guard/dim_NAPA_Guard_TL_1.et"
+   "{95C83621BFED3844}Prefabs/Characters/Factions/INDFOR/NAPA/dim/Guard/dim_NAPA_Guard_Rfl_1.et"
+   "{F99C02C10329B76A}Prefabs/Characters/Factions/INDFOR/NAPA/dim/Guard/dim_NAPA_Guard_Rfl_2.et"
+   "{1C004E380FCC2001}Prefabs/Characters/Factions/INDFOR/NAPA/dim/Guard/dim_NAPA_Guard_Rfl_3.et"
+   "{95C83621BFED3844}Prefabs/Characters/Factions/INDFOR/NAPA/dim/Guard/dim_NAPA_Guard_Rfl_1.et"
+  }
+  m_sCustomNameSet "Разведка Диких"
+ }
+}
+Vehicle UAZ452_transport_CIV_grey1 : "{780FA841BFE4077F}Prefabs/Vehicles/Wheeled/UAZ452/UAZ452_transport_CIV_grey.et" {
+ coords 6555.869 35.797 8124.234
+ angles 0 -165 0
+ m_sAttachmentGroupName "napa6"
+}
+$grp Vehicle : "{A36B7742CB4CC489}Prefabs/Vehicles/Wheeled/UAZ469/UAZ469_Ses_CDF.et" {
+ UAZ469_Ses_CDF1 {
+  components {
+   SCR_FuelManagerComponent "{5622A70CD78A9E2C}" {
+    FuelNodes {
+     SCR_FuelNode "{5622A70CD4036C5A}" {
+     }
+    }
+   }
+   SCR_UniversalInventoryStorageComponent "{5AD4F813E67ECB5D}" {
+    MultiSlots {
+     MultiSlotConfiguration "{5AD4F813E67ECB53}" {
+      SlotTemplate InventoryStorageSlot Bandages {
+       Prefab "{B41607EAB58A4252}Prefabs/Items/Equipment/BallisticTable/BallisticTable_USSR.et"
+      }
+     }
+    }
+   }
+  }
+  coords 3776.947 27.204 8008.625
+  angles -2.369 -121.971 -3.789
+  m_sAttachmentGroupName "napa3"
+ }
+ UAZ469_Ses_CDF2 {
+  components {
+   SCR_FuelManagerComponent "{5622A70CD78A9E2C}" {
+    FuelNodes {
+     SCR_FuelNode "{5622A70CD4036C5A}" {
+     }
+     SCR_FuelNode "{5AD4F813E67ECBD3}" {
+     }
+    }
+   }
+   SCR_UniversalInventoryStorageComponent "{5AD4F813E67ECB5D}" {
+    MultiSlots {
+     MultiSlotConfiguration "{5AD4F813E67ECB53}" {
+      SlotTemplate InventoryStorageSlot Bandages {
+       Prefab "{B41607EAB58A4252}Prefabs/Items/Equipment/BallisticTable/BallisticTable_USSR.et"
+      }
+     }
+    }
+   }
+  }
+  coords 3770.312 27.312 8019.641
+  angles 0 -122.391 0
+  m_sAttachmentGroupName "napa4"
+ }
+}
+$grp SCR_AIGroup : "{D38B5F25EE34A1D4}Prefabs/Groups/INDFOR/Ses_NAPA/dim_Group_NAPA_Squad_3.et" {
+ napa5 {
+  components {
+   PS_GroupCallsignAssigner "{696976B34DD51700}" {
+    m_iCompanyCallsign 1
+    m_iSquadCallsign 1
+   }
+  }
+  coords 6548.17 35.206 8094.33
+  angles 0 98.713 0
+  m_aUnitPrefabSlots {
+   "{29E5C58601E520E5}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_SL_3.et"
+   "{72AB8D9928B39CA2}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_TL_1.et"
+   "{31B02F8CAAB88891}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_AT_3.et"
+   "{9C716F176E683D36}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_AAT.et"
+   "{565A06DD692172C1}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_GL_3.et"
+   "{90C5CE9348783953}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_MG_1.et"
+   "{521F4E8E86CD8272}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_Rifleman_4.et"
+   "{B78302778A281519}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_Rifleman_5.et"
+   "{05EEDD303CF57D99}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_Marksman_4.et"
+  }
+  m_sCustomNameSet "Отряд Диких"
+ }
+ napa1 {
+  components {
+   PS_GroupCallsignAssigner "{696976B34DD51700}" {
+    m_iCompanyCallsign 2
+    m_iSquadCallsign 1
+   }
+  }
+  coords 3748.717 27.375 8010.65
+  angles 0 149.451 0
+  m_aUnitPrefabSlots {
+   "{29E5C58601E520E5}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_SL_3.et"
+   "{FB63F580989284E7}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_TL_3.et"
+   "{D42C6375A65D1FFA}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_AT_2.et"
+   "{9C716F176E683D36}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_AAT.et"
+   "{565A06DD692172C1}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_GL_3.et"
+   "{90C5CE9348783953}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_MG_1.et"
+   "{8AB7274FFF449C2E}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_Rifleman_2.et"
+   "{C0B7FCD4E02BA6F7}Prefabs/Characters/Factions/INDFOR/NAPA/dim/Recon/dim_NAPA_Rec_Sapper.et"
+   "{38DAF8084999F4AE}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_Marksman_3.et"
+  }
+  m_sCustomNameSet "Отряд Диких"
+ }
+}
+SCR_AIGroup ks : "{D5D0C33728F89BC6}Prefabs/Groups/INDFOR/Ses_NAPA/dim_Group_NAPA_KS.et" {
+ coords 6544.338 34.781 8067.912
+ angles 0 100.672 0
+ m_sCustomNameSet "Глава одной из банд Диких"
+}
+$grp SCR_AIGroup : "{EB059CC44716B326}Prefabs/Groups/INDFOR/Ses_NAPA/dim_Group_NAPA_Squad.et" {
+ napa6 {
+  components {
+   PS_GroupCallsignAssigner "{696976B34DD51700}" {
+    m_iCompanyCallsign 1
+    m_iSquadCallsign 2
+   }
+  }
+  coords 6554.501 35.947 8133.228
+  angles 0 101.45 0
+  m_aUnitPrefabSlots {
+   "{14D1E0BE7489A9D2}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_SL_4.et"
+   "{FB63F580989284E7}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_TL_3.et"
+   "{B87857951A9990D4}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_AT_1.et"
+   "{9C716F176E683D36}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_AAT.et"
+   "{DF927EC4D9006A84}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_GL_1.et"
+   "{90C5CE9348783953}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_MG_1.et"
+   "{E6E313AF43801300}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_Rifleman_1.et"
+   "{521F4E8E86CD8272}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_Rifleman_4.et"
+   "{B1128011F9B8ECEB}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_Marksman_1.et"
+  }
+  m_sCustomNameSet "Отряд Диких"
+ }
+ napa2 {
+  components {
+   PS_GroupCallsignAssigner "{696976B34DD51700}" {
+    m_iCompanyCallsign 2
+   }
+  }
+  coords 3751.752 27.344 7991.674
+  angles 0 -30.678 0
+  m_aUnitPrefabSlots {
+   "{A02DBD9FB1C438A0}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_SL_1.et"
+   "{C657D0B8EDFE0DD0}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_TL_4.et"
+   "{B87857951A9990D4}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_AT_1.et"
+   "{4476BC906CBA82EA}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_AAT_2.et"
+   "{DF927EC4D9006A84}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_GL_1.et"
+   "{90C5CE9348783953}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_MG_1.et"
+   "{E6E313AF43801300}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_Rifleman_1.et"
+   "{C0B7FCD4E02BA6F7}Prefabs/Characters/Factions/INDFOR/NAPA/dim/Recon/dim_NAPA_Rec_Sapper.et"
+   "{DD46B4F1457C63C5}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_Marksman_2.et"
+  }
+  m_sCustomNameSet "Отряд Диких"
+ }
+ napa3 {
+  components {
+   PS_GroupCallsignAssigner "{696976B34DD51700}" {
+    m_iCompanyCallsign 3
+   }
+  }
+  coords 3772.121 27.248 8003.913
+  angles 0 -25.386 0
+  m_aUnitPrefabSlots {
+   "{A02DBD9FB1C438A0}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_SL_1.et"
+   "{E6E313AF43801300}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_Rifleman_1.et"
+   "{8AB7274FFF449C2E}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_Rifleman_2.et"
+  }
+  m_sCustomNameSet "Расчет миномета"
+ }
+ napa4 {
+  components {
+   PS_GroupCallsignAssigner "{696976B34DD51700}" {
+    m_iCompanyCallsign 3
+    m_iSquadCallsign 1
+   }
+  }
+  coords 3766.272 27.344 8020.286
+  angles 0 149.863 0
+  m_aUnitPrefabSlots {
+   "{A02DBD9FB1C438A0}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_SL_1.et"
+   "{6F2B6BB6F3A10B45}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_Rifleman_3.et"
+   "{521F4E8E86CD8272}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_Rifleman_4.et"
+  }
+  m_sCustomNameSet "Расчет миномета"
+ }
+ {
+  components {
+   PS_GroupCallsignAssigner "{696976B34DD51700}" {
+    m_iCompanyCallsign 5
+   }
+  }
+  coords 3908.71 60.409 5176.559
+  angles 0 -18.55 0
+  m_aUnitPrefabSlots {
+   "{14D1E0BE7489A9D2}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_SL_4.et"
+   "{FB63F580989284E7}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_TL_3.et"
+   "{B87857951A9990D4}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_AT_1.et"
+   "{9C716F176E683D36}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_AAT.et"
+   "{DF927EC4D9006A84}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_GL_1.et"
+   "{90C5CE9348783953}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_MG_1.et"
+   "{E6E313AF43801300}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_Rifleman_1.et"
+   "{521F4E8E86CD8272}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_Rifleman_4.et"
+   "{B1128011F9B8ECEB}Prefabs/Characters/Factions/INDFOR/NAPA/dim/dim_NAPA_Marksman_1.et"
+  }
+  m_sCustomNameSet "Отряд Диких"
+ }
+}
