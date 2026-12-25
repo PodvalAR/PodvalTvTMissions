@@ -1,0 +1,48 @@
+GenericEntity : "{6A3CDCFB475BF1B2}Prefabs/System/DRG_CriticalLossPrefab.et" {
+ components {
+  DRG_CriticalLossComponent "{65213D368F1BD792}" {
+   m_aLossLogics {
+    LossLogic "{6B2CF340C5A993A8}" {
+     m_aLosses {
+      FactionLoss "{6B2CF340C8F6C440}" {
+       m_iCriticalLossCount 4
+       m_sFactionKey "Ses_NAPA"
+      }
+      FactionLoss "{6B2CF340D805BC21}" {
+       m_iCriticalLossCount 4
+       m_sFactionKey "CIV"
+      }
+     }
+     m_sObjectiveNames {
+      "RHS_AFRF_win"
+     }
+    }
+    LossLogic "{6B2CF34084515CA7}" {
+     m_aLosses {
+      FactionLoss "{6B2CF340866FFAB4}" {
+       m_iCriticalLossCount 4
+       m_sFactionKey "RHS_AFRF"
+      }
+     }
+     m_sObjectiveNames {
+      "Ses_NAPA_win"
+     }
+     m_bAdvanceGameStage 1
+     m_bUseMessage 1
+    }
+   }
+  }
+ }
+ coords 10766.799 0.938 4148.677
+}
+GenericEntity : "{E6FC6DD69FA3479F}Prefabs/System/DRG_MissionEndTimerPrefab.et" {
+ components {
+  DRG_MissionEndTimerComponent "{651B0839B21B3BBF}" {
+   m_iMissionTime 2700
+   m_aTimeLeftWarningTimers {
+    500
+   }
+  }
+ }
+ coords 10767.812 1.074 4148.347
+}

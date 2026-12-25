@@ -1,0 +1,84 @@
+SCR_ChimeraCharacter : "{C69BB442784B8AAC}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Modern/Char_RHS_RF_Modern_Base_EMR.et" {
+ ID "520EC961A090B1EE"
+ components {
+  SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    Name "#PDVL_Role_Rifleman"
+    Icon "{29DF9BB937ACDCDE}UI/Icons/rifleman.edds"
+   }
+  }
+  CharacterGrenadeSlotComponent "{520EA1D2F659CE6E}" {
+   WeaponTemplate "{ACCEDB183A0000C8}Prefabs/Props/Christmas_Presents/THMNY_Grenade_Red.et"
+  }
+  CharacterGrenadeSlotComponent "{5A6CDA0CCF43068E}" {
+   WeaponTemplate "{77EAE5E07DC4678A}Prefabs/Weapons/Grenades/Smoke_RDG2.et"
+  }
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Hat {
+     Prefab "{88E9107481058483}Prefabs/Characters/HeadGear/XMAS_Hat_01/XMAS_Hat_01_potat.et"
+    }
+    LoadoutSlotInfo ArmoredVest {
+     Prefab "{1231AE80902911B0}Prefabs/Characters/Vests/Vest_TV102/Vest_TV102_OD.et"
+    }
+    LoadoutSlotInfo Vest {
+     Prefab "{7D4E41BAADDF4A04}Prefabs/Characters/Vests/Vest_TV102/Vest_TV102_Rifleman_OD.et"
+    }
+   }
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{68FCE99309B281D8}" {
+     PrefabsToSpawn {
+      "{C3F1FA1E2EC2B345}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_USSR_01.et" "{C3F1FA1E2EC2B345}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_USSR_01.et" "{C3F1FA1E2EC2B345}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_USSR_01.et" "{C3F1FA1E2EC2B345}Prefabs/Items/Medicine/FieldDressing_01/FieldDressing_USSR_01.et" "{80E75A71C29190DB}Prefabs/Items/Medicine/Tourniquet_01/Tourniquet_USSR_01.et" "{80E75A71C29190DB}Prefabs/Items/Medicine/Tourniquet_01/Tourniquet_USSR_01.et" "{80E75A71C29190DB}Prefabs/Items/Medicine/Tourniquet_01/Tourniquet_USSR_01.et" "{80E75A71C29190DB}Prefabs/Items/Medicine/Tourniquet_01/Tourniquet_USSR_01.et" "{0D9A5DCF89AE7AA9}Prefabs/Items/Medicine/MorphineInjection_01/MorphineInjection_01.et" "{0D9A5DCF89AE7AA9}Prefabs/Items/Medicine/MorphineInjection_01/MorphineInjection_01.et"
+     }
+    }
+    ItemsInitConfigurationItem "{68FCE99309DA1FBC}" {
+     PrefabsToSpawn {
+      "{F849217AB3BA88BE}Prefabs/Items/Equipment/Maps/Map_Paper_01/PaperMap_01_folded_USSR.et" "{062E2F1D7F6739D6}Prefabs/Items/Equipment/Accessories/ETool_MPL50/ETool_MPL50_FreeRoamBuilding_Gadget.et" "{7CEF68E2BC68CE71}Prefabs/Items/Equipment/Compass/Compass_Adrianov.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6B321D023A7BBCCF}" {
+     TargetStorage "Vest/Vest_TV102_Rifleman_OD.et/radio/Pouch_UP111_radioClosed_OD.et"
+     PrefabsToSpawn {
+      "{9BF41F7DE84B7219}Prefabs/Items/Equipment/Radios/Radio_R187P1_RF_Singl.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6B321D023A7BBCD8}" {
+     TargetStorage "Vest/Vest_TV102_Rifleman_OD.et/placard/pouch_tv115_OD.et"
+    }
+    ItemsInitConfigurationItem "{6B321D023A7BBCDA}" {
+     TargetStorage "Vest/Vest_TV102_Rifleman_OD.et/arsbelt/Pouch_ArsArma_magouch_morphed_OD.et"
+    }
+    ItemsInitConfigurationItem "{6B321D023A7BBCDB}" {
+     TargetStorage "Vest/Vest_TV102_Rifleman_OD.et/arsbelt2/Pouch_ArsArma_magouch_morphed_OD.et"
+    }
+    ItemsInitConfigurationItem "{6B321D023A7BBCDC}" {
+     TargetStorage "Vest/Vest_TV102_Rifleman_OD.et/tarkov/Pouch_wartech_magpouch_mp103_OD.et"
+    }
+    ItemsInitConfigurationItem "{6B321D023A7B9FDA}" {
+     TargetStorage "Vest/Vest_TV102_Rifleman_OD.et/drop/Pouch_UP113_DropPouch_OD.et"
+     PrefabsToSpawn {
+      "{ACCEDB183A0000C8}Prefabs/Props/Christmas_Presents/THMNY_Grenade_Red.et" "{ACCEDB183A0000C8}Prefabs/Props/Christmas_Presents/THMNY_Grenade_Red.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6B321D023A7B9FD8}" {
+     TargetStorage "Vest/Vest_TV102_Rifleman_OD.et/bigutil/Pouch_UP120_utilmolleminus_base.et"
+     PrefabsToSpawn {
+      "{77EAE5E07DC4678A}Prefabs/Weapons/Grenades/Smoke_RDG2.et" "{77EAE5E07DC4678A}Prefabs/Weapons/Grenades/Smoke_RDG2.et"
+     }
+    }
+    ItemsInitConfigurationItem "{6B321D023A7B9FD9}" {
+     TargetStorage "Vest/Vest_TV102_Rifleman_OD.et/holster/Pouch_HP103_Holster_Olive.et"
+    }
+    ItemsInitConfigurationItem "{6B321D023A7B9FD6}" {
+     TargetStorage "Vest/Vest_TV102_Rifleman_OD.et/pistol1/Pouch_MP111_PistolClosed_OD.et"
+    }
+    ItemsInitConfigurationItem "{6B321D023A7B9FD7}" {
+     TargetStorage "Vest/Vest_TV102_Rifleman_OD.et/pistol3/Pouch_MP111_PistolClosed2_OD.et"
+    }
+   }
+  }
+ }
+ coords 1371.915 61.125 1992.705
+}

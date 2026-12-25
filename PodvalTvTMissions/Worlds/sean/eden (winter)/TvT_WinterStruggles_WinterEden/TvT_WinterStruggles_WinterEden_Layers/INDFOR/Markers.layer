@@ -1,0 +1,89 @@
+PS_ManualMarker : "{CD85ADE9E0F54679}PrefabsEditable/Markers/EditableMarker.et" {
+ coords 4802.474 166.791 7054.623
+ m_sImageSet "{D7E06968B5F9FC92}UI/Textures/GroupManagement/FlagIcons/GroupFlagsCivilian.imageset"
+ m_sImageSetGlow "{D7E06968B5F9FC92}UI/Textures/GroupManagement/FlagIcons/GroupFlagsCivilian.imageset"
+ m_MarkerColor 1 1 1 1
+ m_sQuadName "medical"
+ m_fWorldSize 50
+ m_sDescription "Санта Клаус/Дед Мороз"
+ m_bUseWorldScale 0
+ m_aVisibleForFactions {
+  "RHS_AFRF"
+  "RHS_USAF"
+  "RHS_ION"
+  "Ses_CDF"
+  "Ses_ChDKZ"
+  "Ses_TKR"
+  "Ses_TKA"
+  "Ses_NAPA"
+  "Drg_IGF"
+  "Drg_PIR"
+  "CIV"
+  "USSR"
+  "US"
+  "FIA"
+  "BWAR"
+  "Drg_VCA"
+  "DIM_PLA"
+ }
+ m_bVisibleForEmptyFaction 1
+ m_aHideOnGameModeStates {
+ }
+ m_iZOrder 0
+}
+$grp GenericEntity : "{E8D0DBDE99F45246}Prefabs/Props/Gifts/Santa_Gift_04.et" {
+ {
+  coords 4801.191 166.792 7054.161
+  angles 0 -107.311 0
+  {
+   PS_ManualMarker : "{CD85ADE9E0F54679}PrefabsEditable/Markers/EditableMarker.et" {
+    coords 0 0 0
+    angles 0 -162.689 0
+    m_sImageSet "{12BA7AE37121F768}UI/Textures/Icons/icons_wrapperUI-96.imageset"
+    m_sImageSetGlow "{00FE3DBDFD15227B}UI/Textures/Icons/icons_wrapperUI-glow.imageset"
+    m_MarkerColor 0.561 0 0 1
+    m_sQuadName "favourite"
+    m_fWorldSize 50
+    m_sDescription "Подарки"
+    m_bUseWorldScale 0
+    m_aVisibleForFactions {
+     "RHS_AFRF"
+     "RHS_USAF"
+     "RHS_ION"
+     "Ses_CDF"
+     "Ses_ChDKZ"
+     "Ses_TKR"
+     "Ses_TKA"
+     "Ses_NAPA"
+     "Drg_IGF"
+     "Drg_PIR"
+     "CIV"
+     "USSR"
+     "US"
+     "FIA"
+     "BWAR"
+     "Drg_VCA"
+     "DIM_PLA"
+    }
+    m_bVisibleForEmptyFaction 1
+    m_aHideOnGameModeStates {
+    }
+    m_iZOrder 0
+    m_bShowForAnyFaction 1
+   }
+  }
+ }
+ {
+  coords 4801.248 166.803 7053.946
+ }
+ {
+  coords 4801.056 166.865 7053.945
+  angles 0 -95.512 -44.229
+ }
+ {
+  coords 4801.032 166.895 7054.075
+ }
+ {
+  coords 4800.998 166.792 7054.102
+ }
+}
