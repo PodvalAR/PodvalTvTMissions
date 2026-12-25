@@ -1,5 +1,10 @@
 $grp SCR_AIGroup : "{00D3FF50F52DF3CB}Prefabs/Groups/INDFOR/FIA/drg_FIA_RifleSquad.et" {
  FIA_0 {
+  components {
+   PS_GroupCallsignAssigner "{65154C1E6C2E8928}" {
+    m_iPlatoonCallsign 3
+   }
+  }
   coords 7029.189 117.764 6003.957
   angles 0 140.036 0
   m_aUnitPrefabSlots {
@@ -15,6 +20,7 @@ $grp SCR_AIGroup : "{00D3FF50F52DF3CB}Prefabs/Groups/INDFOR/FIA/drg_FIA_RifleSqu
  FIA_1 {
   components {
    PS_GroupCallsignAssigner "{65154C1E6C2E8928}" {
+    m_iPlatoonCallsign 3
     m_iSquadCallsign 1
    }
   }
@@ -33,7 +39,8 @@ $grp SCR_AIGroup : "{00D3FF50F52DF3CB}Prefabs/Groups/INDFOR/FIA/drg_FIA_RifleSqu
  FIA_2 {
   components {
    PS_GroupCallsignAssigner "{65154C1E6C2E8928}" {
-    m_iSquadCallsign 2
+    m_iPlatoonCallsign 2
+    m_iSquadCallsign 1
    }
   }
   coords 7585.917 80.355 5566.688
@@ -51,7 +58,7 @@ $grp SCR_AIGroup : "{00D3FF50F52DF3CB}Prefabs/Groups/INDFOR/FIA/drg_FIA_RifleSqu
  FIA_3 {
   components {
    PS_GroupCallsignAssigner "{65154C1E6C2E8928}" {
-    m_iSquadCallsign 3
+    m_iPlatoonCallsign 2
    }
   }
   coords 7548.891 82.704 5541.167
@@ -69,7 +76,8 @@ $grp SCR_AIGroup : "{00D3FF50F52DF3CB}Prefabs/Groups/INDFOR/FIA/drg_FIA_RifleSqu
  FIA_4 {
   components {
    PS_GroupCallsignAssigner "{65154C1E6C2E8928}" {
-    m_iPlatoonCallsign 1
+    m_iPlatoonCallsign 2
+    m_iSquadCallsign 2
    }
   }
   coords 7523.964 82.947 5484.515
@@ -87,7 +95,6 @@ $grp SCR_AIGroup : "{00D3FF50F52DF3CB}Prefabs/Groups/INDFOR/FIA/drg_FIA_RifleSqu
  FIA_5 {
   components {
    PS_GroupCallsignAssigner "{65154C1E6C2E8928}" {
-    m_iPlatoonCallsign 1
     m_iSquadCallsign 1
    }
   }
@@ -100,14 +107,12 @@ $grp SCR_AIGroup : "{00D3FF50F52DF3CB}Prefabs/Groups/INDFOR/FIA/drg_FIA_RifleSqu
    "{C230CA7E4FC959B4}Prefabs/Characters/Factions/INDFOR/FIA/Dev/drg_Character_FIA_Unarmed.et"
    "{C230CA7E4FC959B4}Prefabs/Characters/Factions/INDFOR/FIA/Dev/drg_Character_FIA_Unarmed.et"
    "{C230CA7E4FC959B4}Prefabs/Characters/Factions/INDFOR/FIA/Dev/drg_Character_FIA_Unarmed.et"
-   "{C230CA7E4FC959B4}Prefabs/Characters/Factions/INDFOR/FIA/Dev/drg_Character_FIA_Unarmed.et"
   }
  }
  FIA_6 {
   components {
    PS_GroupCallsignAssigner "{65154C1E6C2E8928}" {
     m_iPlatoonCallsign 1
-    m_iSquadCallsign 2
    }
   }
   coords 7493.162 137.219 4749.607
@@ -125,7 +130,6 @@ $grp SCR_AIGroup : "{00D3FF50F52DF3CB}Prefabs/Groups/INDFOR/FIA/drg_FIA_RifleSqu
  FIA_7 {
   components {
    PS_GroupCallsignAssigner "{65154C1E6C2E8928}" {
-    m_iPlatoonCallsign 1
     m_iSquadCallsign 3
    }
   }
@@ -144,7 +148,8 @@ $grp SCR_AIGroup : "{00D3FF50F52DF3CB}Prefabs/Groups/INDFOR/FIA/drg_FIA_RifleSqu
  FIA_8 {
   components {
    PS_GroupCallsignAssigner "{65154C1E6C2E8928}" {
-    m_iCompanyCallsign 1
+    m_iPlatoonCallsign 1
+    m_iSquadCallsign 1
    }
   }
   coords 7518.432 137.377 4743.25
@@ -162,8 +167,7 @@ $grp SCR_AIGroup : "{00D3FF50F52DF3CB}Prefabs/Groups/INDFOR/FIA/drg_FIA_RifleSqu
  FIA_9 {
   components {
    PS_GroupCallsignAssigner "{65154C1E6C2E8928}" {
-    m_iCompanyCallsign 1
-    m_iSquadCallsign 1
+    m_iSquadCallsign 2
    }
   }
   coords 7476.904 138.633 4708.638
@@ -175,6 +179,13 @@ $grp SCR_AIGroup : "{00D3FF50F52DF3CB}Prefabs/Groups/INDFOR/FIA/drg_FIA_RifleSqu
    "{C230CA7E4FC959B4}Prefabs/Characters/Factions/INDFOR/FIA/Dev/drg_Character_FIA_Unarmed.et"
    "{C230CA7E4FC959B4}Prefabs/Characters/Factions/INDFOR/FIA/Dev/drg_Character_FIA_Unarmed.et"
    "{C230CA7E4FC959B4}Prefabs/Characters/Factions/INDFOR/FIA/Dev/drg_Character_FIA_Unarmed.et"
+   "{C230CA7E4FC959B4}Prefabs/Characters/Factions/INDFOR/FIA/Dev/drg_Character_FIA_Unarmed.et"
+  }
+ }
+ FIA_10 {
+  coords 7427.415 136.913 4733.906
+  angles 0 21.09 0
+  m_aUnitPrefabSlots {
    "{C230CA7E4FC959B4}Prefabs/Characters/Factions/INDFOR/FIA/Dev/drg_Character_FIA_Unarmed.et"
   }
  }
