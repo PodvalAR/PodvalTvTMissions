@@ -1,0 +1,126 @@
+$grp Vehicle : "{35D71FBBC41EF23C}Prefabs/Vehicles/Wheeled/M998/M1025_armed_M2HB_Ses_CDF.et" {
+ M1025_armed_M2HB_Ses_CDF1 {
+  coords 10090.764 5.875 2087.467
+  angles 0 73.899 0
+  m_sAttachmentGroupName "CDFRIFLE_2"
+ }
+ M1025_armed_M2HB_Ses_CDF2 {
+  coords 10109.075 5.875 2093.047
+  angles 0 73.899 0
+  m_sAttachmentGroupName "CDFRIFLE_1"
+ }
+}
+$grp SCR_AIGroup : "{3F29EA2D79388D65}Prefabs/Groups/BLUFOR/Ses_CDF/Group_A2F_CDF_Motorized.et" {
+ CDFLAV_2 {
+  components {
+   PS_GroupCallsignAssigner "{68A30C9A9E8D83F4}" {
+    m_iCompanyCallsign 1
+   }
+  }
+  coords 10059.931 5.969 2084.238
+  angles 0 164.209 0
+ }
+ CDFLAV_1 {
+  components {
+   PS_GroupCallsignAssigner "{68A30C9A9E8D83F4}" {
+    m_iCompanyCallsign 1
+    m_iSquadCallsign 1
+   }
+  }
+  coords 10079.462 5.937 2089.675
+  angles 0 163.739 0
+ }
+}
+$grp SCR_AIGroup : "{6449AAD99869C0D5}Prefabs/Groups/BLUFOR/Ses_CDF/Group_A2F_CDF_Squad.et" {
+ {
+  components {
+   PS_GroupCallsignAssigner "{68A30C9A9E8D83F4}" {
+    m_iPlatoonCallsign 1
+   }
+  }
+  coords 13384.03 5.906 6293.702
+  angles 0 13.896 0
+ }
+ {
+  components {
+   PS_GroupCallsignAssigner "{68A30C9A9E8D83F4}" {
+    m_iPlatoonCallsign 1
+    m_iSquadCallsign 1
+   }
+  }
+  coords 13370.443 5.906 6296.589
+  angles 0 13.896 0
+ }
+ CDFRIFLE_2 {
+  components {
+   PS_GroupCallsignAssigner "{68A30C9A9E8D83F4}" {
+    m_iCompanyCallsign 1
+    m_iPlatoonCallsign 1
+    m_iSquadCallsign 1
+   }
+  }
+  coords 10095.42 5.875 2093.836
+  angles 0 165.254 0
+  m_aUnitPrefabSlots {
+   "{98918C4F8902542E}Prefabs/Characters/Factions/BLUFOR/CDF_Army/Random/Char_A2F_CDF_SL_Random.et"
+   "{DF081FFC7A479F9B}Prefabs/Characters/Factions/BLUFOR/CDF_Army/Random/Char_A2F_CDF_SR_Random.et"
+   "{7E8CF24A35AC6A2D}Prefabs/Characters/Factions/BLUFOR/CDF_Army/Random/Char_A2F_CDF_AT_Random.et"
+   "{B2AAD7B334EC1507}Prefabs/Characters/Factions/BLUFOR/CDF_Army/Random/Char_A2F_CDF_AAT_Random.et"
+   "{2AC4BD0DD870A673}Prefabs/Characters/Factions/BLUFOR/CDF_Army/Random/Char_A2F_CDF_AR_Random.et"
+   "{D01975FC83367BD9}Prefabs/Characters/Factions/BLUFOR/CDF_Army/Random/Char_A2F_CDF_GL_Random.et"
+   "{7AB6CF75D8A31BEB}Prefabs/Characters/Factions/BLUFOR/CDF_Army/Random/Char_A2F_CDF_Rifle_Random.et"
+   "{2C802DE0AEBE184A}Prefabs/Characters/Factions/BLUFOR/CDF_Army/Random/Char_A2F_CDF_Sniper_Random.et"
+  }
+ }
+ CDFRIFLE_1 {
+  components {
+   PS_GroupCallsignAssigner "{68A30C9A9E8D83F4}" {
+    m_iCompanyCallsign 1
+    m_iPlatoonCallsign 1
+   }
+  }
+  coords 10114.701 5.879 2099.084
+  angles 0 165.254 0
+  m_aUnitPrefabSlots {
+   "{98918C4F8902542E}Prefabs/Characters/Factions/BLUFOR/CDF_Army/Random/Char_A2F_CDF_SL_Random.et"
+   "{DF081FFC7A479F9B}Prefabs/Characters/Factions/BLUFOR/CDF_Army/Random/Char_A2F_CDF_SR_Random.et"
+   "{7E8CF24A35AC6A2D}Prefabs/Characters/Factions/BLUFOR/CDF_Army/Random/Char_A2F_CDF_AT_Random.et"
+   "{B2AAD7B334EC1507}Prefabs/Characters/Factions/BLUFOR/CDF_Army/Random/Char_A2F_CDF_AAT_Random.et"
+   "{2AC4BD0DD870A673}Prefabs/Characters/Factions/BLUFOR/CDF_Army/Random/Char_A2F_CDF_AR_Random.et"
+   "{D01975FC83367BD9}Prefabs/Characters/Factions/BLUFOR/CDF_Army/Random/Char_A2F_CDF_GL_Random.et"
+   "{7AB6CF75D8A31BEB}Prefabs/Characters/Factions/BLUFOR/CDF_Army/Random/Char_A2F_CDF_Rifle_Random.et"
+   "{2C802DE0AEBE184A}Prefabs/Characters/Factions/BLUFOR/CDF_Army/Random/Char_A2F_CDF_Sniper_Random.et"
+  }
+ }
+}
+$grp Vehicle : "{C9CDC54E051CF8DB}Prefabs/Vehicles/Wheeled/LAV25/LAV25_CDF.et" {
+ LAV25_CDF1 {
+  coords 10058.045 5.969 2078.647
+  angles 0 74.396 0
+  m_sAttachmentGroupName "CDFLAV_2"
+ }
+ LAV25_CDF2 {
+  coords 10076.449 5.937 2083.17
+  angles 0 75.903 0
+  m_sAttachmentGroupName "CDFLAV_1"
+ }
+}
+$grp Vehicle : "{EC845245FDA755E4}Prefabs/Vehicles/Wheeled/M998/M1025_Ses_CDF.et" {
+ M1025_Ses_CDF1 {
+  coords 10096.841 5.874 2089.287
+  angles 0 73.239 0
+  m_sAttachmentGroupName "CDFRIFLE_2"
+ }
+ M1025_Ses_CDF2 {
+  coords 10115.325 5.874 2094.974
+  angles 0 73.239 0
+  m_sAttachmentGroupName "CDFRIFLE_1"
+ }
+}
+SCR_AIGroup : "{F2ABAC37E4537895}Prefabs/Groups/BLUFOR/Ses_CDF/Group_A2F_CDF_PL.et" {
+ coords 13400.276 5.857 6289.741
+ angles 0 7.192 0
+ m_aUnitPrefabSlots {
+  "{F1E844048F938427}Worlds/TvT_Anchor_Point_ChernarusMinus/Stoyak_CDF_PLVIP.et"
+ }
+}

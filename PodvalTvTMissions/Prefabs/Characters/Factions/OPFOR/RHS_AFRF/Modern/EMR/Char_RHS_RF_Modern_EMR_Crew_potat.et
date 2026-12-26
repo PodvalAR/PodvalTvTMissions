@@ -1,0 +1,68 @@
+SCR_ChimeraCharacter : "{DD9BE83B0434EDFA}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Modern/EMR/Char_RHS_RF_Modern_EMR_Rifle.et" {
+ ID "520EC961A090B1EE"
+ components {
+  SCR_EditableCharacterComponent "{520EA1D2F659C85C}" {
+   m_UIInfo SCR_EditableEntityUIInfo "{5298E609432D192D}" {
+    Name "#PDVL_Role_Crew"
+    Icon "{916C4E2CE39A8915}UI/Icons/crew.edds"
+   }
+  }
+  CharacterGrenadeSlotComponent "{520EA1D2F659CE6E}" {
+   WeaponTemplate "{ACCEDB183A0000C8}Prefabs/Props/Christmas_Presents/THMNY_Grenade_Red.et"
+  }
+  CharacterWeaponSlotComponent "{520EA1D2F659CFAB}" {
+   WeaponTemplate ""
+  }
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Hat {
+     Prefab "{88E9107481058483}Prefabs/Characters/HeadGear/XMAS_Hat_01/XMAS_Hat_01_potat.et"
+    }
+   }
+  }
+  SCR_InventoryStorageManagerComponent "{520EA1D2DB118DE5}" {
+   InitialInventoryItems {
+    ItemsInitConfigurationItem "{68FD0DEAA21C10F3}" {
+     PrefabsToSpawn {
+     }
+    }
+    ItemsInitConfigurationItem "{68FD0DEAA2C3727C}" {
+     PrefabsToSpawn {
+     }
+    }
+    ItemsInitConfigurationItem "{68FD0DEAA581616F}" {
+     PrefabsToSpawn {
+     }
+    }
+    ItemsInitConfigurationItem "{68FD0DE8FF1240CC}" {
+     PrefabsToSpawn {
+     }
+    }
+    ItemsInitConfigurationItem "{68FD35E7E8C59960}" {
+     PrefabsToSpawn {
+      "{ACCEDB183A0000C8}Prefabs/Props/Christmas_Presents/THMNY_Grenade_Red.et" "{ACCEDB183A0000C8}Prefabs/Props/Christmas_Presents/THMNY_Grenade_Red.et"
+     }
+    }
+    ItemsInitConfigurationItem "{693341BE0E76DAA3}" {
+     PrefabsToSpawn {
+     }
+    }
+    ItemsInitConfigurationItem "{693341BE58BB40C7}" {
+     PrefabsToSpawn {
+     }
+    }
+    ItemsInitConfigurationItem "{693341BE58C05243}" {
+     PrefabsToSpawn {
+     }
+    }
+    ItemsInitConfigurationItem "{6B34104637E3432F}" {
+     TargetStorage "Vest/Vest_TV102_Rifleman_OD.et/utillong/Pouch_UP108_utillong_OD.et"
+     PrefabsToSpawn {
+      "{33B2DFDCD0EBA3DB}Prefabs/Items/Equipment/Kits/RepairKit_01/RepairKit_01_wrench.et"
+     }
+    }
+   }
+  }
+ }
+ coords -1.281 -0.253 -1.744
+}

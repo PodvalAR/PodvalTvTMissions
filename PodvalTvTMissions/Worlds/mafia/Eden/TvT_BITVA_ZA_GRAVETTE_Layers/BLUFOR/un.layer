@@ -1,0 +1,88 @@
+$grp SCR_AIGroup : "{00317932FDF37911}Prefabs/Groups/BLUFOR/RHS_USAF/Regular/MarpatWD/Group_RHS_USAF_Marpat_Squad_Motorized.et" {
+ motorUS {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iPlatoonCallsign 1
+   }
+  }
+  coords 5485.942 96.074 6100.768
+  angles -1.256 -142.135 0.157
+ }
+ motorUS1 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 1
+   }
+  }
+  coords 4488.46 13.754 9476.121
+  angles -0.052 91.66 1.789
+ }
+}
+SCR_AIGroup ks : "{884817505DB7808F}Prefabs/Groups/BLUFOR/RHS_USAF/Regular/MarpatWD/Group_RHS_USAF_Marpat_HQ.et" {
+ coords 5474.609 96.031 6109.512
+ angles 0 -141.773 0
+}
+$grp SCR_AIGroup : "{F7883B3CE7CC7F99}Prefabs/Groups/BLUFOR/RHS_USAF/Regular/MarpatWD/Group_RHS_USAF_Marpat_Squad.et" {
+ hamvie2 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iPlatoonCallsign 1
+    m_iSquadCallsign 1
+   }
+  }
+  coords 5497.851 95.819 6092.244
+  angles -0.245 -146.142 -1.242
+ }
+ track3 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iPlatoonCallsign 1
+    m_iSquadCallsign 2
+   }
+  }
+  coords 5509.279 95.608 6084.915
+  angles -0.77 -149.303 -0.457
+ }
+ track4 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iPlatoonCallsign 1
+    m_iSquadCallsign 3
+   }
+  }
+  coords 5521.292 95.469 6078.025
+  angles -0.761 -148.266 -0.471
+ }
+ hamvie1 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 1
+    m_iPlatoonCallsign 1
+   }
+  }
+  coords 4488.491 14.286 9496.138
+  angles 0.074 87.626 1.788
+ }
+ track1 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 1
+    m_iPlatoonCallsign 1
+    m_iSquadCallsign 1
+   }
+  }
+  coords 4487.646 14.678 9509.687
+  angles 0.172 84.484 1.782
+ }
+ track2 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 1
+    m_iPlatoonCallsign 1
+    m_iSquadCallsign 2
+   }
+  }
+  coords 4486.1 15.045 9523.448
+  angles 0.14 85.519 1.784
+ }
+}
