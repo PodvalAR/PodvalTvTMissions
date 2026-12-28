@@ -1,0 +1,34 @@
+SCR_ChimeraCharacter : "{9B08B7828CCE07A1}Prefabs/Characters/Factions/BLUFOR/CDF_Army/Char_A2F_CDF_PL_1.et" {
+ ID "520EC961A090B1EE"
+ components {
+  BaseLoadoutManagerComponent "{520EA1D2DB11821E}" {
+   Slots {
+    LoadoutSlotInfo Hat {
+     Prefab "{3523CB7D5961246B}Prefabs/Characters/HeadGear/Hat_PeakedCap_USSR_01/Hat_PeakedCap_USSR_01.et"
+    }
+   }
+  }
+  ActionsManagerComponent "{520EA1D2F659CE02}" {
+   additionalActions {
+    DRG_DeathConfirmAction "{6B311A546DB2D3FE}" {
+     ParentContextList {
+      "LowerTorso"
+     }
+     UIInfo UIInfo "{6B311A54462B562D}" {
+      Name "Подтвердить смерть"
+     }
+     ActionTitle "#drg_ConfirmDeathAction"
+     Duration 3
+     m_sEventMessage "КС ликвидирован"
+     m_aObjectivesToDone {
+      "UUSR_WIN"
+     }
+     m_aObjectivesToFail {
+      "CDF_WIN"
+     }
+    }
+   }
+  }
+ }
+ coords 13399.754 5.875 6293.859
+}

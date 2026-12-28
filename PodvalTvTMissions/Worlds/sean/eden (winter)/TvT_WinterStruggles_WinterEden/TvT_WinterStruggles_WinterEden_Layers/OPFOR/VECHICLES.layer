@@ -1,0 +1,54 @@
+Vehicle Ural4320_engineer_sand_tow1 : "{13A29F16FFA446C6}Prefabs/Vehicles/Wheeled/Ural4320/Ural4320_engineer_sand_tow.et" {
+ components {
+  SCR_UniversalInventoryStorageComponent "{5916C58171230A92}" {
+   MultiSlots {
+    MultiSlotConfiguration "{68E33BB6695BE1D4}" {
+     NumSlots 1
+    }
+    MultiSlotConfiguration "{6B2B196C798E297D}" {
+     SlotTemplate EquipmentStorageSlot backpack {
+      Prefab "{45DC01791EBE2349}Prefabs/Items/Equipment/Backpacks/backpack_Wartech_BB102/Backpack_Wartech_BB102_EMR.et"
+     }
+     NumSlots 2
+    }
+   }
+  }
+ }
+ coords 4794.552 166.692 7054.1
+ angles 2.828 160.498 -0.053
+ m_sAttachmentGroupName "pl"
+}
+$grp Vehicle : "{259EE7B78C51B624}Prefabs/Vehicles/Wheeled/UAZ469/UAZ469.et" {
+ UAZ1 {
+  coords 4582.7 154.708 7014.698
+  angles 6.916 146.476 0.759
+  m_sAttachmentGroupName "recon2"
+ }
+ UAZ2 {
+  coords 4586.354 155.511 7009.186
+  angles 6.677 146.481 -1.213
+  m_sAttachmentGroupName "recon2"
+ }
+ UAZ3 {
+  coords 5074.216 177.711 7020.51
+  angles -0.577 -49.884 0.685
+  m_sAttachmentGroupName "recon1"
+ }
+ UAZ4 {
+  coords 5071.558 177.719 7017.356
+  angles 0 -49.884 0
+  m_sAttachmentGroupName "recon1"
+ }
+}
+$grp Vehicle : "{447CFE8D73F95C3F}Prefabs/Vehicles/Wheeled/BTR70/BTR70_AFRF_camo.et" {
+ BTR70_AFRF_camo1 {
+  coords 4722.845 163.258 6956.005
+  angles 2.389 62.899 -1.222
+  m_sAttachmentGroupName "mecha2"
+ }
+ BTR70_AFRF_camo2 {
+  coords 4733.506 163.967 6959.88
+  angles 3.684 78.098 0.137
+  m_sAttachmentGroupName "mecha1"
+ }
+}

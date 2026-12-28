@@ -1,0 +1,100 @@
+$grp GenericEntity : "{ACCEDB183A0000C8}Prefabs/Props/Christmas_Presents/THMNY_Grenade_Red.et" {
+ {
+  coords 4801.612 166.819 7054.472
+  angles -1.266 45 -2.53
+ }
+ {
+  coords 4801.254 166.817 7054.411
+  angles -1.231 45 -2.504
+ }
+}
+$grp GenericEntity : "{ACCEDB183A0000C9}Prefabs/Props/Christmas_Presents/THMNY_Grenade_Blue.et" {
+ {
+  coords 4801.228 166.825 7054.232
+  angles -1.266 45 -2.53
+ }
+ {
+  coords 4801.618 166.828 7054.285
+  angles -1.266 45 -2.53
+ }
+}
+$grp GenericEntity : "{ACCEDB183A0000CA}Prefabs/Props/Christmas_Presents/THMNY_Grenade_Green.et" {
+ {
+  coords 4801.432 166.824 7054.303
+  angles -1.266 45 -2.53
+  {
+   PS_ManualMarker : "{CD85ADE9E0F54679}PrefabsEditable/Markers/EditableMarker.et" {
+    coords -0.072 -0.035 -0.27
+    angles -0.894 45.007 2.684
+    m_sImageSet "{12BA7AE37121F768}UI/Textures/Icons/icons_wrapperUI-96.imageset"
+    m_sImageSetGlow "{00FE3DBDFD15227B}UI/Textures/Icons/icons_wrapperUI-glow.imageset"
+    m_MarkerColor 0.561 0 0 1
+    m_sQuadName "favourite"
+    m_fWorldSize 50
+    m_sDescription "Подарки"
+    m_bUseWorldScale 0
+    m_aVisibleForFactions {
+     "RHS_AFRF"
+     "RHS_USAF"
+     "RHS_ION"
+     "Ses_CDF"
+     "Ses_ChDKZ"
+     "Ses_TKR"
+     "Ses_TKA"
+     "Ses_NAPA"
+     "Drg_IGF"
+     "Drg_PIR"
+     "CIV"
+     "USSR"
+     "US"
+     "FIA"
+     "BWAR"
+     "Drg_VCA"
+     "DIM_PLA"
+    }
+    m_bVisibleForEmptyFaction 1
+    m_aHideOnGameModeStates {
+    }
+    m_iZOrder 0
+    m_bShowForAnyFaction 1
+   }
+  }
+ }
+ {
+  coords 4801.404 166.813 7054.543
+  angles -1.248 45 -2.512
+ }
+}
+PS_ManualMarker : "{CD85ADE9E0F54679}PrefabsEditable/Markers/EditableMarker.et" {
+ coords 4802.474 166.791 7054.623
+ m_sImageSet "{D7E06968B5F9FC92}UI/Textures/GroupManagement/FlagIcons/GroupFlagsCivilian.imageset"
+ m_sImageSetGlow "{D7E06968B5F9FC92}UI/Textures/GroupManagement/FlagIcons/GroupFlagsCivilian.imageset"
+ m_MarkerColor 1 1 1 1
+ m_sQuadName "medical"
+ m_fWorldSize 50
+ m_sDescription "Санта Клаус/Дед Мороз"
+ m_bUseWorldScale 0
+ m_aVisibleForFactions {
+  "RHS_AFRF"
+  "RHS_USAF"
+  "RHS_ION"
+  "Ses_CDF"
+  "Ses_ChDKZ"
+  "Ses_TKR"
+  "Ses_TKA"
+  "Ses_NAPA"
+  "Drg_IGF"
+  "Drg_PIR"
+  "CIV"
+  "USSR"
+  "US"
+  "FIA"
+  "BWAR"
+  "Drg_VCA"
+  "DIM_PLA"
+ }
+ m_bVisibleForEmptyFaction 1
+ m_aHideOnGameModeStates {
+ }
+ m_iZOrder 0
+}

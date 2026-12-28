@@ -34,7 +34,6 @@ $grp SCR_AIGroup : "{09720D3168344D21}Prefabs/Groups/BLUFOR/BW/dim_BW_MotoSquad.
    "{32E530A6EE5D6123}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_SL.et"
    "{3522CAF788DBDBE0}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_TL.et"
    "{0D7A1FA3B296D7D3}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_MG.et"
-   "{0D7A1FA3B296D7D3}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_MG.et"
    "{1B81959B6E3592C2}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_LAT.et"
    "{3414080D6A001061}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_Rifleman.et"
    "{52B8BF982B6EAA1A}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_GL.et"
@@ -129,6 +128,11 @@ $grp SCR_AIGroup : "{198852073E7B5D17}Prefabs/Groups/BLUFOR/French Army/dim_FR_I
   angles 0 -54.429 0
  }
 }
+Vehicle SA342_GAZELLE_Viviane_CCE1 : "{20DA478AB98DB763}Prefabs/Vehicles/Helicopters/SA342/SA342_GAZELLE_Viviane_CCE.et" {
+ coords 11892.994 148.374 12555.072
+ angles 0 19.52 0
+ m_sAttachmentGroupName "hel"
+}
 Vehicle VBCI_Dragar_CE1 : "{2834E391EC6FC919}Prefabs/Vehicles/Land_Vehicles/Wheeled_Vehicles/VBCI/VBCI_Dragar_CE.et" {
  coords 6449.86 5.998 2891.368
  angles 0.572 39.686 -0.689
@@ -138,9 +142,25 @@ SCR_AIGroup FR5 : "{3341C8E42D86A181}Prefabs/Groups/BLUFOR/French Army/dim_FR_HQ
  coords 6471.775 5.962 2900.398
  angles 0 -24.121 0
 }
-SCR_AIGroup : "{7FC2054294F94018}Prefabs/Groups/BLUFOR/BW/dim_BW_KS.et" {
- coords 11864.64 148.75 12535.854
- angles 0 22.584 0
+$grp SCR_AIGroup : "{7FC2054294F94018}Prefabs/Groups/BLUFOR/BW/dim_BW_KS.et" {
+ {
+  coords 11864.64 148.75 12535.854
+  angles 0 22.584 0
+ }
+ hel {
+  components {
+   PS_GroupCallsignAssigner "{6B0EF9649ACB71CC}" {
+    m_iCompanyCallsign 3
+   }
+  }
+  coords 11900.725 148.375 12554.129
+  angles 0 -70.491 0
+  m_aUnitPrefabSlots {
+   "{35D5CA774BDE2209}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_HeliPilot.et"
+   "{9FF2F88ACCAB7235}Prefabs/Characters/Factions/BLUFOR/BW/dim_BW_CoPilot.et"
+  }
+  m_sCustomNameSet "Besatzung der SA342 „Malva-Hunter“"
+ }
 }
 $grp Vehicle : "{A5019E4548F81453}Prefabs/Vehicles/Land_Vehicles/Wheeled_Vehicles/GBC180/CCE/GBC180_CCE_MK2_Transport.et" {
  GBC180_CCE_MK2_Transport1 {
@@ -184,6 +204,17 @@ SCR_AIGroup FR3 : "{D65D7A651C768707}Prefabs/Groups/BLUFOR/French Army/dim_FR_In
  }
  coords 6449.94 6 2885.295
  angles 0 -54.31 0
+ m_aUnitPrefabSlots {
+  "{76C6998F9AF9A21C}Prefabs/Characters/Factions/BLUFOR/FR_Army/Summer/dim_FR_SL.et"
+  "{E58783C62ADEAE8B}Prefabs/Characters/Factions/BLUFOR/FR_Army/Summer/dim_FR_Marksman.et"
+  "{710163DEFC7F18DF}Prefabs/Characters/Factions/BLUFOR/FR_Army/Summer/dim_FR_TL.et"
+  "{B49C676B5F95ADEE}Prefabs/Characters/Factions/BLUFOR/FR_Army/Summer/dim_FR_Light_AT.et"
+  "{710163DEFC7F18DF}Prefabs/Characters/Factions/BLUFOR/FR_Army/Summer/dim_FR_TL.et"
+  "{4959B68AC63214EC}Prefabs/Characters/Factions/BLUFOR/FR_Army/Summer/dim_FR_MG.et"
+  "{169B16B15FCA6925}Prefabs/Characters/Factions/BLUFOR/FR_Army/Summer/dim_FR_GL.et"
+  "{CA13B43EACD9CADB}Prefabs/Characters/Factions/BLUFOR/FR_Army/Summer/dim_FR_Crew.et"
+  "{CA13B43EACD9CADB}Prefabs/Characters/Factions/BLUFOR/FR_Army/Summer/dim_FR_Crew.et"
+ }
  m_sCustomNameSet "Groupe de combat (VBCI)"
 }
 $grp Vehicle : "{F373992A38F2FEF4}Prefabs/Vehicles/Wheeled/Dingo2/BWAR_Dingo2A3_2B_3FT.et" {
