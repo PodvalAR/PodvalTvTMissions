@@ -8,70 +8,6 @@ $grp GenericEntity : "{13A99500A14FA14C}Prefabs/Props/Military/SupplyBox/SupplyS
   angles 0 118.805 0
  }
 }
-$grp PTVT_ProtectedDocumentEntity : "{231EF6796E1D97CE}Prefabs/Items/Misc/IntelligenceFolder_E_01/IntelligenceFolder_E_01_Radio.et" {
- {
-  coords 6874.771 435.593 6782.425
-  {
-   PS_ManualMarker : "{CD85ADE9E0F54679}PrefabsEditable/Markers/EditableMarker.et" {
-    coords -0.016 0.023 -0.263
-    angles 0 0 0
-    m_MarkerColor 1 0.017 0.017 1
-    m_sQuadName "mark-question"
-    m_fWorldSize 15
-    m_aVisibleForFactions {
-     ""
-    }
-    m_bVisibleForEmptyFaction 1
-    m_aHideOnGameModeStates {
-     PREGAME
-     SLOTSELECTION
-    }
-   }
-  }
- }
- {
-  coords 6780.114 443.186 6722.673
-  angles 0 4.014 0
-  {
-   PS_ManualMarker : "{CD85ADE9E0F54679}PrefabsEditable/Markers/EditableMarker.et" {
-    coords 0.034 0.023 -0.327
-    angles 0 -4.014 0
-    m_MarkerColor 1 0.017 0.017 1
-    m_sQuadName "mark-question"
-    m_fWorldSize 15
-    m_aVisibleForFactions {
-     ""
-    }
-    m_bVisibleForEmptyFaction 1
-    m_aHideOnGameModeStates {
-     PREGAME
-     SLOTSELECTION
-    }
-   }
-  }
- }
- {
-  coords 6770.651 443.186 6726.791
-  angles 0 -55.521 0
-  {
-   PS_ManualMarker : "{CD85ADE9E0F54679}PrefabsEditable/Markers/EditableMarker.et" {
-    coords -0.239 0.023 -0.185
-    angles 0 55.521 0
-    m_MarkerColor 1 0.017 0.017 1
-    m_sQuadName "mark-question"
-    m_fWorldSize 15
-    m_aVisibleForFactions {
-     ""
-    }
-    m_bVisibleForEmptyFaction 1
-    m_aHideOnGameModeStates {
-     PREGAME
-     SLOTSELECTION
-    }
-   }
-  }
- }
-}
 GenericEntity : "{24F98A215FAA249C}Prefabs/Structures/Signs/Military/Supplies/Sign_SupplyStorage_01_Supplies_FIA.et" {
  coords 11389.777 31.901 2239.771
  angles 0 117.586 0
@@ -346,6 +282,19 @@ $grp GenericEntity : "{C1B7AB00FF7C1424}Prefabs/Props/Industrial/ConcretePanel_0
   coords 7531.674 345.664 7810.148
   angles 0 -26.806 90.309
   scale 0.68
+ }
+}
+$grp PTVT_ProtectedDocumentEntity : "{C7CDE1D7E0EEC5D8}Prefabs/Items/Stuff/SecretDocuments_Community.et" {
+ {
+  coords 6874.771 435.627 6782.425
+ }
+ {
+  coords 6780.114 443.186 6722.673
+  angles 0 4.014 0
+ }
+ {
+  coords 6770.651 443.186 6726.791
+  angles 0 -55.521 0
  }
 }
 $grp PS_ManualMarker : "{CD85ADE9E0F54679}PrefabsEditable/Markers/EditableMarker.et" {
