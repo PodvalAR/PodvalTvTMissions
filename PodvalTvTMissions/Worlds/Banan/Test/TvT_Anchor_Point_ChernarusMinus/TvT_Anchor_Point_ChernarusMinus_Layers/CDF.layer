@@ -1,14 +1,7 @@
-$grp Vehicle : "{35D71FBBC41EF23C}Prefabs/Vehicles/Wheeled/M998/M1025_armed_M2HB_Ses_CDF.et" {
- M1025_armed_M2HB_Ses_CDF1 {
-  coords 10090.764 5.875 2087.467
-  angles 0 73.899 0
-  m_sAttachmentGroupName "CDFRIFLE_2"
- }
- M1025_armed_M2HB_Ses_CDF2 {
-  coords 10109.075 5.875 2093.047
-  angles 0 73.899 0
-  m_sAttachmentGroupName "CDFRIFLE_1"
- }
+Vehicle M1025_armed_M2HB_Ses_CDF1 : "{35D71FBBC41EF23C}Prefabs/Vehicles/Wheeled/M998/M1025_armed_M2HB_Ses_CDF.et" {
+ coords 9513.748 5.875 2027.071
+ angles 0 93.588 0
+ m_sAttachmentGroupName "CDFRIFLE_1"
 }
 $grp SCR_AIGroup : "{3F29EA2D79388D65}Prefabs/Groups/BLUFOR/Ses_CDF/Group_A2F_CDF_Motorized.et" {
  CDFLAV_2 {
@@ -17,8 +10,8 @@ $grp SCR_AIGroup : "{3F29EA2D79388D65}Prefabs/Groups/BLUFOR/Ses_CDF/Group_A2F_CD
     m_iCompanyCallsign 1
    }
   }
-  coords 10059.931 5.969 2084.238
-  angles 0 164.209 0
+  coords 9481.712 5.969 2036.073
+  angles 0 -165.152 0
  }
  CDFLAV_1 {
   components {
@@ -27,31 +20,31 @@ $grp SCR_AIGroup : "{3F29EA2D79388D65}Prefabs/Groups/BLUFOR/Ses_CDF/Group_A2F_CD
     m_iSquadCallsign 1
    }
   }
-  coords 10079.462 5.937 2089.675
-  angles 0 163.739 0
+  coords 9501.725 5.937 2031.736
+  angles 0 -170.803 0
  }
 }
 $grp SCR_AIGroup : "{6449AAD99869C0D5}Prefabs/Groups/BLUFOR/Ses_CDF/Group_A2F_CDF_Squad.et" {
- {
+ CDF_DEF_1 {
   components {
    PS_GroupCallsignAssigner "{68A30C9A9E8D83F4}" {
     m_iPlatoonCallsign 1
    }
   }
-  coords 13384.03 5.906 6293.702
-  angles 0 13.896 0
+  coords 13404.243 5.906 6288.592
+  angles 0 9.602 0
  }
- {
+ CDF_DEF_2 {
   components {
    PS_GroupCallsignAssigner "{68A30C9A9E8D83F4}" {
     m_iPlatoonCallsign 1
     m_iSquadCallsign 1
    }
   }
-  coords 13370.443 5.906 6296.589
-  angles 0 13.896 0
+  coords 13386.732 5.906 6292.466
+  angles 0 11.49 0
  }
- CDFRIFLE_2 {
+ CDFRIFLE_1 {
   components {
    PS_GroupCallsignAssigner "{68A30C9A9E8D83F4}" {
     m_iCompanyCallsign 1
@@ -59,8 +52,8 @@ $grp SCR_AIGroup : "{6449AAD99869C0D5}Prefabs/Groups/BLUFOR/Ses_CDF/Group_A2F_CD
     m_iSquadCallsign 1
    }
   }
-  coords 10095.42 5.875 2093.836
-  angles 0 165.254 0
+  coords 9520.605 5.875 2030.317
+  angles 0 -175.43 0
   m_aUnitPrefabSlots {
    "{98918C4F8902542E}Prefabs/Characters/Factions/BLUFOR/CDF_Army/Random/Char_A2F_CDF_SL_Random.et"
    "{DF081FFC7A479F9B}Prefabs/Characters/Factions/BLUFOR/CDF_Army/Random/Char_A2F_CDF_SR_Random.et"
@@ -72,15 +65,15 @@ $grp SCR_AIGroup : "{6449AAD99869C0D5}Prefabs/Groups/BLUFOR/Ses_CDF/Group_A2F_CD
    "{2C802DE0AEBE184A}Prefabs/Characters/Factions/BLUFOR/CDF_Army/Random/Char_A2F_CDF_Sniper_Random.et"
   }
  }
- CDFRIFLE_1 {
+ CDF_DEF_3 {
   components {
    PS_GroupCallsignAssigner "{68A30C9A9E8D83F4}" {
-    m_iCompanyCallsign 1
     m_iPlatoonCallsign 1
+    m_iSquadCallsign 1
    }
   }
-  coords 10114.701 5.879 2099.084
-  angles 0 165.254 0
+  coords 13371.447 5.969 6295.462
+  angles 0 10.227 0
   m_aUnitPrefabSlots {
    "{98918C4F8902542E}Prefabs/Characters/Factions/BLUFOR/CDF_Army/Random/Char_A2F_CDF_SL_Random.et"
    "{DF081FFC7A479F9B}Prefabs/Characters/Factions/BLUFOR/CDF_Army/Random/Char_A2F_CDF_SR_Random.et"
@@ -95,32 +88,37 @@ $grp SCR_AIGroup : "{6449AAD99869C0D5}Prefabs/Groups/BLUFOR/Ses_CDF/Group_A2F_CD
 }
 $grp Vehicle : "{C9CDC54E051CF8DB}Prefabs/Vehicles/Wheeled/LAV25/LAV25_CDF.et" {
  LAV25_CDF1 {
-  coords 10058.045 5.969 2078.647
-  angles 0 74.396 0
+  coords 9476.354 5.969 2033.554
+  angles 0 104.236 0
   m_sAttachmentGroupName "CDFLAV_2"
+  {
+   GameEnvironmentProbeEntity {
+    ID "654E62C205528ACB"
+    coords -0.117 1.4 -0.613
+   }
+  }
  }
  LAV25_CDF2 {
-  coords 10076.449 5.937 2083.17
-  angles 0 75.903 0
+  coords 9497.895 5.937 2029.013
+  angles 0 97.806 0
   m_sAttachmentGroupName "CDFLAV_1"
+  {
+   GameEnvironmentProbeEntity {
+    ID "654E62C205528ACB"
+    coords -0.117 1.4 -0.609
+   }
+  }
  }
 }
-$grp Vehicle : "{EC845245FDA755E4}Prefabs/Vehicles/Wheeled/M998/M1025_Ses_CDF.et" {
- M1025_Ses_CDF1 {
-  coords 10096.841 5.874 2089.287
-  angles 0 73.239 0
-  m_sAttachmentGroupName "CDFRIFLE_2"
- }
- M1025_Ses_CDF2 {
-  coords 10115.325 5.874 2094.974
-  angles 0 73.239 0
-  m_sAttachmentGroupName "CDFRIFLE_1"
- }
+Vehicle M1025_Ses_CDF1 : "{EC845245FDA755E4}Prefabs/Vehicles/Wheeled/M998/M1025_Ses_CDF.et" {
+ coords 9520.059 5.874 2026.513
+ angles 0 92.595 0
+ m_sAttachmentGroupName "CDFRIFLE_1"
 }
-SCR_AIGroup : "{F2ABAC37E4537895}Prefabs/Groups/BLUFOR/Ses_CDF/Group_A2F_CDF_PL.et" {
- coords 13400.276 5.857 6289.741
+SCR_AIGroup CDF_PL : "{F2ABAC37E4537895}Prefabs/Groups/BLUFOR/Ses_CDF/Group_A2F_CDF_PL.et" {
+ coords 13421.87 5.857 6286.13
  angles 0 7.192 0
  m_aUnitPrefabSlots {
-  "{F1E844048F938427}Worlds/TvT_Anchor_Point_ChernarusMinus/Stoyak_CDF_PLVIP.et"
+  "{C8DD36DB659BBB1F}Worlds/Banan/Test/TvT_Anchor_Point_ChernarusMinus/Stoyak_CDF_PL2.et"
  }
 }
