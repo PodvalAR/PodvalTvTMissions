@@ -1,0 +1,35 @@
+GenericEntity : "{592E8C59C778A189}Prefabs/System/GUB_ZoneControlBetweenFactionsPrefab.et" {
+}
+GenericEntity : "{6A3CDCFB475BF1B2}Prefabs/System/DRG_CriticalLossPrefab.et" {
+}
+GenericEntity : "{7A333AFB11EA847A}Prefabs/System/DRG_VehicleDestroyPrefab.et" {
+ components {
+  DRG_VehicleDestroyComponent "{65733BD6110AE8FC}" {
+   m_aVehicleLossLogics {
+    VehicleLossLogic "{6B38F1BCB083E746}" {
+     m_sVehicleEntityNames {
+      "ural1"
+      "ural2"
+      "ural3"
+      "ural4"
+      "ural5"
+      "ural6"
+      "ural7"
+      "ural8"
+      "ural9"
+      "ural0"
+     }
+     m_sMessage "Бензовозы уничтожены"
+    }
+   }
+  }
+ }
+ coords 10392.544 24.304 4649.325
+}
+GenericEntity : "{E6FC6DD69FA3479F}Prefabs/System/DRG_MissionEndTimerPrefab.et" {
+ components {
+  DRG_MissionEndTimerComponent "{651B0839B21B3BBF}" {
+   m_iMissionTime 2700
+  }
+ }
+}
