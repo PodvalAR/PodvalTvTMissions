@@ -1,0 +1,125 @@
+$grp SCR_AIGroup : "{21A8555C9F948E7A}Prefabs/Groups/OPFOR/Ses_TKA/Group_A2F_TKA_meh.et" {
+ MH_311 {
+  components {
+   PS_GroupCallsignAssigner "{690E684CFA37FFC2}" {
+    m_iCompanyCallsign 3
+    m_iPlatoonCallsign 1
+    m_iSquadCallsign 1
+   }
+  }
+  coords 8000.618 322.187 1811.586
+  angles 0 65.603 0
+  m_aUnitPrefabSlots +{
+   "{D02632E464A522A2}Prefabs/Characters/Factions/OPFOR/TKA/Char_A2F_TKA_Crew.et"
+   "{D02632E464A522A2}Prefabs/Characters/Factions/OPFOR/TKA/Char_A2F_TKA_Crew.et"
+   "{D02632E464A522A2}Prefabs/Characters/Factions/OPFOR/TKA/Char_A2F_TKA_Crew.et"
+  }
+ }
+ MH_301 {
+  components {
+   PS_GroupCallsignAssigner "{690E684CFA37FFC2}" {
+    m_iCompanyCallsign 3
+    m_iSquadCallsign 1
+   }
+  }
+  coords 7931.809 322.187 1763.403
+  angles 0 65.603 0
+  m_aUnitPrefabSlots +{
+   "{D02632E464A522A2}Prefabs/Characters/Factions/OPFOR/TKA/Char_A2F_TKA_Crew.et"
+   "{D02632E464A522A2}Prefabs/Characters/Factions/OPFOR/TKA/Char_A2F_TKA_Crew.et"
+   "{D02632E464A522A2}Prefabs/Characters/Factions/OPFOR/TKA/Char_A2F_TKA_Crew.et"
+  }
+ }
+}
+SCR_AIGroup PLT_000 : "{941015E80348A15C}Prefabs/Groups/OPFOR/Ses_TKA/Group_A2F_TKA_PL_1.et" {
+ coords 5661.92 100.719 9953.493
+ angles 0 122.233 0
+}
+$grp SCR_AIGroup : "{B2829E998DF41555}Prefabs/Groups/OPFOR/Ses_TKA/Group_A2F_TKA_Squad.et" {
+ FX_100 {
+  components {
+   PS_GroupCallsignAssigner "{690E684CFA37FFC2}" {
+    m_iCompanyCallsign 1
+   }
+  }
+  coords 2639.816 226.156 5113.885
+  angles 0 -28.639 0
+  m_bSnapToTerrain 0
+ }
+ FX_101 {
+  components {
+   PS_GroupCallsignAssigner "{690E684CFA37FFC2}" {
+    m_iCompanyCallsign 1
+    m_iSquadCallsign 1
+   }
+  }
+  coords 2628.982 225.714 5134.056
+  angles 0 -28.639 0
+  m_bSnapToTerrain 0
+ }
+ FX_001 {
+  components {
+   PS_GroupCallsignAssigner "{690E684CFA37FFC2}" {
+    m_iSquadCallsign 1
+   }
+  }
+  coords 5673.969 100.719 9971.468
+  angles 0 124.393 0
+ }
+ FX_002 {
+  components {
+   PS_GroupCallsignAssigner "{690E684CFA37FFC2}" {
+    m_iSquadCallsign 2
+   }
+  }
+  coords 5687.188 100.719 9989.145
+  angles 0 124.393 0
+ }
+ FX_003 {
+  components {
+   PS_GroupCallsignAssigner "{690E684CFA37FFC2}" {
+    m_iSquadCallsign 3
+   }
+  }
+  coords 5702.774 100.719 10006.096
+  angles 0 134.033 0
+ }
+ FX_004 {
+  components {
+   PS_GroupCallsignAssigner "{690E684CFA37FFC2}" {
+    m_iSquadCallsign 4
+   }
+  }
+  coords 5718.561 100.719 10024.25
+  angles 0 134.033 0
+ }
+}
+$grp SCR_AIGroup : "{CA5B8FC1B89614D7}Prefabs/Groups/OPFOR/Ses_TKA/Group_A2F_TKA_Heli.et" {
+ Hl_300 {
+  components {
+   PS_GroupCallsignAssigner "{6B3C2276C2F11F5B}" {
+    m_iCompanyCallsign 3
+   }
+  }
+  coords 7916.816 322.187 1786.532
+  angles 0 54.552 0
+ }
+ Hl_310 {
+  components {
+   PS_GroupCallsignAssigner "{6B3C2276C2F11F5B}" {
+    m_iCompanyCallsign 3
+    m_iPlatoonCallsign 1
+   }
+  }
+  coords 7980.39 322.187 1832.354
+  angles 0 54.552 0
+ }
+}
+SCR_AIGroup : "{DBD7346AC0AFA888}Prefabs/Groups/OPFOR/Ses_TKA/Group_A2F_TKA_Recon6.et" {
+ components {
+  PS_GroupCallsignAssigner "{690E684CFA37FFC2}" {
+   m_iCompanyCallsign 2
+  }
+ }
+ coords 5356.865 262.78 4808.854
+}

@@ -1,0 +1,115 @@
+GenericEntity A : "{3D78D7D606FF9818}PrefabsEditable/Auto/Structures/Military/Flags/E_FlagPole_NoCapture.et" {
+ coords 5444.191 194.466 6301.061
+}
+GenericEntity : "{592E8C59C778A189}Prefabs/System/GUB_ZoneControlBetweenFactionsPrefab.et" {
+ components {
+  GUB_ZoneControlComponent "{66E34DFE0E54C4B7}" {
+   m_aControlLogics {
+    GUB_ZoneControlLogic "{6B375688D3E835FF}" {
+     m_sZonePreviewName "fish"
+     m_sSuccessObjectiveNames {
+      "USAF_WIN"
+     }
+     m_sFailedObjectiveNames {
+      "TKA_WIN"
+     }
+     m_sMessage "Армия Такистана захватила город"
+     m_Timer GUB_ZoneControlTimer "{6B375688E13FD1ED}" {
+      timeToComplete 120
+     }
+     m_ZoneController GUB_ZoneController "{6B375688E0B07EC9}" {
+      m_sZoneEntityName "dom"
+     }
+     m_FlagController GUB_FlagController "{6B375688EF11D2EC}" {
+      m_aFlagNames {
+       "A"
+      }
+      m_fStartFactionKey "RHS_USAF"
+      m_fEndFactionKey "Ses_TKA"
+     }
+     m_aConditions {
+      GUB_ZoneControlBetweenFactionsCondition "{6B37568E651373E7}" {
+       m_sFirstFactionKey "Ses_TKA"
+       m_sSecondFactionKey "RHS_USAF"
+       m_fComparisonMultiplier 2
+       m_iOperator GREATER
+      }
+     }
+    }
+   }
+  }
+ }
+ coords 3889.788 444.551 3353.166
+}
+$grp SCR_EditorRestrictionZoneEntity : "{6144B0BE2EAC6897}PrefabsEditable/RestrictionZone/E_EditorRestrictionZoneMedium.et" {
+ {
+  coords 2652.04 223.266 5131.596
+ }
+ {
+  coords 5364.719 263.422 4814.916
+ }
+}
+$grp SCR_EditorRestrictionZoneEntity : "{B2A519402E9AC209}PrefabsEditable/RestrictionZone/E_EditorRestrictionZoneLarge.et" {
+ {
+  components {
+   SCR_EditableDescriptorComponent "{56D8A3C5A31496AC}" {
+    m_Flags 32835
+   }
+  }
+  coords 5413.597 175.396 6260.969
+ }
+ {
+  coords 5695.363 100.562 9991.158
+ }
+}
+PolylineShapeEntity dom : "{BD11B8FAA469D169}Prefabs/PolyZone/PolyZone.et" {
+ components {
+  PS_PolyZone "{60E90266F25533F6}" {
+   m_mPolygonTexture "{928B4092981F27CB}UI/layouts/Textures/Zone.edds"
+   m_cPolygonColor 0 0 0 0
+   m_mPolygonTextureBorder "{CA01D453D39FB430}UI/layouts/Textures/ZoneBorder.edds"
+   m_cPolygonBorderColor 0 0.125 0.502 1
+   m_aVisibleForFactions {
+    ""
+    "Ses_TKA"
+    "RHS_USAF"
+   }
+  }
+ }
+ coords 5441.42 166.455 6328.096
+ Points {
+  ShapePoint "{6B37568B66D106EB}" {
+   Position 20.621 0 -40.419
+  }
+  ShapePoint "{6B37568B62E7978D}" {
+   Position 61.971 28.792 -80.827
+  }
+  ShapePoint "{6B37568B60348AFF}" {
+   Position 64.339 35.882 -93.575
+  }
+  ShapePoint "{6B37568B6EDAA4A4}" {
+   Position 49.016 37.704 -107.974
+  }
+  ShapePoint "{6B37568B697182C3}" {
+   Position 3.325 31.949 -179.012
+  }
+  ShapePoint "{6B37568B933BC937}" {
+   Position -25.38 20.074 -177.553
+  }
+  ShapePoint "{6B37568B9BABF4B9}" {
+   Position -61.409 6.22 -134.933
+  }
+  ShapePoint "{6B37568B9848D894}" {
+   Position -91.131 6.104 -112.776
+  }
+  ShapePoint "{6B37568B877ACA28}" {
+   Position -105.993 6.77 -100.676
+  }
+  ShapePoint "{6B37568B84F81B1A}" {
+   Position -121.044 6.596 -74.412
+  }
+  ShapePoint "{6B37568B826E4E1C}" {
+   Position -100.602 6.049 -46.385
+  }
+ }
+}

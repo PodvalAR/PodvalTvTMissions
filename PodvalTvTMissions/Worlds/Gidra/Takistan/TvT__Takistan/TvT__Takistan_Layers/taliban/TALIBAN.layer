@@ -1,0 +1,114 @@
+SCR_AIGroup PM_102 : "{37618FC5134599CE}Prefabs/Groups/INDFOR/TKR/Group_Ses_TKR_Motor.et" {
+ components {
+  PS_GroupCallsignAssigner "{68A8820D36201ED9}" {
+   m_iCompanyCallsign 1
+   m_iSquadCallsign 2
+  }
+ }
+ coords 7549.26 170.244 8323.144
+ angles 0 -121.66 0
+}
+SCR_AIGroup PT_000 : "{3F23DE53CBAC7ED6}Prefabs/Groups/INDFOR/TKR/Group_Ses_TKR_PL_6.et" {
+ coords 7516.61 170.072 8369.999
+ angles 0 -118.521 0
+ m_aUnitPrefabSlots +{
+  "{AA86E2D22A717D0C}Prefabs/Characters/Factions/INDFOR/TKR/Random/dim_Ses_TKR_Sniper_Random.et"
+ }
+}
+$grp SCR_AIGroup : "{A33B404F66AC1ED8}Prefabs/Groups/INDFOR/TKR/Group_Ses_TKR_Rifle.et" {
+ {
+  components {
+   PS_GroupCallsignAssigner "{68A8820D36201ED9}" {
+    m_iCompanyCallsign 3
+   }
+  }
+  coords 5768.108 100.638 10023.096
+  angles 0 36.904 0
+  m_sCustomNameSet "Передовой отряд"
+ }
+ PV_100 {
+  components {
+   PS_GroupCallsignAssigner "{68A8820D36201ED9}" {
+    m_iCompanyCallsign 1
+   }
+  }
+  coords 7527.367 170.715 8354.568
+  angles 0 -124.196 0
+ }
+ PV_101 {
+  components {
+   PS_GroupCallsignAssigner "{68A8820D36201ED9}" {
+    m_iCompanyCallsign 1
+    m_iSquadCallsign 1
+   }
+  }
+  coords 7539.66 170.246 8337.196
+  angles 0 -124.196 0
+ }
+ PV_200 {
+  components {
+   PS_GroupCallsignAssigner "{68A8820D36201ED9}" {
+    m_iCompanyCallsign 2
+   }
+  }
+  coords 3673.584 178.21 8676.813
+  angles 0 -76.851 0
+ }
+ PV_201 {
+  components {
+   PS_GroupCallsignAssigner "{68A8820D36201ED9}" {
+    m_iCompanyCallsign 2
+    m_iSquadCallsign 1
+   }
+  }
+  coords 3664.359 178.219 8647.639
+  angles 0 -76.851 0
+ }
+ PV_202 {
+  components {
+   PS_GroupCallsignAssigner "{68A8820D36201ED9}" {
+    m_iCompanyCallsign 2
+    m_iSquadCallsign 2
+   }
+  }
+  coords 3655.351 179.057 8617.099
+  angles 0 -76.851 0
+ }
+}
+Vehicle INS_T62_FIA1 : "{A662002000000011}Prefabs/Vehicles/INS_T62/V20/INS_T62_FIA.et" {
+ coords 3645.157 179.613 8602.737
+ angles -2.163 21.948 0.047
+ m_sAttachmentGroupName "PT_210"
+}
+$grp SCR_AIGroup : "{F29F1ED486C470C2}Prefabs/Groups/INDFOR/TKR/Group_Ses_TKR_Motor2.et" {
+ PT_110 {
+  components {
+   PS_GroupCallsignAssigner "{68A8820D36201ED9}" {
+    m_iCompanyCallsign 1
+    m_iPlatoonCallsign 1
+   }
+  }
+  coords 7559.532 170.255 8313.091
+  angles 0 -129.906 0
+  m_aUnitPrefabSlots {
+   "{3EAB31BD43ECDF10}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_SL_1.et"
+   "{02DCF906B5727DC8}Prefabs/Characters/Factions/INDFOR/TKR/Random/dim_Ses_TKR_Crew_Random.et"
+   "{02DCF906B5727DC8}Prefabs/Characters/Factions/INDFOR/TKR/Random/dim_Ses_TKR_Crew_Random.et"
+  }
+ }
+ PT_210 {
+  components {
+   PS_GroupCallsignAssigner "{68A8820D36201ED9}" {
+    m_iCompanyCallsign 2
+    m_iPlatoonCallsign 1
+   }
+  }
+  coords 3649.619 179.641 8600.271
+  angles 0 -69.345 0
+  m_aUnitPrefabSlots {
+   "{3EAB31BD43ECDF10}Prefabs/Characters/Factions/INDFOR/TKR/dim_Ses_TKR_SL_1.et"
+   "{02DCF906B5727DC8}Prefabs/Characters/Factions/INDFOR/TKR/Random/dim_Ses_TKR_Crew_Random.et"
+   "{02DCF906B5727DC8}Prefabs/Characters/Factions/INDFOR/TKR/Random/dim_Ses_TKR_Crew_Random.et"
+  }
+ }
+}
