@@ -1,0 +1,105 @@
+SCR_EditorRestrictionZoneEntity : "{6144B0BE2EAC6897}PrefabsEditable/RestrictionZone/E_EditorRestrictionZoneMedium.et" {
+ coords 5770.499 100.628 10020.543
+}
+$grp SCR_EditorRestrictionZoneEntity : "{B2A519402E9AC209}PrefabsEditable/RestrictionZone/E_EditorRestrictionZoneLarge.et" {
+ {
+  coords 6324.612 86.237 11278.516
+  m_fZoneRadius 150
+ }
+ {
+  coords 3655.929 178.402 8637.856
+ }
+ {
+  coords 7526.247 170.394 8338.79
+ }
+}
+$grp PolylineShapeEntity : "{BD11B8FAA469D169}Prefabs/PolyZone/PolyZone.et" {
+ Gorod {
+  components {
+   PS_PolyZone "{60E90266F25533F6}" {
+    m_mPolygonTexture "{928B4092981F27CB}UI/layouts/Textures/Zone.edds"
+    m_cPolygonColor 0 0.459 0.115 1
+    m_fPolygonUVScale 0.2
+    m_mPolygonTextureBorder "{CA01D453D39FB430}UI/layouts/Textures/ZoneBorder.edds"
+    m_cPolygonBorderColor 0 0.412 0.103 1
+    m_aVisibleForFactions {
+     ""
+     "Ses_TKR"
+     "UK"
+    }
+   }
+  }
+  coords 6187.842 86.415 11243.661
+  Points {
+   ShapePoint "{69EB326C84DB3C58}" {
+    Position 73.726 0 -39.352
+   }
+   ShapePoint "{69EB326C816F0C16}" {
+    Position 85.345 0 -47.309
+   }
+   ShapePoint "{69EB326C8FE801A0}" {
+    Position 117.727 0 -77.333
+   }
+   ShapePoint "{69EB326C8B3A076E}" {
+    Position 157.408 0 -38.724
+   }
+   ShapePoint "{69EB326CB7E1D592}" {
+    Position 176.431 0 -22.028
+   }
+   ShapePoint "{69EB326CDAE543F4}" {
+    Position 153.328 0 -5.725
+   }
+   ShapePoint "{69EB326CDA2EB2F4}" {
+    Position 165.52 0 10.725
+   }
+   ShapePoint "{69EB326CC78F408C}" {
+    Position 48.893 0 84.223
+   }
+  }
+ }
+ {
+  components {
+   PS_PolyZone "{60E90266F25533F6}" {
+    m_mPolygonTexture "{928B4092981F27CB}UI/layouts/Textures/Zone.edds"
+    m_cPolygonColor 0 0 0 0
+    m_cPolygonBorderColor 0.663 0.083 0.083 1
+    m_bLineMode 1
+    m_aVisibleForFactions {
+     ""
+     "UK"
+     "Ses_TKR"
+    }
+   }
+  }
+  coords 8562.311 185.59 12902.353
+  Points {
+   ShapePoint "{69FF5986292F6CAE}" {
+    Position 15.32 0 -241.081
+   }
+   ShapePoint "{69FF59865354377C}" {
+    Position 85.391 0 -984.187
+   }
+   ShapePoint "{69FF59865FE177DD}" {
+    Position 172.966 0 -2074.121
+   }
+   ShapePoint "{69FF59865B98090F}" {
+    Position -93.134 0 -2932.176
+   }
+   ShapePoint "{69FF598641CFF17E}" {
+    Position -1333.456 0 -4263.054
+   }
+   ShapePoint "{69FF59864DC22A96}" {
+    Position -3014.128 -70.055 -3901.535
+   }
+   ShapePoint "{69FF598671DB5CF1}" {
+    Position -4036.132 0 -3198.915
+   }
+   ShapePoint "{69FF59867DAB80BD}" {
+    Position -4298.835 0 -2133.632
+   }
+   ShapePoint "{69FF5986652F296C}" {
+    Position -4572.401 -133.058 -4.933
+   }
+  }
+ }
+}

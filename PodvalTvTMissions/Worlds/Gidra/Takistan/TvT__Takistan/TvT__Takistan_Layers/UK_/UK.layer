@@ -1,0 +1,80 @@
+$grp SCR_AIGroup : "{5A6D0239E30D205D}Prefabs/Groups/BLUFOR/British Forces/Regular/Group_UK_Motorized.et" {
+ VH_200 {
+  components {
+   PS_GroupCallsignAssigner "{68A4F09568F482B4}" {
+    m_iCompanyCallsign 2
+   }
+  }
+  coords 6293.755 86.386 11250.633
+  angles 0 125.41 0
+ }
+ VH_201 {
+  components {
+   PS_GroupCallsignAssigner "{68A4F09568F482B4}" {
+    m_iCompanyCallsign 2
+    m_iSquadCallsign 1
+   }
+  }
+  coords 6382.216 86.374 11303.712
+  angles 0 -1.307 0
+ }
+}
+$grp SCR_AIGroup : "{654E3A922B11EC94}Prefabs/Groups/BLUFOR/British Forces/Regular/Group_UK_Squad.et" {
+ {
+  components {
+   PS_GroupCallsignAssigner "{68A4F09568F482B4}" {
+    m_iCompanyCallsign 1
+    m_iSquadCallsign 2
+   }
+  }
+  coords 6309.953 85.713 11311.629
+  angles 0 -58.786 0
+ }
+ PT_300 {
+  components {
+   PS_GroupCallsignAssigner "{68A4F09568F482B4}" {
+    m_iCompanyCallsign 3
+   }
+  }
+  coords 6278.484 86.706 11227.898
+  angles 0 123.403 0
+  m_aUnitPrefabSlots {
+   "{B352E45394EF0C7B}Prefabs/Characters/Factions/BLUFOR/UK/UK2/UK2_SL.et"
+   "{5B94852A063A146C}Prefabs/Characters/Factions/BLUFOR/UK/Regular/Char_UK_Regular_TL.et"
+   "{5B94852A063A146C}Prefabs/Characters/Factions/BLUFOR/UK/Regular/Char_UK_Regular_TL.et"
+  }
+  m_sCustomNameSet "Противотанковый отряд"
+ }
+ {
+  components {
+   PS_GroupCallsignAssigner "{68A4F09568F482B4}" {
+    m_iCompanyCallsign 1
+   }
+  }
+  coords 6282.508 86.406 11263.354
+  angles 0 -55.176 0
+ }
+}
+SCR_AIGroup PL_000 : "{BBA36FB95553E79C}Prefabs/Groups/BLUFOR/British Forces/Regular/Group_UK_PL.et" {
+ coords 6277.463 86.805 11273.374
+ angles 0 124.914 0
+}
+SCR_AIGroup : "{DD836A3E445304BB}Prefabs/Groups/BLUFOR/British Forces/Regular/Group_UK_SniperGroup.et" {
+ components {
+  PS_GroupCallsignAssigner "{68A4F09568F482B4}" {
+   m_iSquadCallsign 1
+  }
+ }
+ coords 6273.243 86.787 11240.088
+ angles 0 125.141 0
+}
+SCR_AIGroup : "{F95993F1D0ECB936}Prefabs/Groups/BLUFOR/British Forces/Regular/Group_UK_Squad_2.et" {
+ components {
+  PS_GroupCallsignAssigner "{68A4F09568F482B4}" {
+   m_iCompanyCallsign 1
+   m_iSquadCallsign 1
+  }
+ }
+ coords 6382.514 86.134 11278.245
+ angles 0 -92.174 0
+}
