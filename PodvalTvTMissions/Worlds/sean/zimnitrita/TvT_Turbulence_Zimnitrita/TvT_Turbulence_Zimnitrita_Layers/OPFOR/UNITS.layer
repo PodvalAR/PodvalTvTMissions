@@ -1,0 +1,82 @@
+SCR_AIGroup pilot : "{000CD338713F2B5A}Prefabs/AI/Groups/Group_Base.et" {
+ components {
+  PS_GroupCallsignAssigner "{6B3904D4B7BD9B8A}" {
+   m_iCompanyCallsign 3
+  }
+ }
+ coords 14174.148 50.906 11860.627
+ angles 0 50.636 0
+ m_faction "RHS_AFRF"
+ m_aUnitPrefabSlots {
+  "{442E22D5D6466BF4}Worlds/sean/sean_prefabs/RHS_AFRF/VDV/AFRF_SU25_pilot_sean.et"
+ }
+}
+SCR_AIGroup plafrf : "{496070641528229D}Prefabs/Groups/OPFOR/RHS_AFRF/Regular/Group_RHS_AFRF_Regular_PL.et" {
+ coords 11759.427 30.75 11857.211
+ angles 0 -158.754 0
+}
+SCR_AIGroup reconafrf1 : "{B851352F042E4F0B}Prefabs/Groups/OPFOR/RHS_AFRF/Recon/Group_RHS_AFRF_Recon_Squad.et" {
+ components {
+  PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+   m_iCompanyCallsign 2
+  }
+ }
+ coords 12293.921 41.757 9894.411
+ angles -0.009 60.386 0.574
+ m_aUnitPrefabSlots +{
+  "{DB642854D242CCDA}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Recon/Char_RHS_AFRF_Recon_Rifle.et"
+  "{7BAD8DF7468D7216}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Recon/Char_RHS_AFRF_Recon_LAT.et"
+  "{87927E73B0E976C2}Prefabs/Characters/Factions/OPFOR/RHS_AFRF/Recon/Char_RHS_AFRF_Recon_RPO.et"
+ }
+}
+$grp SCR_AIGroup : "{EB131DDF464F90FD}Prefabs/Groups/OPFOR/RHS_AFRF/Regular/Group_RHS_AFRF_Regular_Squad.et" {
+ squadafrf1 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 1
+   }
+  }
+  coords 11767.126 30.71 11869.094
+  angles -0.992 109.116 0.13
+ }
+ squadafrf2 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 1
+    m_iPlatoonCallsign 1
+   }
+  }
+  coords 14070.066 49.566 11307.33
+  angles 0 -92.036 0
+ }
+ squadafrf4 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 1
+    m_iPlatoonCallsign 3
+   }
+  }
+  coords 13957.675 51.167 8981.688
+  angles -3.14 -91.306 -0.375
+ }
+ squadafrf3 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 1
+    m_iPlatoonCallsign 2
+   }
+  }
+  coords 14083.292 49.562 11269.591
+  angles 0 -90.29 0
+ }
+ squadafrf5 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE5711C4D2FB}" {
+    m_iCompanyCallsign 1
+    m_iPlatoonCallsign 4
+   }
+  }
+  coords 10269.985 3.647 10460.016
+  angles 0 157.624 0
+ }
+}

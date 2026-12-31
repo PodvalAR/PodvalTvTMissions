@@ -1,0 +1,237 @@
+SCR_AIGroup mechausaf1 : "{09DA1D27010398FE}Prefabs/Groups/BLUFOR/RHS_USAF/Regular/dim_USAF_Squad_Motorized_Modern.et" {
+ components {
+  PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+   m_iCompanyCallsign 2
+  }
+ }
+ coords 10435.003 26.469 4700.889
+ angles 0 -88.741 0
+}
+$grp SCR_AIGroup : "{AEF66CED87917497}Prefabs/Groups/BLUFOR/RHS_USAF/Regular/dim_RHS_USAF_Regular_Squad_Modern.et" {
+ squaddestroyedusaf1 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 4
+   }
+   SCR_EditableGroupComponent "{50D291F6C83FA532}" {
+    m_UIInfo SCR_EditableGroupUIInfo "{5298E609432D192D}" {
+     Name "Разбитый разведотряд"
+    }
+   }
+  }
+  coords 12328.174 41.757 9900.126
+  angles 0 -103.123 0
+  m_aUnitPrefabSlots {
+   "{1D27C6B4FEFF63C3}Worlds/sean/sean_prefabs/RHS_USAF/Regular/USMC_SL_captured_sean.et"
+   "{AF8B88EF8193D153}Worlds/sean/sean_prefabs/RHS_USAF/Regular/USMC_Medic_captured_sean.et"
+   "{AF8B88EF8193D153}Worlds/sean/sean_prefabs/RHS_USAF/Regular/USMC_Medic_captured_sean.et"
+  }
+  m_sCustomNameSet "Разбитый отряд разведки"
+ }
+ squadusaf6 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 1
+    m_iPlatoonCallsign 5
+   }
+  }
+  coords 10440.143 26.461 4724.109
+  angles -0.142 -87.978 4.019
+ }
+ squadusaf5 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 1
+    m_iPlatoonCallsign 4
+   }
+  }
+  coords 10426.314 26.344 4725.54
+  angles 0 -88.28 0
+ }
+ squadusaf4 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 1
+    m_iPlatoonCallsign 3
+   }
+  }
+  coords 10414.288 26.262 4725.901
+  angles 0.067 -88.283 -2.236
+ }
+ squadusaf3 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 1
+    m_iPlatoonCallsign 2
+   }
+  }
+  coords 10402.078 26.276 4726.267
+  angles 0.067 -88.283 -2.236
+ }
+ squadusaf1 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 1
+   }
+  }
+  coords 10425.717 26.344 4711.821
+  angles 0 -88.28 0
+ }
+ squadusaf2 {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 1
+    m_iPlatoonCallsign 1
+   }
+  }
+  coords 10435.111 26.344 4711.54
+  angles 0 -88.28 0
+ }
+ pilots {
+  components {
+   PS_GroupCallsignAssigner "{68A0FE57278C3493}" {
+    m_iCompanyCallsign 3
+   }
+   SCR_EditableGroupComponent "{50D291F6C83FA532}" {
+    m_UIInfo SCR_EditableGroupUIInfo "{5298E609432D192D}" {
+     Name "Экипаж AC-130U"
+    }
+   }
+  }
+  coords 5719.986 234.125 1087.868
+  angles 0 140.525 0
+  m_aUnitPrefabSlots {
+   "{E6ED31C1595C8E3A}Worlds/DimOchka/Kunar/TvT_30Seconds_Kunar/dim_Pilot_30Second_USAF_M.et"
+   "{05C4DD6F05AE09FF}Worlds/DimOchka/Kunar/TvT_30Seconds_Kunar/dim_CoPilot_30Seconds.et"
+  }
+  m_sCustomNameSet "Разбитый отряд разведки"
+ }
+}
+$grp GameEntity : "{B41607EAB58A4252}Prefabs/Items/Equipment/BallisticTable/BallisticTable_USSR.et" {
+ {
+  coords 12327.407 41.757 9900.022
+  angles 0 72.941 0
+  {
+   PS_ManualMarker RHS_USAF_G_400_M2 : "{CD85ADE9E0F54679}PrefabsEditable/Markers/EditableMarker.et" {
+    coords 0.015 0 -0.024
+    angles 0 17.059 0
+    m_sImageSetGlow "{E23427CAC80DA8B7}UI/Textures/Icons/icons_mapMarkersUI.imageset"
+    m_MarkerColor 0.502 0 0 1
+    m_sQuadName "help"
+    m_fWorldSize 50
+    m_sDescription "Разведчик"
+    m_bUseWorldScale 0
+    m_aVisibleForFactions {
+     "RHS_AFRF"
+     "RHS_USAF"
+     "RHS_ION"
+     "Ses_CDF"
+     "Ses_ChDKZ"
+     "Ses_TKR"
+     "Ses_TKA"
+     "Ses_NAPA"
+     "Drg_IGF"
+     "Drg_PIR"
+     "UK"
+     "USSR"
+     "US"
+     "FIA"
+     "BWAR"
+     "Drg_VCA"
+     "DIM_PLA"
+    }
+    m_bVisibleForEmptyFaction 1
+    m_aHideOnGameModeStates {
+    }
+    m_iZOrder 10
+   }
+  }
+ }
+ {
+  coords 12327.206 41.757 9900.848
+  angles 0 72.941 0
+  {
+   PS_ManualMarker RHS_USAF_G_400_M3 : "{CD85ADE9E0F54679}PrefabsEditable/Markers/EditableMarker.et" {
+    coords 0.024 0 0.007
+    angles 0 17.059 0
+    m_sImageSetGlow "{E23427CAC80DA8B7}UI/Textures/Icons/icons_mapMarkersUI.imageset"
+    m_MarkerColor 0.502 0 0 1
+    m_sQuadName "help"
+    m_fWorldSize 50
+    m_sDescription "Разведчик"
+    m_bUseWorldScale 0
+    m_aVisibleForFactions {
+     "RHS_AFRF"
+     "RHS_USAF"
+     "RHS_ION"
+     "Ses_CDF"
+     "Ses_ChDKZ"
+     "Ses_TKR"
+     "Ses_TKA"
+     "Ses_NAPA"
+     "Drg_IGF"
+     "Drg_PIR"
+     "UK"
+     "USSR"
+     "US"
+     "FIA"
+     "BWAR"
+     "Drg_VCA"
+     "DIM_PLA"
+    }
+    m_bVisibleForEmptyFaction 1
+    m_aHideOnGameModeStates {
+    }
+    m_iZOrder 10
+   }
+  }
+ }
+ {
+  coords 12326.987 41.757 9901.725
+  angles 0 72.941 0
+  {
+   PS_ManualMarker RHS_USAF_G_400_M4 : "{CD85ADE9E0F54679}PrefabsEditable/Markers/EditableMarker.et" {
+    coords 0.039 0 0.022
+    angles 0 17.059 0
+    m_sImageSetGlow "{E23427CAC80DA8B7}UI/Textures/Icons/icons_mapMarkersUI.imageset"
+    m_MarkerColor 0.502 0 0 1
+    m_sQuadName "help"
+    m_fWorldSize 50
+    m_sDescription "Разведчик"\
+    ""
+    m_bUseWorldScale 0
+    m_aVisibleForFactions {
+     "RHS_AFRF"
+     "RHS_USAF"
+     "RHS_ION"
+     "Ses_CDF"
+     "Ses_ChDKZ"
+     "Ses_TKR"
+     "Ses_TKA"
+     "Ses_NAPA"
+     "Drg_IGF"
+     "Drg_PIR"
+     "UK"
+     "USSR"
+     "US"
+     "FIA"
+     "BWAR"
+     "Drg_VCA"
+     "DIM_PLA"
+    }
+    m_bVisibleForEmptyFaction 1
+    m_aHideOnGameModeStates {
+    }
+    m_iZOrder 10
+   }
+  }
+ }
+}
+SCR_AIGroup : "{C6A109B199C8850B}Prefabs/Groups/BLUFOR/RHS_USAF/Regular/MTVT/Group_RHS_USAF_ATAK_Regular_PL_2.et" {
+ coords 10412.535 26.248 4714.974
+ angles 0 -85.9 0
+ m_aUnitPrefabSlots +{
+  "{7FCAE84A463925ED}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/Char_RHS_USAF_Regular_MG.et"
+  "{88E3D251FBF082FA}Prefabs/Characters/Factions/BLUFOR/RHS_USAF/Regular/Char_RHS_USAF_Regular_Marksman_m110.et"
+ }
+}
