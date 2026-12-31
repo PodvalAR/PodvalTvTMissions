@@ -1,6 +1,12 @@
-Vehicle GAZ_TIGR_v2_Unarmed_White_UN1 : "{07FF48D1AB57E2FC}Prefabs/Vehicles/Wheeled/TIGR/Unarmed/GAZ_TIGR_v2_Unarmed_White_UN.et" {
- coords 5960.782 109.313 11653.305
- angles 0 47.13 0
+$grp SCR_DestructibleBuildingEntity : "{03FEF9721F5292CC}PrefabLibrary/CainLibrary/Structures/Military/ShelterMilitary_E_01.et" {
+ {
+  coords 5958.957 0 11645.549
+  angles 0 -135.4 0
+ }
+ {
+  coords 5975.824 0 11628.27
+  angles 0 -136.223 0
+ }
 }
 $grp StaticModelEntity : "{0D1AC78089C2F1E3}Prefabs/Props/Military/Sandbags/Sandbag_01_bunker_burlap_foundation_camonet_FIA.et" {
  {
@@ -12,32 +18,34 @@ $grp StaticModelEntity : "{0D1AC78089C2F1E3}Prefabs/Props/Military/Sandbags/Sand
   angles 0 -46.155 0
  }
  {
-  coords 5940.325 109.313 11656.267
-  angles 0 42.152 0
+  coords 5997.045 109.313 11624.303
+  angles 0 136.05 0
+ }
+ {
+  coords 6012.744 109.313 11648.036
+  angles 0 92.507 0
+ }
+ {
+  coords 5976.27 109.312 11692.277
+  angles 0 14.211 0
  }
 }
-$grp GenericEntity : "{2ED35833269EE139}Prefabs/Compositions/Misc/SubCompositions/Fortifications/SandBag_Tower_S_USSR_01.et" {
- {
-  coords 5957.292 109.313 11634.862
-  angles 0 44.61 0
- }
- {
-  coords 5974.198 109.313 11609.896
-  angles 0 135.486 0
- }
- {
-  coords 5940.924 109.312 11595.052
-  angles 0 -135.461 0
- }
+SCR_DestructibleBuildingEntity : "{4B59AC03277A4A15}PrefabLibrary/DefaultLibrary/Structures/Services/Office_E_01.et" {
+ coords 5985.833 0 11642.92
+ angles 0 -135.251 0
 }
-$grp Vehicle : "{68C4033881CDFCFA}Prefabs/Vehicles/Wheeled/Ural4320/dim_Ural4320_transport_covered_closed_UN_White.et" {
- dim_Ural4320_transport_covered_closed_UN_White1 {
-  coords 5965.509 109.313 11647.954
-  angles 0 46.488 0
+$grp SCR_DestructibleBuildingEntity : "{77E9FFB538C9665B}PrefabLibrary/CainLibrary/Structures/Military/GuardTower_USSR_01_green.et" {
+ {
+  coords 5944.963 0 11678.749
+  angles 0 139.434 0
  }
- dim_Ural4320_transport_covered_closed_UN_White2 {
-  coords 5969.97 109.313 11643.517
-  angles 0 46.95 0
+ {
+  coords 5985.432 0 11616.71
+  angles 0 -42.243 0
+ }
+ {
+  coords 5929.124 -0 11663.261
+  angles 0 135.324 0
  }
 }
 $grp GenericEntity : "{9C9C4BED9E19C374}Prefabs/Props/Military/Sandbags/Sandbag_01_wall_solid_burlap.et" {
@@ -170,10 +178,6 @@ $grp GenericEntity : "{9C9C4BED9E19C374}Prefabs/Props/Military/Sandbags/Sandbag_
   angles 0 179.57 0
  }
  {
-  coords 5942.978 109.313 11589.633
-  angles 0 0.113 0
- }
- {
   coords 5945.482 109.312 11589.647
   angles 0 -0.574 0
  }
@@ -282,112 +286,8 @@ $grp GenericEntity : "{9C9C4BED9E19C374}Prefabs/Props/Military/Sandbags/Sandbag_
   angles 0 -45.058 0
  }
  {
-  coords 5930.217 109.313 11666.489
-  angles 0 43.369 0
- }
- {
-  coords 5932.131 109.313 11664.66
-  angles 0 -136.394 0
- }
- {
-  coords 5934.084 109.312 11662.831
-  angles 0 -136.31 0
- }
- {
   coords 5984.241 109.312 11614.309
   angles 0 -132.915 0
- }
- {
-  coords 5982.49 109.312 11616.212
-  angles 0 -132.11 0
- }
- {
-  coords 5980.803 109.312 11618.143
-  angles 0 -130.347 0
- }
- {
-  coords 5935.937 109.312 11660.998
-  angles 0 -136.227 0
- }
- {
-  coords 5937.209 109.312 11659.741
-  angles 0 -136.633 0
- }
- {
-  coords 5943.561 109.313 11654.06
-  angles 0 -137.325 0
- }
- {
-  coords 5945.439 109.313 11652.413
-  angles 0 -138.776 0
- }
- {
-  coords 5947.329 109.313 11650.711
-  angles 0 -137.325 0
- }
- {
-  coords 5949.207 109.313 11649.064
-  angles 0 -138.776 0
- }
- {
-  coords 5954.64 109.313 11644.17
-  angles 0 -137.325 0
- }
- {
-  coords 5956.518 109.313 11642.523
-  angles 0 -138.776 0
- }
- {
-  coords 5958.408 109.313 11640.802
-  angles 0 -137.325 0
- }
- {
-  coords 5960.286 109.313 11639.155
-  angles 0 -138.776 0
- }
- {
-  coords 5962.143 109.312 11637.431
-  angles 0 -134.633 0
- }
- {
-  coords 5963.941 109.312 11635.698
-  angles 0 -136.084 0
- }
- {
-  coords 5967.534 109.313 11632.233
-  angles 0 -136.684 0
- }
- {
-  coords 5969.362 109.313 11630.408
-  angles 0 -133.294 0
- }
- {
-  coords 5974.407 109.313 11625.138
-  angles 0 -132.413 0
- }
- {
-  coords 5975.856 109.313 11623.611
-  angles 0 -131.096 0
- }
- {
-  coords 5977.544 109.313 11621.771
-  angles 0 -132.547 0
- }
- {
-  coords 5948.548 109.313 11647.231
-  angles 0 -48.879 0
- }
- {
-  coords 5952.833 109.312 11643.377
-  angles 0 -49.123 0
- }
- {
-  coords 5968.749 109.313 11628.709
-  angles 0 -44.705 0
- }
- {
-  coords 5972.851 109.313 11624.938
-  angles 0 139.869 0
  }
  {
   coords 5948.229 109.313 11639.179
@@ -406,16 +306,8 @@ $grp GenericEntity : "{9C9C4BED9E19C374}Prefabs/Props/Military/Sandbags/Sandbag_
   angles 0 -48.338 0
  }
  {
-  coords 5938.046 109.313 11658.987
-  angles 0 -136.633 0
- }
- {
-  coords 5943.229 109.283 11654.565
-  angles 0 -136.633 0
- }
- {
   coords 5943.433 109.313 11642.032
-  angles 0 36.414 0
+  angles 0 40.939 0
  }
  {
   coords 5950.709 109.313 11637.217
@@ -427,10 +319,6 @@ $grp GenericEntity : "{9C9C4BED9E19C374}Prefabs/Props/Military/Sandbags/Sandbag_
  }
  {
   coords 5952.06 109.313 11633.578
-  angles 0 41.955 0
- }
- {
-  coords 5954.072 109.312 11631.771
   angles 0 41.955 0
  }
  {
@@ -474,10 +362,6 @@ $grp GenericEntity : "{9C9C4BED9E19C374}Prefabs/Props/Military/Sandbags/Sandbag_
   angles 0 -45.076 0
  }
  {
-  coords 5966.341 109.313 11609.773
-  angles 0 134.368 0
- }
- {
   coords 5964.501 109.313 11607.879
   angles 0 134.368 0
  }
@@ -519,14 +403,6 @@ $grp GenericEntity : "{9C9C4BED9E19C374}Prefabs/Props/Military/Sandbags/Sandbag_
  }
  {
   coords 5943.275 109.312 11599.56
-  angles 0 -136.726 0
- }
- {
-  coords 5941.462 109.313 11601.366
-  angles 0 -133.587 0
- }
- {
-  coords 5939.694 109.312 11603.095
   angles 0 -136.726 0
  }
  {
@@ -582,10 +458,6 @@ $grp GenericEntity : "{9C9C4BED9E19C374}Prefabs/Props/Military/Sandbags/Sandbag_
   angles 0 -85.956 0
  }
  {
-  coords 5914.566 109.313 11633.81
-  angles 0 -91.507 0
- }
- {
   coords 5914.665 109.313 11631.544
   angles 0 -92.675 0
  }
@@ -618,12 +490,8 @@ $grp GenericEntity : "{9C9C4BED9E19C374}Prefabs/Props/Military/Sandbags/Sandbag_
   angles 0 -44.536 0
  }
  {
-  coords 5941.472 109.312 11643.46
-  angles 0 -144.284 0
- }
- {
-  coords 5939.509 109.312 11644.999
-  angles 0 -142.103 0
+  coords 5941.858 109.312 11643.434
+  angles 0 -139.024 0
  }
  {
   coords 5937.69 109.312 11646.553
@@ -686,10 +554,6 @@ $grp GenericEntity : "{9C9C4BED9E19C374}Prefabs/Props/Military/Sandbags/Sandbag_
   angles 0 179.62 0
  }
  {
-  coords 5928.351 109.313 11655.758
-  angles 0 -136.837 0
- }
- {
   coords 5921.588 109.313 11649.066
   angles 0 -133.587 0
  }
@@ -698,12 +562,8 @@ $grp GenericEntity : "{9C9C4BED9E19C374}Prefabs/Props/Military/Sandbags/Sandbag_
   angles 0 -45.448 0
  }
  {
-  coords 5943.914 109.313 11651.428
-  angles 0 136.1 0
- }
- {
-  coords 5941.515 109.312 11645.263
-  angles 0 -53.499 0
+  coords 5941.75 109.31 11645.538
+  angles -0.019 -49.459 0.268
  }
  {
   coords 5927.319 109.312 11662.397
@@ -728,10 +588,6 @@ $grp GenericEntity : "{9C9C4BED9E19C374}Prefabs/Props/Military/Sandbags/Sandbag_
  {
   coords 5970.116 109.313 11603.505
   angles 0 -133.587 0
- }
- {
-  coords 5979.604 109.312 11617.056
-  angles 0 -46.464 0
  }
  {
   coords 5935.773 109.313 11622.011
@@ -833,9 +689,666 @@ $grp GenericEntity : "{9C9C4BED9E19C374}Prefabs/Props/Military/Sandbags/Sandbag_
   coords 5959.978 109.312 11621.772
   angles 0 -136.939 0
  }
-}
-GenericEntity : "{C7DA8607C3B3057E}Prefabs/Compositions/Misc/FreeRoamBuilding/SandbagWallBurlap_S_USSR_01.et" {
- coords 5911.239 109.312 11645.487
+ {
+  coords 5981.538 109.313 11630.742
+  angles 0 45.853 0
+ }
+ {
+  coords 5945.427 109.313 11681.423
+  angles 0 139.399 0
+ }
+ {
+  coords 5991.575 109.313 11630.911
+  angles 0 136.283 0
+ }
+ {
+  coords 5969.045 109.313 11648.733
+  angles 0 46.01 0
+ }
+ {
+  coords 5959.867 109.313 11691.53
+  angles 0 -179.614 0
+ }
+ {
+  coords 6001.303 109.313 11628.586
+  angles 0 139.06 0
+ }
+ {
+  coords 5979.332 109.313 11660.568
+  angles 0 47.575 0
+ }
+ {
+  coords 6007.109 109.313 11636.435
+  angles 0 -131.204 0
+ }
+ {
+  coords 5960.222 109.313 11683.929
+  angles 0 40.684 0
+ }
+ {
+  coords 5970.085 109.313 11687.121
+  angles 0 95.215 0
+ }
+ {
+  coords 5973.885 109.313 11666.214
+  angles 0 44.85 0
+ }
+ {
+  coords 6002.876 109.313 11641.964
+  angles 0 1.825 0
+ }
+ {
+  coords 5972.721 109.313 11683.143
+  angles 0 45.589 0
+ }
+ {
+  coords 5954.005 109.313 11657.799
+  angles 0 -135.84 0
+ }
+ {
+  coords 5982.612 109.313 11687.26
+  angles 0 44.568 0
+ }
+ {
+  coords 5989.62 109.313 11677.56
+  angles 0 135.387 0
+ }
+ {
+  coords 5964.341 109.313 11647.741
+  angles 0 -135.84 0
+ }
+ {
+  coords 5968.934 109.313 11685.794
+  angles 0 -0.817 0
+ }
+ {
+  coords 5955.906 109.313 11655.966
+  angles 0 -135.84 0
+ }
+ {
+  coords 5986.208 109.313 11683.638
+  angles 0 45.571 0
+ }
+ {
+  coords 5976.17 109.313 11679.521
+  angles 0 48.618 0
+ }
+ {
+  coords 5994.655 109.313 11660.67
+  angles 0 -132.846 0
+ }
+ {
+  coords 5970.951 109.313 11684.989
+  angles 0 46.093 0
+ }
+ {
+  coords 5956.616 109.313 11677.533
+  angles 0 -45.004 0
+ }
+ {
+  coords 5962.047 109.313 11686.456
+  angles 0 41.604 0
+ }
+ {
+  coords 5948.239 109.313 11664.962
+  angles 0 -129.337 0
+ }
+ {
+  coords 5939.607 109.313 11676.369
+  angles 0 139.978 0
+ }
+ {
+  coords 5953.444 109.313 11676.354
+  angles 0 45.645 0
+ }
+ {
+  coords 5984.809 109.313 11670.251
+  angles 0 45.479 0
+ }
+ {
+  coords 5972.604 109.313 11691.386
+  angles 0 -178.369 0
+ }
+ {
+  coords 5984.902 109.313 11614.014
+  angles 0 -134.426 0
+ }
+ {
+  coords 5987.179 109.313 11624.665
+  angles 0 45.368 0
+ }
+ {
+  coords 6008.593 109.313 11660.209
+  angles 0 48.197 0
+ }
+ {
+  coords 5974.429 109.313 11635.659
+  angles 0 128.706 0
+ }
+ {
+  coords 5990.604 109.313 11618.458
+  angles 0 138.325 0
+ }
+ {
+  coords 5947.455 109.313 11678.486
+  angles 0 48.618 0
+ }
+ {
+  coords 5993.444 109.313 11632.71
+  angles 0 134.792 0
+ }
+ {
+  coords 5972.167 109.313 11668.058
+  angles 0 46.267 0
+ }
+ {
+  coords 5994.194 109.313 11662.409
+  angles 0 134.73 0
+ }
+ {
+  coords 5977.871 109.313 11677.726
+  angles 0 45.479 0
+ }
+ {
+  coords 6001.554 109.313 11641.104
+  angles 0 96.249 0
+ }
+ {
+  coords 5995.204 109.313 11634.322
+  angles 0 139.939 0
+ }
+ {
+  coords 5955.854 109.313 11660.982
+  angles 0 45.902 0
+ }
+ {
+  coords 5994.145 109.313 11672.561
+  angles 0 136.332 0
+ }
+ {
+  coords 5955.769 109.313 11690.74
+  angles 0 134.631 0
+ }
+ {
+  coords 5987.98 109.313 11627.508
+  angles 0 134.563 0
+ }
+ {
+  coords 5974.541 109.313 11637.459
+  angles 0 37.921 0
+ }
+ {
+  coords 5955.788 109.313 11669.512
+  angles 0 136.709 0
+ }
+ {
+  coords 5984.398 109.313 11685.457
+  angles 0 44.581 0
+ }
+ {
+  coords 5982.677 109.313 11627.14
+  angles 0 136.757 0
+ }
+ {
+  coords 5949.154 109.313 11684.758
+  angles 0 135.716 0
+ }
+ {
+  coords 5994.195 109.313 11631.092
+  angles 0 48.618 0
+ }
+ {
+  coords 5941.555 109.313 11678.045
+  angles 0 138.589 0
+ }
+ {
+  coords 5992.577 109.313 11620.246
+  angles 0 137.75 0
+ }
+ {
+  coords 5934.258 109.313 11671.453
+  angles 0 140.392 0
+ }
+ {
+  coords 5981.33 109.313 11673.956
+  angles 0 45.479 0
+ }
+ {
+  coords 5994.517 109.313 11622.021
+  angles 0 138.136 0
+ }
+ {
+  coords 5986.748 109.313 11626.316
+  angles 0 136.656 0
+ }
+ {
+  coords 5999.743 109.313 11669.354
+  angles 0 44.296 0
+ }
+ {
+  coords 6012.756 109.313 11651.527
+  angles 0 94.072 0
+ }
+ {
+  coords 5984.872 109.313 11627.194
+  angles 0 48.618 0
+ }
+ {
+  coords 6010.834 109.313 11637.429
+  angles 0 141.253 0
+ }
+ {
+  coords 5969.114 109.313 11671.196
+  angles 0 46.387 0
+ }
+ {
+  coords 5954.046 109.313 11667.848
+  angles 0 134.554 0
+ }
+ {
+  coords 5983.642 109.313 11683.954
+  angles 0 -46.947 0
+ }
+ {
+  coords 6005.072 109.313 11663.877
+  angles 0 47.336 0
+ }
+ {
+  coords 5966.242 109.313 11645.908
+  angles 0 -135.84 0
+ }
+ {
+  coords 5954.756 109.313 11675.659
+  angles 0 -45.004 0
+ }
+ {
+  coords 5999.953 109.313 11657.429
+  angles 0 133.613 0
+ }
+ {
+  coords 5987.955 109.313 11617.991
+  angles 0 48.618 0
+ }
+ {
+  coords 5956.282 109.313 11653.396
+  angles 0 -48.62 0
+ }
+ {
+  coords 5950.987 109.313 11672.077
+  angles 0 -43.427 0
+ }
+ {
+  coords 5946.559 109.313 11666.998
+  angles 0 -129.337 0
+ }
+ {
+  coords 5989.763 109.313 11629.202
+  angles 0 137.669 0
+ }
+ {
+  coords 5947.424 109.313 11663.106
+  angles 0 133.867 0
+ }
+ {
+  coords 5956.775 109.313 11655.101
+  angles 0 -135.84 0
+ }
+ {
+  coords 5994.89 109.313 11674.334
+  angles 0 48.695 0
+ }
+ {
+  coords 5983.072 109.313 11672.081
+  angles 0 48.618 0
+ }
+ {
+  coords 5991.5 109.313 11678.052
+  angles 0 46.87 0
+ }
+ {
+  coords 5999.434 109.313 11626.889
+  angles 0 138.228 0
+ }
+ {
+  coords 6007.914 109.313 11658.721
+  angles 0 133.433 0
+ }
+ {
+  coords 5979.613 109.313 11675.851
+  angles 0 48.618 0
+ }
+ {
+  coords 5935.938 109.313 11672.926
+  angles 0 133.323 0
+ }
+ {
+  coords 5957.724 109.313 11681.056
+  angles 0 44.628 0
+ }
+ {
+  coords 5949.793 109.313 11660.863
+  angles 0 133.867 0
+ }
+ {
+  coords 5979.444 109.313 11690.434
+  angles 0 44.141 0
+ }
+ {
+  coords 5956.245 109.313 11689.114
+  angles 0 41.389 0
+ }
+ {
+  coords 5976.443 109.313 11635.846
+  angles 0 40.102 0
+ }
+ {
+  coords 5952.82 109.313 11685.797
+  angles 0 44.44 0
+ }
+ {
+  coords 5965.866 109.313 11674.777
+  angles 0 46.05 0
+ }
+ {
+  coords 6001.544 109.313 11667.578
+  angles 0 45.527 0
+ }
+ {
+  coords 6010.352 109.313 11658.219
+  angles 0 49.174 0
+ }
+ {
+  coords 5977.551 109.313 11662.42
+  angles 0 45.287 0
+ }
+ {
+  coords 5993.226 109.313 11676.198
+  angles 0 48.838 0
+ }
+ {
+  coords 5991.893 109.313 11664.543
+  angles 0 134.73 0
+ }
+ {
+  coords 5952.898 109.313 11673.899
+  angles 0 -43.427 0
+ }
+ {
+  coords 5961.912 109.313 11655.07
+  angles 0 45.283 0
+ }
+ {
+  coords 5962.522 109.313 11691.591
+  angles 0 179.142 0
+ }
+ {
+  coords 5986.756 109.313 11614.846
+  angles 0 137.147 0
+ }
+ {
+  coords 6001.771 109.313 11650.68
+  angles 0 90.692 0
+ }
+ {
+  coords 5951 109.313 11686.556
+  angles 0 136.662 0
+ }
+ {
+  coords 5966.482 109.313 11685.805
+  angles 0 -0.817 0
+ }
+ {
+  coords 6003.323 109.313 11665.771
+  angles 0 48.059 0
+ }
+ {
+  coords 6011.863 109.313 11639.463
+  angles 0 94.766 0
+ }
+ {
+  coords 5989.756 109.313 11679.924
+  angles 0 47.967 0
+ }
+ {
+  coords 5963.996 109.313 11685.775
+  angles 0 -1.091 0
+ }
+ {
+  coords 5998.06 109.313 11668.651
+  angles 0 134.825 0
+ }
+ {
+  coords 6002.684 109.313 11632.144
+  angles 0 -132.12 0
+ }
+ {
+  coords 5967.191 109.313 11650.57
+  angles 0 44.665 0
+ }
+ {
+  coords 5956.883 109.313 11659.843
+  angles 0 45.266 0
+ }
+ {
+  coords 5967.954 109.313 11641.997
+  angles 0 133.082 0
+ }
+ {
+  coords 5987.561 109.313 11667.212
+  angles 0 48.618 0
+ }
+ {
+  coords 6012.001 109.313 11642.14
+  angles 0 92.133 0
+ }
+ {
+  coords 6012.861 109.313 11654.178
+  angles 0 92.288 0
+ }
+ {
+  coords 5959.458 109.313 11672.911
+  angles 0 136.45 0
+ }
+ {
+  coords 5996.922 109.313 11634.762
+  angles 0 48.618 0
+ }
+ {
+  coords 5932.491 109.313 11670.012
+  angles 0 141.846 0
+ }
+ {
+  coords 5967.521 109.313 11672.958
+  angles 0 47.317 0
+ }
+ {
+  coords 5953.966 109.313 11662.86
+  angles 0 44.811 0
+ }
+ {
+  coords 5999.462 109.313 11655.237
+  angles 0 48.618 0
+ }
+ {
+  coords 5946.115 109.313 11680.026
+  angles 0 48.618 0
+ }
+ {
+  coords 5965.551 109.313 11644.053
+  angles 0 133.082 0
+ }
+ {
+  coords 5947.153 109.313 11668.614
+  angles 0 137.129 0
+ }
+ {
+  coords 5997.862 109.313 11657.104
+  angles 0 48.618 0
+ }
+ {
+  coords 6008.806 109.313 11635.688
+  angles 0 139.276 0
+ }
+ {
+  coords 5957.769 109.313 11691.523
+  angles 0 177.634 0
+ }
+ {
+  coords 5974.1 109.313 11647.836
+  angles 0 134.904 0
+ }
+ {
+  coords 6001.183 109.313 11652.937
+  angles 0 59.84 0
+ }
+ {
+  coords 5972.636 109.313 11638.961
+  angles 0 -141.381 0
+ }
+ {
+  coords 6003.248 109.313 11651.994
+  angles 0 -9.246 0
+ }
+ {
+  coords 5943.518 109.313 11679.79
+  angles 0 139.187 0
+ }
+ {
+  coords 5989.471 109.313 11666.901
+  angles 0 136.891 0
+ }
+ {
+  coords 6001.787 109.313 11648.335
+  angles 0 89.53 0
+ }
+ {
+  coords 5979.583 109.313 11653.155
+  angles 0 135.23 0
+ }
+ {
+  coords 5952.157 109.313 11658.479
+  angles 0 137.691 0
+ }
+ {
+  coords 5980.944 109.313 11688.971
+  angles 0 45.883 0
+ }
+ {
+  coords 5963.4 109.313 11653.691
+  angles 0 45.432 0
+ }
+ {
+  coords 6003.248 109.313 11630.37
+  angles 0 135.931 0
+ }
+ {
+  coords 5999.195 109.313 11636.981
+  angles 0 48.885 0
+ }
+ {
+  coords 5979.833 109.313 11632.593
+  angles 0 46.165 0
+ }
+ {
+  coords 5981.061 109.313 11658.673
+  angles 0 48.618 0
+ }
+ {
+  coords 5958.303 109.313 11679.295
+  angles 0 136.457 0
+ }
+ {
+  coords 5958.675 109.313 11653.269
+  angles 0 -135.84 0
+ }
+ {
+  coords 5960.499 109.313 11651.456
+  angles 0 -135.84 0
+ }
+ {
+  coords 6001.759 109.313 11643.717
+  angles 0 90.798 0
+ }
+ {
+  coords 5962.4 109.313 11649.624
+  angles 0 -135.84 0
+ }
+ {
+  coords 5974.429 109.313 11681.396
+  angles 0 45.479 0
+ }
+ {
+  coords 5967.652 109.313 11691.517
+  angles 0 -177.875 0
+ }
+ {
+  coords 6002.014 109.313 11639.203
+  angles 0 51.156 0
+ }
+ {
+  coords 6010.624 109.313 11644.218
+  angles 0 -4.009 0
+ }
+ {
+  coords 5978.201 109.313 11634.223
+  angles 0 43.001 0
+ }
+ {
+  coords 5970.409 109.313 11647.353
+  angles 0 45.988 0
+ }
+ {
+  coords 5986.551 109.313 11668.376
+  angles 0 48.618 0
+ }
+ {
+  coords 5983.287 109.313 11628.938
+  angles 0 45.766 0
+ }
+ {
+  coords 6001.798 109.313 11646.067
+  angles 0 90.698 0
+ }
+ {
+  coords 6012.018 109.313 11644.671
+  angles 0 90.721 0
+ }
+ {
+  coords 5975.896 109.313 11649.561
+  angles 0 135.434 0
+ }
+ {
+  coords 5977.759 109.313 11651.361
+  angles 0 133.929 0
+ }
+ {
+  coords 5957.617 109.313 11671.125
+  angles 0 -43.451 0
+ }
+ {
+  coords 5960.029 109.313 11656.92
+  angles 0 44.725 0
+ }
+ {
+  coords 6012.044 109.313 11656.292
+  angles 0 49.305 0
+ }
+ {
+  coords 5996.36 109.313 11658.832
+  angles 0 48.618 0
+ }
+ {
+  coords 5970.612 109.313 11639.479
+  angles 0 133.082 0
+ }
+ {
+  coords 5930.206 109.313 11664.996
+  angles 0 -137 0
+ }
+ {
+  coords 5933.01 109.312 11668.241
+  angles 0 44.098 0
+ }
 }
 $grp GenericEntity : "{CD67070EFAFC28C7}Prefabs/Props/Military/Sandbags/Sandbag_01_wall_burlap.et" {
  {
@@ -925,26 +1438,8 @@ $grp GenericEntity : "{CD67070EFAFC28C7}Prefabs/Props/Military/Sandbags/Sandbag_
     Enabled 1
    }
   }
-  coords 5979.09 109.312 11619.986
-  angles 0 48.904 0
- }
- {
-  components {
-   Hierarchy "{5D70E0D1B148AC0F}" {
-    Enabled 1
-   }
-  }
   coords 5947.811 109.313 11589.721
   angles 0 -2.121 0
- }
- {
-  components {
-   Hierarchy "{5D70E0D1B148AC0F}" {
-    Enabled 1
-   }
-  }
-  coords 5965.76 109.312 11633.901
-  angles 0 42.524 0
  }
  {
   components {
@@ -955,6 +1450,195 @@ $grp GenericEntity : "{CD67070EFAFC28C7}Prefabs/Props/Military/Sandbags/Sandbag_
   coords 5926.492 109.313 11663.864
   angles 0 133.155 0
  }
+ {
+  components {
+   Hierarchy "{5D70E0D1B148AC0F}" {
+    Enabled 1
+   }
+  }
+  coords 6001.099 109.313 11637.528
+  angles 0 140.845 0
+ }
+ {
+  components {
+   Hierarchy "{5D70E0D1B148AC0F}" {
+    Enabled 1
+   }
+  }
+  coords 5950.404 109.313 11659.024
+  angles 0 46.445 0
+ }
+ {
+  components {
+   Hierarchy "{5D70E0D1B148AC0F}" {
+    Enabled 1
+   }
+  }
+  coords 5965.17 109.313 11691.574
+  angles 0 -178.376 0
+ }
+ {
+  components {
+   Hierarchy "{5D70E0D1B148AC0F}" {
+    Enabled 1
+   }
+  }
+  coords 5958.389 109.313 11683.033
+  angles 0 129.59 0
+ }
+ {
+  components {
+   Hierarchy "{5D70E0D1B148AC0F}" {
+    Enabled 1
+   }
+  }
+  coords 5970.274 109.313 11691.402
+  angles 0 -179.916 0
+ }
+ {
+  components {
+   Hierarchy "{5D70E0D1B148AC0F}" {
+    Enabled 1
+   }
+  }
+  coords 5988.725 109.313 11616.493
+  angles 0 -44.64 0
+ }
+ {
+  components {
+   Hierarchy "{5D70E0D1B148AC0F}" {
+    Enabled 1
+   }
+  }
+  coords 6006.921 109.313 11662.023
+  angles 0 -135.271 0
+ }
+ {
+  components {
+   Hierarchy "{5D70E0D1B148AC0F}" {
+    Enabled 1
+   }
+  }
+  coords 5988.046 109.313 11681.841
+  angles 0 -135.271 0
+ }
+ {
+  components {
+   Hierarchy "{5D70E0D1B148AC0F}" {
+    Enabled 1
+   }
+  }
+  coords 5968.774 109.313 11640.119
+  angles 0 -137.632 0
+ }
+ {
+  components {
+   Hierarchy "{5D70E0D1B148AC0F}" {
+    Enabled 1
+   }
+  }
+  coords 5991.327 109.313 11666.244
+  angles 0 -135.271 0
+ }
+ {
+  components {
+   Hierarchy "{5D70E0D1B148AC0F}" {
+    Enabled 1
+   }
+  }
+  coords 5947.37 109.313 11682.967
+  angles 0 -41.395 0
+ }
+ {
+  components {
+   Hierarchy "{5D70E0D1B148AC0F}" {
+    Enabled 1
+   }
+  }
+  coords 5943.091 109.313 11589.599
+  angles 0 -0.259 0
+ }
+ {
+  components {
+   Hierarchy "{5D70E0D1B148AC0F}" {
+    Enabled 1
+   }
+  }
+  coords 5941.469 109.313 11601.276
+  angles 0 42.44 0
+ }
+ {
+  components {
+   Hierarchy "{5D70E0D1B148AC0F}" {
+    Enabled 1
+   }
+  }
+  coords 5954.093 109.313 11631.787
+  angles 0 -139.21 0
+ }
+ {
+  components {
+   Hierarchy "{5D70E0D1B148AC0F}" {
+    Enabled 1
+   }
+  }
+  coords 5949.058 109.313 11670.268
+  angles 0 -43.056 0
+ }
+ {
+  components {
+   Hierarchy "{5D70E0D1B148AC0F}" {
+    Enabled 1
+   }
+  }
+  coords 5937.747 109.312 11674.597
+  angles 0 -42.645 0
+ }
+ {
+  components {
+   Hierarchy "{5D70E0D1B148AC0F}" {
+    Enabled 1
+   }
+  }
+  coords 5933.365 109.313 11664.678
+  angles 0 -46.65 0
+ }
+ {
+  components {
+   Hierarchy "{5D70E0D1B148AC0F}" {
+    Enabled 1
+   }
+  }
+  coords 5981.969 109.312 11675.787
+  angles 0 -46.65 0
+ }
+ {
+  components {
+   Hierarchy "{5D70E0D1B148AC0F}" {
+    Enabled 1
+   }
+  }
+  coords 5966.308 109.313 11609.636
+  angles 0 -46.65 0
+ }
+ {
+  components {
+   Hierarchy "{5D70E0D1B148AC0F}" {
+    Enabled 1
+   }
+  }
+  coords 5939.572 109.312 11603.143
+  angles 0 -137.732 0
+ }
+ {
+  components {
+   Hierarchy "{5D70E0D1B148AC0F}" {
+    Enabled 1
+   }
+  }
+  coords 5914.557 109.313 11633.873
+  angles 0 -93.055 0
+ }
 }
 $grp SCR_DestructibleBuildingEntity : "{D66244C6A54C3135}PrefabLibrary/CainLibrary/Structures/Military/Bunker_SPS.et" {
  {
@@ -964,6 +1648,14 @@ $grp SCR_DestructibleBuildingEntity : "{D66244C6A54C3135}PrefabLibrary/CainLibra
  {
   coords 5949.247 109.312 11598.175
   angles 0 41.326 0
+ }
+ {
+  coords 5968.514 109.313 11683.01
+  angles 0 -136.469 0
+ }
+ {
+  coords 5994.149 109.313 11656.607
+  angles 0 -136.469 0
  }
 }
 $grp SCR_DestructibleBuildingEntity : "{EF2DC142E0F44435}Prefabs/Structures/Bulding/Military/Barrack_1.et" {
@@ -978,6 +1670,18 @@ $grp SCR_DestructibleBuildingEntity : "{EF2DC142E0F44435}Prefabs/Structures/Buld
  {
   coords 5956.521 109.313 11614.787
   angles 0 43.303 0
+ }
+ {
+  coords 5973.923 109.313 11654.082
+  angles 0 -136.062 0
+ }
+ {
+  coords 5960.606 109.313 11666.689
+  angles 0 -134.492 0
+ }
+ {
+  coords 5967.054 109.313 11660.713
+  angles 0 -135.432 0
  }
 }
 SCR_DestructibleBuildingEntity : "{F2BFC2A25264EC0C}Prefabs/Structures/Bulding/HouseC/House_C_4_Police.et" {
