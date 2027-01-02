@@ -1,0 +1,30 @@
+GenericEntity : "{7A333AFB11EA847A}Prefabs/System/DRG_VehicleDestroyPrefab.et" {
+ components {
+  DRG_VehicleDestroyComponent "{65733BD6110AE8FC}" {
+   m_aVehicleLossLogics {
+    VehicleLossLogic "{6B3AAEDB6EFA38DE}" {
+     m_bAdvanceGameStage 1
+     m_sSuccessObjectiveNames {
+      ""
+     }
+     m_sFailedObjectiveNames {
+      ""
+     }
+     m_sVehicleEntityNames {
+      "BOX1"
+      "BOX2"
+     }
+     m_sMessage "Склад уничтожен."
+    }
+   }
+  }
+ }
+ coords 2941.731 233.604 4782.059
+}
+GenericEntity : "{E6FC6DD69FA3479F}Prefabs/System/DRG_MissionEndTimerPrefab.et" {
+ components {
+  DRG_MissionEndTimerComponent "{651B0839B21B3BBF}" {
+   m_iMissionTime 2700
+  }
+ }
+}

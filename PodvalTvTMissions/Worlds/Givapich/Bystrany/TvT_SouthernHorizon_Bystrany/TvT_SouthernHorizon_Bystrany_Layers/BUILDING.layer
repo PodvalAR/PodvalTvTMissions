@@ -1,0 +1,203 @@
+GenericEntity : "{39C308BBB5945B85}Prefabs/Props/Military/Furniture/ChairMilitary_US_02.et" {
+ coords 4060.628 346.04 5376.934
+ angles 3.036 -69.224 1.754
+}
+GenericEntity : "{5019513019F0885A}Prefabs/Props/Military/Furniture/TableMilitary_US_02.et" {
+ coords 4059.887 346.086 5376.989
+ angles -5.314 111.517 1.446
+}
+SCR_DestructibleEntity : "{56CF791F12BB17B0}Prefabs/Structures/Infrastructure/Piping/DieselPipe_01_terminator_low.et" {
+ coords 4069.689 348.328 5376.932
+ angles 87.551 103.935 83.702
+}
+$grp GenericEntity : "{598B1859AF3422F4}PrefabsEditable/Auto/Compositions/Misc/SubCompositions/E_Sandbag_round_Cluttered_USSR_02.et" {
+ {
+  coords 4074.802 346.047 5380.174
+  angles 0 51.889 0
+ }
+ {
+  coords 4085.005 346.038 5407.722
+  angles 0 -16.881 0
+ }
+ {
+  coords 4084.991 346.57 5407.574
+  angles 0 -13.71 0
+ }
+}
+GameEntity : "{5E18F5832C69F8A9}Prefabs/Props/Military/Camps/Lamp_Interactive.et" {
+ coords 4059.789 347.012 5377.128
+ angles 0 151.112 0
+}
+GenericEntity : "{666B84A9BA57C7C7}Prefabs/Structures/BuildingParts/Doors/Door_Bunker_E_03/DoorSet_Bunker_E_03_A_R_INT_COV_B.et" {
+ coords 4069.807 346.116 5377.273
+ angles 0 -68.012 0
+}
+GenericEntity : "{6B8645CB96D29795}Prefabs/Props/Military/DeskFlags_01/DeskFlags_01_base.et" {
+ coords 4059.63 347.015 5376.928
+ angles 0 -56.574 0
+}
+$grp GenericEntity : "{78CCABFAE4DC21EF}Prefabs/Props/Military/MilitaryCrates/CrateStack_01/Dst/CrateStack_01_Dst_2_dark.et" {
+ BOX1 {
+  components {
+   DRG_VehicleDestroyComponent "{6B3AAEDA8F3DC638}" {
+    m_aVehicleLossLogics {
+     VehicleLossLogic "{6B3AAEDAF63F44A1}" {
+      m_sVehicleEntityNames {
+       ""
+      }
+      m_sMessage "Склад c оружием уничтожен."
+     }
+    }
+   }
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 800
+   }
+  }
+  coords 4064.217 346.038 5383.742
+  angles 0 -158.817 0
+ }
+ BOX2 {
+  components {
+   DRG_VehicleDestroyComponent "{6B3AAEDA8F3DC638}" {
+    m_aVehicleLossLogics {
+     VehicleLossLogic "{6B3AAEDAF63F44A1}" {
+      m_sVehicleEntityNames {
+       "BOX2"
+      }
+      m_sMessage "Склад с оружием уничтожен."
+     }
+    }
+   }
+   SCR_DestructionMultiPhaseComponent "{5624A88D86EFE8BA}" {
+    m_fBaseHealth 800
+   }
+  }
+  coords 4062.66 346.003 5374.708
+  angles 0 -69.854 0
+ }
+}
+GenericEntity : "{8871B00C873DA8B7}Prefabs/Props/Civilian/Shelves/Shelf_Metal.et" {
+ coords 4063.808 0.138 5377.141
+ angles 0 -73.084 0
+}
+GenericEntity : "{ABA12EC2F6D0F778}Prefabs/Props/Military/Compositions/USSR/RadioStation_USSR.et" {
+ coords 4059.932 347.022 5377.492
+ angles -5.235 108.645 1.71
+}
+GenericEntity : "{BE7B5BAFE1A16A50}Prefabs/Props/Military/Fortification/BarbedTape_Coil.et" {
+ coords 4058.768 0.145 5373.924
+ angles 0 16.104 0
+}
+$grp SCR_DestructibleBuildingEntity : "{C9907482EB9D5076}Prefabs/Structures/Industrial/CoalMineShaft_01/CoalMineShaft_USSR_01_end.et" {
+ {
+  coords 4078.33 346.075 5384.957
+  angles 0 -72.496 0
+  scale 0.722
+  placement none
+ }
+ {
+  coords 4078.33 346.075 5384.957
+  angles 0 -72.496 0
+  scale 0.722
+  placement none
+ }
+ {
+  coords 4078.33 346.075 5384.957
+  angles 0 -72.496 0
+  scale 0.722
+  placement none
+ }
+ {
+  coords 4069.636 346.079 5376.681
+  angles 0 -72.496 -89.735
+  scale 0.722
+  placement none
+ }
+ {
+  coords 4070.074 346.106 5377.824
+  angles 0 -72.496 89.794
+  scale 0.722
+  placement none
+ }
+}
+GenericEntity : "{DB4F61D5F37432F7}Prefabs/Props/Military/Camps/PalletFuel_01.et" {
+ coords 4065.864 346.013 5382.808
+ angles 0 19.514 0
+}
+$grp GameEntity : "{FAE17A12E0729D56}Prefabs/Structures/BuildingParts/Lights/LampIndustrial_01_on_mine.et" {
+ {
+  coords 4064.734 348.989 5332.826
+  angles -60.249 0 0
+ }
+ {
+  coords 4064.052 348.971 5327.436
+  angles -54.192 0 0
+ }
+ {
+  coords 4063.523 349.792 5319.023
+  angles -54.192 0 0
+ }
+ {
+  coords 4067.46 352.198 5308.141
+  angles -42.488 0 -22.119
+ }
+ {
+  coords 4075.761 349.018 5385.16
+  angles -52.157 0 1.298
+  scale 0.75
+ }
+ {
+  coords 4068.139 348.476 5377.933
+  angles -52.157 0 1.298
+  scale 0.75
+ }
+ {
+  coords 4061.103 348.604 5379.853
+  angles -43.548 44.068 -32.196
+  scale 0.75
+ }
+ {
+  coords 4060.003 348.978 5370.288
+  angles -52.137 -1.07 2.143
+  scale 0.75
+ }
+ {
+  coords 4064.395 349.067 5383.914
+  angles -52.157 0 1.298
+  scale 0.75
+ }
+ {
+  coords 4068.878 348.867 5362.309
+  angles -52.157 0 1.298
+  scale 0.75
+ }
+ {
+  coords 4066.352 349.004 5352.898
+  angles -52.157 0 1.298
+  scale 0.75
+ }
+ {
+  coords 4065.69 348.933 5346.443
+  angles -52.157 0 1.298
+  scale 0.75
+ }
+ {
+  coords 4059.888 348.689 5376.174
+  angles -49.27 27.237 -19.949
+  scale 0.75
+ }
+ {
+  coords 4084.855 348.878 5381.776
+  angles -38.811 2.57 -4.096
+ }
+ {
+  coords 4075.761 349.018 5385.16
+  angles -52.157 0 1.298
+  scale 0.75
+ }
+ {
+  coords 4073.139 348.906 5378.944
+  angles -52.157 0 1.298
+  scale 0.75
+ }
+}

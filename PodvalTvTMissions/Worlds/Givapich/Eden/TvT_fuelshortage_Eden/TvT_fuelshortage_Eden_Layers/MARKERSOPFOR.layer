@@ -1,3 +1,82 @@
+$grp GenericEntity : "{237BD7F8AED1A559}Prefabs/Weapons/Yars/Yars_Module.et" {
+ {
+  components {
+   MeshObject "{DAE72E5E15B33BC3}" {
+    Object "{665287DAF5587213}Prefabs/Misc/Submarine/Submarine.xob"
+   }
+   TOW_YarsLauncherComponent "{F9098BDA3C99A46D}" {
+    m_vPivot 29.031 26.703 0.688
+    m_vMouth 29.031 25.703 0.688
+   }
+   ActionsManagerComponent "{50B5C101BB48B98C}" {
+    ActionContexts {
+     UserActionContext "{239699782320ABA7}" {
+      Position PointInfo "{231A4E05DA5C4284}" {
+       Offset 1.0053 12.251 1.622
+      }
+     }
+    }
+   }
+  }
+  coords 4373.413 -10.546 11229.064
+  angles 0 88.14 0
+ }
+ {
+  components {
+   MeshObject "{DAE72E5E15B33BC3}" {
+    Object "{665287DAF5587213}Prefabs/Misc/Submarine/Submarine.xob"
+   }
+   TOW_YarsLauncherComponent "{F9098BDA3C99A46D}" {
+    m_vPivot -6.008 0 -1.369
+    m_vMouth -6.008 11.577 -1.369
+   }
+   ActionsManagerComponent "{50B5C101BB48B98C}" {
+    ActionContexts {
+     UserActionContext "{239699782320ABA7}" {
+      Position PointInfo "{231A4E05DA5C4284}" {
+       Offset -19.8073 12.8603 -0.1392
+      }
+     }
+    }
+   }
+  }
+  coords 4363.519 -12.26 11063.427
+  angles 0 120.783 0
+  {
+   PS_ManualMarker : "{CD85ADE9E0F54679}PrefabsEditable/Markers/EditableMarker.et" {
+    coords -6.008 11.577 -1.369
+    angles 0.356 -92.118 1.215
+    m_sImageSet "{E23427CAC80DA8B7}UI/Textures/Icons/icons_mapMarkersUI.imageset"
+    m_sImageSetGlow "{67B3A6DC2D712B52}UI/Textures/Icons/icons_mapMarkersUI-glow.imageset"
+    m_MarkerColor 0.855 0.031 0.028 1
+    m_sQuadName "circle-2"
+    m_fWorldSize 3.722
+    m_sDescription "#AR-Vehicle_Ural4320_Fuel_Name"
+    m_bUseWorldScale 1
+    m_aVisibleForFactions {
+     "RHS_AFRF"
+     "RHS_USAF"
+     "RHS_ION"
+     "Ses_CDF"
+     "Ses_ChDKZ"
+     "Ses_TKR"
+     "Ses_TKA"
+     "Drg_IGF"
+     "Drg_PIR"
+     "UK"
+     "USSR"
+     "US"
+     "FIA"
+     "Drg_VCA"
+    }
+    m_bVisibleForEmptyFaction 1
+    m_aHideOnGameModeStates {
+    }
+    m_iZOrder 0
+   }
+  }
+ }
+}
 $grp PS_ManualMarker : "{CD85ADE9E0F54679}PrefabsEditable/Markers/EditableMarker.et" {
  RHS_AFRF_G_000_M {
   coords 4443.819 1.59 11071.707
@@ -489,6 +568,37 @@ $grp PS_ManualMarker : "{CD85ADE9E0F54679}PrefabsEditable/Markers/EditableMarker
  }
  {
   coords 4442.726 1.454 11077.461
+  angles -0.877 29.325 1.56
+  m_sImageSet "{E23427CAC80DA8B7}UI/Textures/Icons/icons_mapMarkersUI.imageset"
+  m_sImageSetGlow "{67B3A6DC2D712B52}UI/Textures/Icons/icons_mapMarkersUI-glow.imageset"
+  m_MarkerColor 0.855 0.031 0.028 1
+  m_sQuadName "circle-2"
+  m_fWorldSize 3.722
+  m_sDescription "#AR-Vehicle_Ural4320_Fuel_Name"
+  m_bUseWorldScale 1
+  m_aVisibleForFactions {
+   "RHS_AFRF"
+   "RHS_USAF"
+   "RHS_ION"
+   "Ses_CDF"
+   "Ses_ChDKZ"
+   "Ses_TKR"
+   "Ses_TKA"
+   "Drg_IGF"
+   "Drg_PIR"
+   "UK"
+   "USSR"
+   "US"
+   "FIA"
+   "Drg_VCA"
+  }
+  m_bVisibleForEmptyFaction 1
+  m_aHideOnGameModeStates {
+  }
+  m_iZOrder 0
+ }
+ {
+  coords 4375.358 13.475 11206.381
   angles -0.877 29.325 1.56
   m_sImageSet "{E23427CAC80DA8B7}UI/Textures/Icons/icons_mapMarkersUI.imageset"
   m_sImageSetGlow "{67B3A6DC2D712B52}UI/Textures/Icons/icons_mapMarkersUI-glow.imageset"
