@@ -6,48 +6,62 @@ $grp GenericEntity {
   coords 13811.375 538.226 5852.314
  }
 }
-PolylineShapeEntity Trigger {
+PolylineShapeEntity : "{7019844BAD5C4DD8}Prefabs/PolyZone/PolyZone_Border.et" {
  components {
-  PS_PolyZone "{6B2083D96F681E22}" {
-   m_mPolygonTexture "{62F4404928D33DB5}UI/layouts/Textures/Grid1b.edds"
-   m_cPolygonColor 0.071 0.192 0.561 1
-   m_fPolygonUVScale 0.4
+  PS_PolyZone "{60E90266F25533F6}" {
+   m_mPolygonTexture "{0750C59EDB7D77E5}UI/layouts/Textures/Grid1.edds"
+   m_cPolygonColor 0.157 0.275 0.624 1
    m_mPolygonTextureBorder ""
    m_cPolygonBorderColor 0 0.125 0.502 1
-   m_fPolygonBorderWidth 5
+   m_fPolygonBorderWidth 7.5
+   m_bReversed 0
    m_aVisibleForFactions {
-    "Ses_CDF"
-    "USSR"
     ""
+    "USSR"
+    "Ses_CDF"
    }
   }
  }
- coords 13272.913 4.626 6269.648
+ coords 13423.006 5.625 6015.328
  Points {
-  ShapePoint "{6B1F401C29A32A03}" {
-   Position 8.315 -0.205 0.325
+  ShapePoint "{60E90266E922A02A}" {
+   Position 1.994 0 10.731
   }
-  ShapePoint "{6B1F401C3198ECB8}" {
-   Position -4.123 0 58.74
+  ShapePoint "{6B34B132F4F16AFF}" {
+   Position -49.157 0 19.821
   }
-  ShapePoint "{6B1F401F75F5EABB}" {
-   Position 73.368 0 82.872
+  ShapePoint "{6B34B132CDC51B9C}" {
+   Position -87.657 0 196.771
   }
-  ShapePoint "{6B1F401C337A65BB}" {
-   Position 99.985 0 126.826
+  ShapePoint "{6B34B13333831BB0}" {
+   Position -129.362 0 223.629
   }
-  ShapePoint "{6B1F401C34CD8AD1}" {
-   Position 181.125 0.009 115.231
+  ShapePoint "{6B34B132CFC26DED}" {
+   Position -136.646 0 244.525
   }
-  ShapePoint "{6B1F401C18F9A3E2}" {
-   Position 183.63 0.032 83.007
+  ShapePoint "{6B34B132D2832B4B}" {
+   Position -138.305 0 314.447
   }
-  ShapePoint "{6B1F401C19643CBC}" {
-   Position 179.193 0.157 -27.021
+  ShapePoint "{6B34B13306061139}" {
+   Position -77.036 0 349.632
   }
-  ShapePoint "{6B1F401C1F11D978}" {
-   Position 65.429 1.263 -13.681
+  ShapePoint "{6B34B132D44A199D}" {
+   Position -30.702 0 372.631
+  }
+  ShapePoint "{6B34B132D61EB57C}" {
+   Position 34.983 0 373.976
+  }
+  ShapePoint "{6B34B13321B2ECA8}" {
+   Position 34.123 0 249.422
   }
  }
- IsClosed 1
+ {
+  PS_PolyZoneTrigger {
+   ID "60FD050E1E83544C"
+   m_polyZoneEffect PS_PolyZoneEffectRestricted "{60FD050E0DC2A2AB}" {
+   }
+   m_bReversed 1
+   m_sGroupKey "CDF_PL"
+  }
+ }
 }
